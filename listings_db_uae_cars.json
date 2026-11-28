@@ -636670,5 +636670,71 @@
       }
     ],
     "date": "2026-11-28"
+  },
+  "101108434": {
+    "id": "101108434",
+    "title": "2018 Nissan Versa Note S American Specs",
+    "price": 13500,
+    "make": "Nissan",
+    "model": "Versa Note",
+    "year": "2018",
+    "kilometers": "20000",
+    "body_type": "Hatchback",
+    "fuel_type": "Petrol",
+    "area": "Al Warqaa",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/11/27/2018-nissan-versa-note-s-american-specs-2-337---dde1b012e2bc4a279e1ceef9d451a685/",
+    "first_seen": "2026-11-28T22:24:32Z",
+    "prices": [
+      {
+        "price": 13500,
+        "date": "2026-11-28T22:24:32Z"
+      }
+    ],
+    "date": "2026-11-28"
+  },
+  "101115842": {
+    "id": "101115842",
+    "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
+    "price": 139999,
+    "make": "iCaur",
+    "model": "V27",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-591---3dc36f2b5c6c4fad88903082ca1465f4/",
+    "first_seen": "2026-11-28T22:24:32Z",
+    "prices": [
+      {
+        "price": 139999,
+        "date": "2026-11-28T22:24:32Z"
+      }
+    ],
+    "date": "2026-11-28"
+  },
+  "101114928": {
+    "id": "101114928",
+    "title": "2025 Citro\u00ebn C5 Aircross | GCC | 1.6 Turbo | Warranty Until 2030 | AED 74,900",
+    "price": 69900,
+    "make": "Citroen",
+    "model": "C5 Aircross",
+    "year": "2025",
+    "kilometers": "30800",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-654---8b2ec612c21f4ca894fd9df6aaedd494/",
+    "first_seen": "2026-11-28T22:24:32Z",
+    "prices": [
+      {
+        "price": 69900,
+        "date": "2026-11-28T22:24:32Z"
+      }
+    ],
+    "date": "2026-11-28"
   }
 }

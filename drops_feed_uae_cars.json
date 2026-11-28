@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26668,
-  "total_drops": 503,
-  "total_new": 26668,
-  "last_updated": "2026-11-28T12:44:35Z",
+  "total_tracked": 26671,
+  "total_drops": 500,
+  "total_new": 26671,
+  "last_updated": "2026-11-28T22:24:32Z",
   "drops": [
     {
       "id": "16764057",
@@ -7007,6 +7007,42 @@
   ],
   "new_listings": [
     {
+      "id": "101108434",
+      "title": "2018 Nissan Versa Note S American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/11/27/2018-nissan-versa-note-s-american-specs-2-337---dde1b012e2bc4a279e1ceef9d451a685/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2018",
+      "mileage": "20000",
+      "price": 13500,
+      "first_seen": "2026-11-28T22:24:32Z"
+    },
+    {
+      "id": "101115842",
+      "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-591---3dc36f2b5c6c4fad88903082ca1465f4/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "V27",
+      "year": "2027",
+      "mileage": "0",
+      "price": 139999,
+      "first_seen": "2026-11-28T22:24:32Z"
+    },
+    {
+      "id": "101114928",
+      "title": "2025 Citro\u00ebn C5 Aircross | GCC | 1.6 Turbo | Warranty Until 2030 | AED 74,900",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-654---8b2ec612c21f4ca894fd9df6aaedd494/",
+      "category": "Used Cars",
+      "make": "Citroen",
+      "model": "C5 Aircross",
+      "year": "2025",
+      "mileage": "30800",
+      "price": 69900,
+      "first_seen": "2026-11-28T22:24:32Z"
+    },
+    {
       "id": "101112148",
       "title": "XPeng L03 2027 Standard Range (Chinese Specs)",
       "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2026/11/28/xpeng-l03-2027-standard-range-chinese-spec-2-344---678fb4b2575c4161893698ce67663dc5/",
@@ -12968,42 +13004,6 @@
       "year": "2013",
       "mileage": "299000",
       "price": 49900,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100651364",
-      "title": "Ford EcoSport 2019 Ambiente/ SPECIAL EDITION /GCC/ACCIDENT FREE/SINGLE OWNER",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/ecosport/2026/10/19/ford-ecosport-2019-ambiente-special-editio-2-426---fa4d38feaae74ee6a13d114ca87c0e39/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Ecosport",
-      "year": "2019",
-      "mileage": "102000",
-      "price": 22999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100754793",
-      "title": "TESLA MODEL Y LONG RANGE AWD PREMIUM 2025 GCC WITH 8 YEARS TESLA AGENCY WARRANTY IN MINT CONDITION",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/tesla/model-y/2026/10/28/tesla-model-y-long-range-awd-premium-2025--2-532---25fc7ad641764758bbac23a61e0d2487/",
-      "category": "Used Cars",
-      "make": "Tesla",
-      "model": "Model Y",
-      "year": "2025",
-      "mileage": "37000",
-      "price": 228000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100754677",
-      "title": "LiAuto L9 Livis 2027 GCC Specs Available in upcoming shipments",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/li-auto/l9/2026/10/28/liauto-l9-livis-2027-gcc-specs-available-i-2-773---40354ddec2144d7ca991695896cdc60a/",
-      "category": "Used Cars",
-      "make": "Li Auto",
-      "model": "L9",
-      "year": "2027",
-      "mileage": "0",
-      "price": 387000,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
