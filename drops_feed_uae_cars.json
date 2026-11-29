@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26671,
+  "total_tracked": 26672,
   "total_drops": 500,
-  "total_new": 26671,
-  "last_updated": "2026-11-29T05:52:23Z",
+  "total_new": 26672,
+  "last_updated": "2026-11-29T16:46:18Z",
   "drops": [
     {
       "id": "16764057",
@@ -7007,6 +7007,18 @@
   ],
   "new_listings": [
     {
+      "id": "101121635",
+      "title": "Approx.EMI:1,296 AED| 2026 Geely Okavango 2.0T GF+ | GCC Specs | Low Mileage | 7-Year Warranty",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/29/approxemi1296-aed-2026-geely-okavango-20t--2-795---facb22ab4c8a478aa778b6c8bafcd802/",
+      "category": "Used Cars",
+      "make": "Geely",
+      "model": "Okavango",
+      "year": "2026",
+      "mileage": "3845",
+      "price": 87900,
+      "first_seen": "2026-11-29T16:46:18Z"
+    },
+    {
       "id": "101108434",
       "title": "2018 Nissan Versa Note S American Specs",
       "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/11/27/2018-nissan-versa-note-s-american-specs-2-337---dde1b012e2bc4a279e1ceef9d451a685/",
@@ -8568,14 +8580,14 @@
     },
     {
       "id": "100984345",
-      "title": "3,621 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3621-pm-cadillac-warranty-scontract-0-down-2-429---32f12c8883274ea98a79c2b6493ed64c/",
+      "title": "3,525 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3525-pm-cadillac-warranty-scontract-0-down-2-993---32f12c8883274ea98a79c2b6493ed64c/",
       "category": "Used Cars",
       "make": "Cadillac",
       "model": "Optiq",
       "year": "2025",
       "mileage": "15000",
-      "price": 184855,
+      "price": 179999,
       "first_seen": "2026-11-16T17:59:52Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2023",
       "mileage": "28031",
       "price": 189000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100670213",
-      "title": "2013 RAM 1500 Laramie 5.7 HEMI | 2nd Owner | Full Agency Service History",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ram/1500/2026/10/20/2013-ram-1500-laramie-57-hemi-2nd-owner-fu-2-373---be33d9116bf84ac782204b093c39022a/",
-      "category": "Used Cars",
-      "make": "RAM",
-      "model": "1500",
-      "year": "2013",
-      "mileage": "299000",
-      "price": 49900,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

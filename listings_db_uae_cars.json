@@ -633685,8 +633685,8 @@
   },
   "100984345": {
     "id": "100984345",
-    "title": "3,621 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
-    "price": 184855,
+    "title": "3,525 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
+    "price": 179999,
     "make": "Cadillac",
     "model": "Optiq",
     "year": "2025",
@@ -633695,7 +633695,7 @@
     "fuel_type": "Electric",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3621-pm-cadillac-warranty-scontract-0-down-2-429---32f12c8883274ea98a79c2b6493ed64c/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3525-pm-cadillac-warranty-scontract-0-down-2-993---32f12c8883274ea98a79c2b6493ed64c/",
     "first_seen": "2026-11-16T17:59:52Z",
     "prices": [
       {
@@ -633705,6 +633705,10 @@
       {
         "price": 184855,
         "date": "2026-11-23T19:53:58Z"
+      },
+      {
+        "price": 179999,
+        "date": "2026-11-29T16:46:18Z"
       }
     ],
     "date": "2026-11-16"
@@ -636740,5 +636744,27 @@
       }
     ],
     "date": "2026-11-28"
+  },
+  "101121635": {
+    "id": "101121635",
+    "title": "Approx.EMI:1,296 AED| 2026 Geely Okavango 2.0T GF+ | GCC Specs | Low Mileage | 7-Year Warranty",
+    "price": 87900,
+    "make": "Geely",
+    "model": "Okavango",
+    "year": "2026",
+    "kilometers": "3845",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/29/approxemi1296-aed-2026-geely-okavango-20t--2-795---facb22ab4c8a478aa778b6c8bafcd802/",
+    "first_seen": "2026-11-29T16:46:18Z",
+    "prices": [
+      {
+        "price": 87900,
+        "date": "2026-11-29T16:46:18Z"
+      }
+    ],
+    "date": "2026-11-29"
   }
 }
