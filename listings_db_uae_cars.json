@@ -626021,8 +626021,8 @@
   },
   "100756972": {
     "id": "100756972",
-    "title": "7,344 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
-    "price": 374999,
+    "title": "7,325 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
+    "price": 373999,
     "make": "GMC",
     "model": "Hummer",
     "year": "2024",
@@ -626031,7 +626031,7 @@
     "fuel_type": "Electric",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7344-pm-hummer-ev-pickup-0-downpayment-exc-2-437---94818efc9a3c469295dc898b18d4a60a/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7325-pm-hummer-ev-pickup-0-downpayment-exc-2-789---94818efc9a3c469295dc898b18d4a60a/",
     "first_seen": "2026-10-28T14:53:52Z",
     "prices": [
       {
@@ -626041,6 +626041,10 @@
       {
         "price": 374999,
         "date": "2026-11-25T13:55:59Z"
+      },
+      {
+        "price": 373999,
+        "date": "2026-11-30T14:57:01Z"
       }
     ],
     "date": "2026-10-28"
@@ -626536,7 +626540,7 @@
   "100452755": {
     "id": "100452755",
     "title": "2008 Cadillac CTS-V Standard Japanese Specs first owner",
-    "price": 18000,
+    "price": 15000,
     "make": "Cadillac",
     "model": "CTS-V",
     "year": "2008",
@@ -626545,7 +626549,7 @@
     "fuel_type": "Petrol",
     "area": "Dubai Silicon Oasis (DSO)",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts-v/2026/10/02/2008-cadillac-cts-v-standard-japanese-spec-2-264---e7211c6a70f04406856ae2ebbd966324/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts-v/2026/10/02/2008-cadillac-cts-v-standard-japanese-spec-2-539---e7211c6a70f04406856ae2ebbd966324/",
     "first_seen": "2026-10-28T20:48:43Z",
     "prices": [
       {
@@ -626555,6 +626559,10 @@
       {
         "price": 18000,
         "date": "2026-11-08T20:14:07Z"
+      },
+      {
+        "price": 15000,
+        "date": "2026-11-30T14:57:01Z"
       }
     ],
     "date": "2026-10-28"
@@ -632920,7 +632928,7 @@
   "100907898": {
     "id": "100907898",
     "title": "GEELY OKAVANGO 2.0 L GF (3369652)",
-    "price": 74995,
+    "price": 69995,
     "make": "Geely",
     "model": "Okavango",
     "year": "2025",
@@ -632929,7 +632937,7 @@
     "fuel_type": "Petrol",
     "area": "Dubai Festival City",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/09/geely-okavango-20-l-gf-3369652-2-356---ef45b2359b9945e89bea3e7b73980fb2/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/09/geely-okavango-20-l-gf-3369652-2-148---ef45b2359b9945e89bea3e7b73980fb2/",
     "first_seen": "2026-11-09T18:23:28Z",
     "prices": [
       {
@@ -632939,6 +632947,10 @@
       {
         "price": 74995,
         "date": "2026-11-24T19:22:33Z"
+      },
+      {
+        "price": 69995,
+        "date": "2026-11-30T14:57:01Z"
       }
     ],
     "date": "2026-11-09"
@@ -634660,7 +634672,7 @@
   "100573269": {
     "id": "100573269",
     "title": "2018 Rolls-Royce Ghost EWB | Black Badge\uff5cGCC Specs | Ultimate Luxury",
-    "price": 599999,
+    "price": 549999,
     "make": "Rolls-Royce",
     "model": "Ghost Extended",
     "year": "2018",
@@ -634669,12 +634681,16 @@
     "fuel_type": "Petrol",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-233---760067863ca24afba128a0f6f07f1fca/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-018---760067863ca24afba128a0f6f07f1fca/",
     "first_seen": "2026-11-24T19:22:33Z",
     "prices": [
       {
         "price": 599999,
         "date": "2026-11-24T19:22:33Z"
+      },
+      {
+        "price": 549999,
+        "date": "2026-11-30T14:57:01Z"
       }
     ],
     "date": "2026-11-11"
@@ -636009,8 +636025,8 @@
   },
   "101039834": {
     "id": "101039834",
-    "title": "2016 GMC Yukon XL Denali trim",
-    "price": 79000,
+    "title": "2016 GMC Yukon XL Denali | GCC | Expat-Owned | 7 Seats | Well Maintained",
+    "price": 76000,
     "make": "GMC",
     "model": "Yukon XL",
     "year": "2016",
@@ -636019,12 +636035,16 @@
     "fuel_type": "Petrol",
     "area": "Umm Suqeim 2",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-denali-trim-2-865---ba599749c317481cabaa73c5fbb9dd1d/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-denali-gcc-expat-owned-7-2-335---ba599749c317481cabaa73c5fbb9dd1d/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
         "price": 79000,
         "date": "2026-11-25T13:55:59Z"
+      },
+      {
+        "price": 76000,
+        "date": "2026-11-30T14:57:01Z"
       }
     ],
     "date": "2026-11-21"
@@ -636766,5 +636786,27 @@
       }
     ],
     "date": "2026-11-29"
+  },
+  "101134531": {
+    "id": "101134531",
+    "title": "IM Motors LS7 2025 Elite GCC Specs, 3YR SC & warranty, insurance & tinting, Wall charger & DEWA cab",
+    "price": 155000,
+    "make": "IM Motors",
+    "model": "LS7",
+    "year": "2025",
+    "kilometers": "2000",
+    "body_type": "SUV",
+    "fuel_type": "Electric",
+    "area": "V3 Tower",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/im-motors/ls7/2026/11/30/im-motors-ls7-2025-elite-gcc-specs-3yr-sc--2-248---d695ea4d1cd34521aa4561ef4a575893/",
+    "first_seen": "2026-11-30T14:57:01Z",
+    "prices": [
+      {
+        "price": 155000,
+        "date": "2026-11-30T14:57:01Z"
+      }
+    ],
+    "date": "2026-11-30"
   }
 }

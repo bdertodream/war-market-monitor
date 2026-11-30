@@ -1,51 +1,9 @@
 {
-  "total_tracked": 26672,
-  "total_drops": 500,
-  "total_new": 26672,
-  "last_updated": "2026-11-30T01:49:34Z",
+  "total_tracked": 26673,
+  "total_drops": 503,
+  "total_new": 26673,
+  "last_updated": "2026-11-30T14:57:01Z",
   "drops": [
-    {
-      "id": "16764057",
-      "title": "Lincoln Navigator Reserve 3.5L Twin Turbo",
-      "old_price": 265000,
-      "new_price": 215000,
-      "drop_pct": 18.9,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lincoln/navigator/2026/03/04/lincoln-navigator-reserve-35l-twin-turbo-2-855---35975da3ee284e51af439443b6d24599/",
-      "category": "Used Cars",
-      "make": "Lincoln",
-      "model": "Navigator",
-      "year": "2023",
-      "mileage": "25749",
-      "date": "2026-09-29T17:44:50Z"
-    },
-    {
-      "id": "100304558",
-      "title": "Audi Q7 2016 45 TFSI Quattro GCC Specs",
-      "old_price": 37000,
-      "new_price": 35000,
-      "drop_pct": 5.4,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/q7/2026/09/19/audi-q7-2016-45-tfsi-quattro-gcc-specs-2-419---82bf85a1a89540879c6311bad9929bfd/",
-      "category": "Used Cars",
-      "make": "Audi",
-      "model": "Q7",
-      "year": "2016",
-      "mileage": "199000",
-      "date": "2026-09-30T14:40:00Z"
-    },
-    {
-      "id": "16792347",
-      "title": "Lexus GX 460 Platinum 2015 Model Platinum V8 GCC Specs Single Owner Used Car For Sale",
-      "old_price": 78000,
-      "new_price": 68000,
-      "drop_pct": 12.8,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lexus/gx-series/2026/04/04/lexus-gx-460-platinum-2015-model-platinum--2-177---55077f55161f4d50b25940eab368a506/",
-      "category": "Used Cars",
-      "make": "Lexus",
-      "model": "GX-Series",
-      "year": "2015",
-      "mileage": "160000",
-      "date": "2026-09-30T14:40:00Z"
-    },
     {
       "id": "15862632",
       "title": "Mazda 3 2019 Model GCC Spec Excellent Condition Single Hand Used Car For Sale",
@@ -7003,9 +6961,63 @@
       "year": "2024",
       "mileage": "82850",
       "date": "2026-11-28T12:44:35Z"
+    },
+    {
+      "id": "100573269",
+      "title": "2018 Rolls-Royce Ghost EWB | Black Badge\uff5cGCC Specs | Ultimate Luxury",
+      "old_price": 599999,
+      "new_price": 549999,
+      "drop_pct": 8.3,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-018---760067863ca24afba128a0f6f07f1fca/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Ghost Extended",
+      "year": "2018",
+      "mileage": "75027",
+      "date": "2026-11-30T14:57:01Z"
+    },
+    {
+      "id": "100452755",
+      "title": "2008 Cadillac CTS-V Standard Japanese Specs first owner",
+      "old_price": 18000,
+      "new_price": 15000,
+      "drop_pct": 16.7,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts-v/2026/10/02/2008-cadillac-cts-v-standard-japanese-spec-2-539---e7211c6a70f04406856ae2ebbd966324/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "CTS-V",
+      "year": "2008",
+      "mileage": "98000",
+      "date": "2026-11-30T14:57:01Z"
+    },
+    {
+      "id": "100907898",
+      "title": "GEELY OKAVANGO 2.0 L GF (3369652)",
+      "old_price": 74995,
+      "new_price": 69995,
+      "drop_pct": 6.7,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/09/geely-okavango-20-l-gf-3369652-2-148---ef45b2359b9945e89bea3e7b73980fb2/",
+      "category": "Used Cars",
+      "make": "Geely",
+      "model": "Okavango",
+      "year": "2025",
+      "mileage": "10642",
+      "date": "2026-11-30T14:57:01Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101134531",
+      "title": "IM Motors LS7 2025 Elite GCC Specs, 3YR SC & warranty, insurance & tinting, Wall charger & DEWA cab",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/im-motors/ls7/2026/11/30/im-motors-ls7-2025-elite-gcc-specs-3yr-sc--2-248---d695ea4d1cd34521aa4561ef4a575893/",
+      "category": "Used Cars",
+      "make": "IM Motors",
+      "model": "LS7",
+      "year": "2025",
+      "mileage": "2000",
+      "price": 155000,
+      "first_seen": "2026-11-30T14:57:01Z"
+    },
     {
       "id": "101121635",
       "title": "Approx.EMI:1,296 AED| 2026 Geely Okavango 2.0T GF+ | GCC Specs | Low Mileage | 7-Year Warranty",
@@ -7872,14 +7884,14 @@
     },
     {
       "id": "101039834",
-      "title": "2016 GMC Yukon XL Denali trim",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-denali-trim-2-865---ba599749c317481cabaa73c5fbb9dd1d/",
+      "title": "2016 GMC Yukon XL Denali | GCC | Expat-Owned | 7 Seats | Well Maintained",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-denali-gcc-expat-owned-7-2-335---ba599749c317481cabaa73c5fbb9dd1d/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Yukon XL",
       "year": "2016",
       "mileage": "130000",
-      "price": 79000,
+      "price": 76000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -8017,13 +8029,13 @@
     {
       "id": "100573269",
       "title": "2018 Rolls-Royce Ghost EWB | Black Badge\uff5cGCC Specs | Ultimate Luxury",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-233---760067863ca24afba128a0f6f07f1fca/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-018---760067863ca24afba128a0f6f07f1fca/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Extended",
       "year": "2018",
       "mileage": "75027",
-      "price": 599999,
+      "price": 549999,
       "first_seen": "2026-11-24T19:22:33Z"
     },
     {
@@ -9013,13 +9025,13 @@
     {
       "id": "100907898",
       "title": "GEELY OKAVANGO 2.0 L GF (3369652)",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/09/geely-okavango-20-l-gf-3369652-2-356---ef45b2359b9945e89bea3e7b73980fb2/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/11/09/geely-okavango-20-l-gf-3369652-2-148---ef45b2359b9945e89bea3e7b73980fb2/",
       "category": "Used Cars",
       "make": "Geely",
       "model": "Okavango",
       "year": "2025",
       "mileage": "10642",
-      "price": 74995,
+      "price": 69995,
       "first_seen": "2026-11-09T18:23:28Z"
     },
     {
@@ -12361,13 +12373,13 @@
     {
       "id": "100452755",
       "title": "2008 Cadillac CTS-V Standard Japanese Specs first owner",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts-v/2026/10/02/2008-cadillac-cts-v-standard-japanese-spec-2-264---e7211c6a70f04406856ae2ebbd966324/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts-v/2026/10/02/2008-cadillac-cts-v-standard-japanese-spec-2-539---e7211c6a70f04406856ae2ebbd966324/",
       "category": "Used Cars",
       "make": "Cadillac",
       "model": "CTS-V",
       "year": "2008",
       "mileage": "98000",
-      "price": 18000,
+      "price": 15000,
       "first_seen": "2026-10-28T20:48:43Z"
     },
     {
@@ -12828,14 +12840,14 @@
     },
     {
       "id": "100756972",
-      "title": "7,344 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7344-pm-hummer-ev-pickup-0-downpayment-exc-2-437---94818efc9a3c469295dc898b18d4a60a/",
+      "title": "7,325 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7325-pm-hummer-ev-pickup-0-downpayment-exc-2-789---94818efc9a3c469295dc898b18d4a60a/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Hummer",
       "year": "2024",
       "mileage": "16000",
-      "price": 374999,
+      "price": 373999,
       "first_seen": "2026-10-28T14:53:52Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2025",
       "mileage": "0",
       "price": 49000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100410401",
-      "title": "2023 Nissan Patrol Super Safari, Full Agency Service History, GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/patrol-safari/2026/09/28/2023-nissan-patrol-super-safari-full-agenc-2-163---fa51a9a896694e9f8dc08177c117237e/",
-      "category": "Used Cars",
-      "make": "Nissan",
-      "model": "Patrol Safari",
-      "year": "2023",
-      "mileage": "28031",
-      "price": 189000,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
