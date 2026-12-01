@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26673,
-  "total_drops": 503,
-  "total_new": 26673,
-  "last_updated": "2026-11-30T14:57:01Z",
+  "total_tracked": 26674,
+  "total_drops": 500,
+  "total_new": 26674,
+  "last_updated": "2026-12-01T06:28:16Z",
   "drops": [
     {
       "id": "15862632",
@@ -7007,6 +7007,18 @@
   ],
   "new_listings": [
     {
+      "id": "101138413",
+      "title": "2016 Nissan Versa Note S - American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/11/30/2016-nissan-versa-note-s-american-specs-2-068---b18b427f7caf450e9c9855804c987882/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2016",
+      "mileage": "121000",
+      "price": 8500,
+      "first_seen": "2026-12-01T06:28:16Z"
+    },
+    {
       "id": "101134531",
       "title": "IM Motors LS7 2025 Elite GCC Specs, 3YR SC & warranty, insurance & tinting, Wall charger & DEWA cab",
       "url": "https://dubai.dubizzle.com/motors/used-cars/im-motors/ls7/2026/11/30/im-motors-ls7-2025-elite-gcc-specs-3yr-sc--2-248---d695ea4d1cd34521aa4561ef4a575893/",
@@ -12992,18 +13004,6 @@
       "year": "2019",
       "mileage": "144000",
       "price": 48000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100755067",
-      "title": "Hyundai Elantra GLX Elite 2025 Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/hyundai/elantra/2026/10/28/hyundai-elantra-glx-elite-2025-chinese-spe-2-907---f1053aefb27648aaacc25e81809e9934/",
-      "category": "Used Cars",
-      "make": "Hyundai",
-      "model": "Elantra",
-      "year": "2025",
-      "mileage": "0",
-      "price": 49000,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

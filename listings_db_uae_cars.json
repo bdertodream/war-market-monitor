@@ -636808,5 +636808,27 @@
       }
     ],
     "date": "2026-11-30"
+  },
+  "101138413": {
+    "id": "101138413",
+    "title": "2016 Nissan Versa Note S - American Specs",
+    "price": 8500,
+    "make": "Nissan",
+    "model": "Versa Note",
+    "year": "2016",
+    "kilometers": "121000",
+    "body_type": "Hatchback",
+    "fuel_type": "Petrol",
+    "area": "Dubai Investments Park (DIP)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/11/30/2016-nissan-versa-note-s-american-specs-2-068---b18b427f7caf450e9c9855804c987882/",
+    "first_seen": "2026-12-01T06:28:16Z",
+    "prices": [
+      {
+        "price": 8500,
+        "date": "2026-12-01T06:28:16Z"
+      }
+    ],
+    "date": "2026-11-30"
   }
 }
