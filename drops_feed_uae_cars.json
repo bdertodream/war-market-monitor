@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26674,
-  "total_drops": 500,
-  "total_new": 26674,
-  "last_updated": "2026-12-01T06:28:16Z",
+  "total_tracked": 26678,
+  "total_drops": 501,
+  "total_new": 26678,
+  "last_updated": "2026-12-02T05:26:45Z",
   "drops": [
-    {
-      "id": "15862632",
-      "title": "Mazda 3 2019 Model GCC Spec Excellent Condition Single Hand Used Car For Sale",
-      "old_price": 35000,
-      "new_price": 31500,
-      "drop_pct": 10.0,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mazda/3/2024/07/31/mazda-3-2019-model-gcc-spec-excellent-cond-2-446---7f88aaf6dd5e45b7b4596aabbe573c11/",
-      "category": "Used Cars",
-      "make": "Mazda",
-      "model": "3",
-      "year": "2019",
-      "mileage": "98500",
-      "date": "2026-09-30T14:40:00Z"
-    },
     {
       "id": "16959910",
       "title": "BMW 118i Convertible, Excellent condition.",
@@ -7003,9 +6989,71 @@
       "year": "2025",
       "mileage": "10642",
       "date": "2026-11-30T14:57:01Z"
+    },
+    {
+      "id": "101112951",
+      "title": "2017 Cadillac CTS Premium Luxury GCC Specs excellent condition",
+      "old_price": 30000,
+      "new_price": 28000,
+      "drop_pct": 6.7,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts/2026/11/28/2017-cadillac-cts-premium-luxury-gcc-specs-2-925---e9996cc8f8ba49ed8337883059844fff/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "CTS",
+      "year": "2017",
+      "mileage": "150000",
+      "date": "2026-12-02T05:26:45Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101144209",
+      "title": "1984 Pontiac Fiero Classic Mid-Engine Coupe",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-coup-2-923---0c1d36d4b1444a619c4736579966938c/",
+      "category": "Used Cars",
+      "make": "Pontiac",
+      "model": "Fiero",
+      "year": "1984",
+      "mileage": "70000",
+      "price": 19000,
+      "first_seen": "2026-12-02T05:26:45Z"
+    },
+    {
+      "id": "101144254",
+      "title": "2019 Rolls-Royce Ghost Extended Wheelbase (EWB), Warranty, Full Agency Service History, GCC Specs.",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-369---6473fbd01cb04e7397c5a90cb75572f4/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Ghost Extended",
+      "year": "2019",
+      "mileage": "51400",
+      "price": 639000,
+      "first_seen": "2026-12-02T05:26:45Z"
+    },
+    {
+      "id": "101143307",
+      "title": "Rolls Royce Phantom Extended Wheel Base Low Mileage | Bespoke Interior | Pristine Condition",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/01/rolls-royce-phantom-extended-wheel-base-lo-2-115---7b3f311df4a04424b57c96a1faf02cc3/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2026",
+      "mileage": "4300",
+      "price": 2799000,
+      "first_seen": "2026-12-02T05:26:45Z"
+    },
+    {
+      "id": "101144841",
+      "title": "1.8L | 132 BHP \u2022 Full Service History \u2022 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/geely/emgrand-gs/2026/12/01/18l-132-bhp-full-service-history-gcc-specs-2-561---0ae28dbfaa3641fd9278b267c132be39/",
+      "category": "Used Cars",
+      "make": "Geely",
+      "model": "Emgrand GS",
+      "year": "2020",
+      "mileage": "88000",
+      "price": 25000,
+      "first_seen": "2026-12-02T05:26:45Z"
+    },
     {
       "id": "101138413",
       "title": "2016 Nissan Versa Note S - American Specs",
@@ -7141,13 +7189,13 @@
     {
       "id": "101112951",
       "title": "2017 Cadillac CTS Premium Luxury GCC Specs excellent condition",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts/2026/11/28/2017-cadillac-cts-premium-luxury-gcc-specs-2-593---e9996cc8f8ba49ed8337883059844fff/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts/2026/11/28/2017-cadillac-cts-premium-luxury-gcc-specs-2-925---e9996cc8f8ba49ed8337883059844fff/",
       "category": "Used Cars",
       "make": "Cadillac",
       "model": "CTS",
       "year": "2017",
       "mileage": "150000",
-      "price": 30000,
+      "price": 28000,
       "first_seen": "2026-11-28T12:44:35Z"
     },
     {
@@ -7417,13 +7465,13 @@
     {
       "id": "16913496",
       "title": "4 YEARS WARRANTY + SERVICE | REAR ENTERTAINMENT | BESPOKE AUDIO",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/07/18/4-years-warranty-service-rear-entertainmen-2-855---01433bbd0d7a4d3cbda2b9107e091f64/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/07/18/4-years-warranty-service-rear-entertainmen-2-181---01433bbd0d7a4d3cbda2b9107e091f64/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2026",
       "mileage": "60",
-      "price": 3199000,
+      "price": 3099000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -7933,13 +7981,13 @@
     {
       "id": "100963039",
       "title": "2015 GMC Yukon XL Denali GCC Specs Single Owner Used 100% Original Paint Well Maintained",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-057---d2eefa9b583542e4bc518a8532ed8072/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-173---d2eefa9b583542e4bc518a8532ed8072/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Yukon XL",
       "year": "2015",
       "mileage": "207000",
-      "price": 72000,
+      "price": 69000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12956,54 +13004,6 @@
       "year": "2019",
       "mileage": "105000",
       "price": 79999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100556889",
-      "title": "AED 1,960/m | 0 DP | Manufacturer Warranty | Service History | 30 Day Return | JEEP WRANGLER 2023",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/jeep/wrangler/2026/10/11/aed-1960m-0-dp-manufacturer-warranty-servi-2-592---bb301d8f695c46fb8d7c6aa9b21ab2a1/",
-      "category": "Used Cars",
-      "make": "Jeep",
-      "model": "Wrangler",
-      "year": "2023",
-      "mileage": "41949",
-      "price": 128999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100755579",
-      "title": "GCC - Excellent Condition - Single Owner - No Accidents",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/slk-class/2026/10/28/gcc-excellent-condition-single-owner-no-ac-2-923---1840cf9815a94587a05bdfde613b6bb7/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "SLK-Class",
-      "year": "2013",
-      "mileage": "118000",
-      "price": 38000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100506938",
-      "title": "2026 Rox 01 VIP Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rox/01/2026/10/06/2026-rox-01-vip-chinese-specs-2-635---da4f6fd2569549ffb5a124ff1aca4c28/",
-      "category": "Used Cars",
-      "make": "Rox",
-      "model": "01",
-      "year": "2026",
-      "mileage": "0",
-      "price": 200000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100658129",
-      "title": "8 seaters GCC not negotiable \u0627\u0644\u0633\u0639\u0631 \u0646\u0647\u0627\u0626\u064a \u0644\u0644\u062c\u0627\u062f\u064a\u0646",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/pilot/2026/10/19/8-seaters-gcc-not-negotiable-2-572---f6342a5d424b43be806ab0d134ac2110/",
-      "category": "Used Cars",
-      "make": "Honda",
-      "model": "Pilot",
-      "year": "2019",
-      "mileage": "144000",
-      "price": 48000,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
