@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26682,
+  "total_tracked": 26687,
   "total_drops": 501,
-  "total_new": 26682,
-  "last_updated": "2026-12-03T09:52:02Z",
+  "total_new": 26687,
+  "last_updated": "2026-12-04T07:34:04Z",
   "drops": [
-    {
-      "id": "16808390",
-      "title": "GCC specs 3 Cylinders not negotiable \u0644\u0644\u062c\u0627\u062f\u064a\u0646 \u0627\u0644\u0633\u0639\u0631 \u0646\u0647\u0627\u0626\u064a",
-      "old_price": 16000,
-      "new_price": 13000,
-      "drop_pct": 18.8,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/figo/2026/04/18/gcc-specs-3-cylinders-not-negotiable-2-625---f352924adb964165a40e0f92c7217963/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Figo",
-      "year": "2020",
-      "mileage": "140000",
-      "date": "2026-09-30T14:40:00Z"
-    },
     {
       "id": "16891979",
       "title": "Rox 01 2026 Chinese Specs",
@@ -7003,9 +6989,83 @@
       "year": "2021",
       "mileage": "131120",
       "date": "2026-12-03T09:52:02Z"
+    },
+    {
+      "id": "100989848",
+      "title": "FERRARI AMALF, 2027, FULL OPTIONS, ZERO KM",
+      "old_price": 1299000,
+      "new_price": 1199000,
+      "drop_pct": 7.7,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-533---f1d143e690df4fb49da10d42bf1a3b5a/",
+      "category": "Used Cars",
+      "make": "Ferrari",
+      "model": "Amalfi",
+      "year": "2027",
+      "mileage": "55",
+      "date": "2026-12-04T07:34:04Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101167350",
+      "title": "2014 GMC Sierra 1500 SLT GCC Specs 2014 GCC MODIFIED",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/03/2014-gmc-sierra-1500-slt-gcc-specs-2014-gc-2-006---8d5ecad8b8394772b9e112c46aeeb4d7/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2014",
+      "mileage": "220000",
+      "price": 46000,
+      "first_seen": "2026-12-04T07:34:04Z"
+    },
+    {
+      "id": "101170017",
+      "title": "Chery Himla Luxury 2026 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/12/03/chery-himla-luxury-2026-gcc-specs-2-991---20e3a2643eaf4017985d379e2918cf93/",
+      "category": "Used Cars",
+      "make": "Chery",
+      "model": "Himla",
+      "year": "2026",
+      "mileage": "0",
+      "price": 89000,
+      "first_seen": "2026-12-04T07:34:04Z"
+    },
+    {
+      "id": "101169974",
+      "title": "Chery Himla Luxury 2026 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/12/03/chery-himla-luxury-2026-gcc-specs-2-027---0bfda4448e3f42fc85440f25168fbc3a/",
+      "category": "Used Cars",
+      "make": "Chery",
+      "model": "Himla",
+      "year": "2026",
+      "mileage": "0",
+      "price": 89000,
+      "first_seen": "2026-12-04T07:34:04Z"
+    },
+    {
+      "id": "101169700",
+      "title": "Lepas L8 2026 | GCC specs | New Brand",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l8/2026/12/03/lepas-l8-2026-gcc-specs-new-brand-2-810---b8bbbbad8ae04e9283923dca5206fa76/",
+      "category": "Used Cars",
+      "make": "LEPAS",
+      "model": "L8",
+      "year": "2026",
+      "mileage": "0",
+      "price": 91999,
+      "first_seen": "2026-12-04T07:34:04Z"
+    },
+    {
+      "id": "101170694",
+      "title": "212 T01 Adventurer 2026 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/03/212-t01-adventurer-2026-gcc-specs-2-838---9e2b68a388dd4aa4bbfd21a0c2cc13a7/",
+      "category": "Used Cars",
+      "make": "212",
+      "model": "T01",
+      "year": "2026",
+      "mileage": "0",
+      "price": 105000,
+      "first_seen": "2026-12-04T07:34:04Z"
+    },
     {
       "id": "101162059",
       "title": "2021 Rolls-Royce Ghost Extended | GCC Specs | Agency Warranty & Service | Fully Loaded",
@@ -8113,13 +8173,13 @@
     {
       "id": "16867898",
       "title": "2024 Rolls-Royce EWB, Rear Entertainment, Illuminated Grille, Starlight, Dealer Warr + Serv!!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/10/2024-rolls-royce-ewb-rear-entertainment-il-2-469---71f332e1e34140ec978b4880fa1bea2f/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/10/2024-rolls-royce-ewb-rear-entertainment-il-2-073---71f332e1e34140ec978b4880fa1bea2f/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Extended",
       "year": "2024",
       "mileage": "7000",
-      "price": 1299000,
+      "price": 1275000,
       "first_seen": "2026-11-24T19:22:33Z"
     },
     {
@@ -8689,13 +8749,13 @@
     {
       "id": "100989848",
       "title": "FERRARI AMALF, 2027, FULL OPTIONS, ZERO KM",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-106---f1d143e690df4fb49da10d42bf1a3b5a/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-533---f1d143e690df4fb49da10d42bf1a3b5a/",
       "category": "Used Cars",
       "make": "Ferrari",
       "model": "Amalfi",
       "year": "2027",
       "mileage": "55",
-      "price": 1299000,
+      "price": 1199000,
       "first_seen": "2026-11-17T02:48:16Z"
     },
     {
@@ -12944,66 +13004,6 @@
       "year": "2023",
       "mileage": "8000",
       "price": 104999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100756972",
-      "title": "7,325 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7325-pm-hummer-ev-pickup-0-downpayment-exc-2-789---94818efc9a3c469295dc898b18d4a60a/",
-      "category": "Used Cars",
-      "make": "GMC",
-      "model": "Hummer",
-      "year": "2024",
-      "mileage": "16000",
-      "price": 373999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "16943298",
-      "title": "2026 | CHANGAN X5 PLUS 1.5T DCT BEYOND PRO + ELECTRIC TAILGATE + ENGLISH VERSION",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/changan/x5-plus/2026/08/15/2026-changan-x5-plus-15t-dct-beyond-pro-el-2-810---a867abe924814aec946307a12a496914/",
-      "category": "Used Cars",
-      "make": "Changan",
-      "model": "X5 Plus",
-      "year": "2026",
-      "mileage": "41",
-      "price": 50500,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100756730",
-      "title": "4,309 P.M |  QX80 Luxe Sensory | 0% Downpayment | Perfect Condition!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/qx80/2026/10/28/4309-pm-qx80-luxe-sensory-0-downpayment-pe-2-220---a7526011754c46e5b72e49f45eff607a/",
-      "category": "Used Cars",
-      "make": "Infiniti",
-      "model": "QX80",
-      "year": "2024",
-      "mileage": "16000",
-      "price": 219999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100756428",
-      "title": "2014 Jeep Grand Cherokee L Limited GCC Specs - Full Service History",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/jeep/grand-cherokee-l/2026/10/28/2014-jeep-grand-cherokee-l-limited-gcc-spe-2-383---c9623e209dad43028b613af634a1d975/",
-      "category": "Used Cars",
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "year": "2014",
-      "mileage": "216263",
-      "price": 25000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100756377",
-      "title": "2021 Audi Q5 Other - Canadian Specs, Excellent Condition",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/q5/2026/10/28/2021-audi-q5-other-canadian-specs-excellen-2-209---7e92400fddf042bfb535eca58efc8438/",
-      "category": "Used Cars",
-      "make": "Audi",
-      "model": "Q5",
-      "year": "2021",
-      "mileage": "59000",
-      "price": 75000,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

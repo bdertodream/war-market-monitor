@@ -413336,7 +413336,7 @@
   "16867056": {
     "id": "16867056",
     "title": "2024 Rolls-Royce Ghost EWB, Rear Entertainment, Starlight, Illuminated Fascia, Dealer Warr + Serv!",
-    "price": 1245000,
+    "price": 1199000,
     "make": "Rolls-Royce",
     "model": "Ghost",
     "year": "2024",
@@ -413345,7 +413345,7 @@
     "fuel_type": "Petrol",
     "area": "Sheikh Zayed Road",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost/2026/6/9/2024-rolls-royce-ghost-ewb-rear-entertainm-2-045---e18d4672bdba4dbdb38853c4f99edb2e/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/09/2024-rolls-royce-ghost-ewb-rear-entertainm-2-893---e18d4672bdba4dbdb38853c4f99edb2e/",
     "first_seen": "2026-07-16T20:58:41Z",
     "prices": [
       {
@@ -413355,6 +413355,10 @@
       {
         "price": 1245000,
         "date": "2026-07-31T14:05:57Z"
+      },
+      {
+        "price": 1199000,
+        "date": "2026-12-04T07:34:04Z"
       }
     ],
     "date": "2026-07-16"
@@ -626025,8 +626029,8 @@
   },
   "100756972": {
     "id": "100756972",
-    "title": "7,325 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
-    "price": 373999,
+    "title": "7,305 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
+    "price": 372999,
     "make": "GMC",
     "model": "Hummer",
     "year": "2024",
@@ -626035,7 +626039,7 @@
     "fuel_type": "Electric",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7325-pm-hummer-ev-pickup-0-downpayment-exc-2-789---94818efc9a3c469295dc898b18d4a60a/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7305-pm-hummer-ev-pickup-0-downpayment-exc-2-544---94818efc9a3c469295dc898b18d4a60a/",
     "first_seen": "2026-10-28T14:53:52Z",
     "prices": [
       {
@@ -626049,6 +626053,10 @@
       {
         "price": 373999,
         "date": "2026-11-30T14:57:01Z"
+      },
+      {
+        "price": 372999,
+        "date": "2026-12-04T07:34:04Z"
       }
     ],
     "date": "2026-10-28"
@@ -633868,7 +633876,7 @@
   "100989848": {
     "id": "100989848",
     "title": "FERRARI AMALF, 2027, FULL OPTIONS, ZERO KM",
-    "price": 1299000,
+    "price": 1199000,
     "make": "Ferrari",
     "model": "Amalfi",
     "year": "2027",
@@ -633877,12 +633885,16 @@
     "fuel_type": "Petrol",
     "area": "Sheikh Zayed Road",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-106---f1d143e690df4fb49da10d42bf1a3b5a/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-533---f1d143e690df4fb49da10d42bf1a3b5a/",
     "first_seen": "2026-11-17T02:48:16Z",
     "prices": [
       {
         "price": 1299000,
         "date": "2026-11-17T02:48:16Z"
+      },
+      {
+        "price": 1199000,
+        "date": "2026-12-04T07:34:04Z"
       }
     ],
     "date": "2026-11-17"
@@ -634644,7 +634656,7 @@
   "16867898": {
     "id": "16867898",
     "title": "2024 Rolls-Royce EWB, Rear Entertainment, Illuminated Grille, Starlight, Dealer Warr + Serv!!",
-    "price": 1299000,
+    "price": 1275000,
     "make": "Rolls-Royce",
     "model": "Ghost Extended",
     "year": "2024",
@@ -634653,12 +634665,16 @@
     "fuel_type": "Petrol",
     "area": "Ibri House",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/10/2024-rolls-royce-ewb-rear-entertainment-il-2-469---71f332e1e34140ec978b4880fa1bea2f/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/10/2024-rolls-royce-ewb-rear-entertainment-il-2-073---71f332e1e34140ec978b4880fa1bea2f/",
     "first_seen": "2026-11-24T19:22:33Z",
     "prices": [
       {
         "price": 1299000,
         "date": "2026-11-24T19:22:33Z"
+      },
+      {
+        "price": 1275000,
+        "date": "2026-12-04T07:34:04Z"
       }
     ],
     "date": "2026-11-18"
@@ -637038,5 +637054,115 @@
       }
     ],
     "date": "2026-12-02"
+  },
+  "101167350": {
+    "id": "101167350",
+    "title": "2014 GMC Sierra 1500 SLT GCC Specs 2014 GCC MODIFIED",
+    "price": 46000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2014",
+    "kilometers": "220000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/03/2014-gmc-sierra-1500-slt-gcc-specs-2014-gc-2-006---8d5ecad8b8394772b9e112c46aeeb4d7/",
+    "first_seen": "2026-12-04T07:34:04Z",
+    "prices": [
+      {
+        "price": 46000,
+        "date": "2026-12-04T07:34:04Z"
+      }
+    ],
+    "date": "2026-12-03"
+  },
+  "101170017": {
+    "id": "101170017",
+    "title": "Chery Himla Luxury 2026 GCC Specs",
+    "price": 89000,
+    "make": "Chery",
+    "model": "Himla",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/12/03/chery-himla-luxury-2026-gcc-specs-2-991---20e3a2643eaf4017985d379e2918cf93/",
+    "first_seen": "2026-12-04T07:34:04Z",
+    "prices": [
+      {
+        "price": 89000,
+        "date": "2026-12-04T07:34:04Z"
+      }
+    ],
+    "date": "2026-12-03"
+  },
+  "101169974": {
+    "id": "101169974",
+    "title": "Chery Himla Luxury 2026 GCC Specs",
+    "price": 89000,
+    "make": "Chery",
+    "model": "Himla",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/12/03/chery-himla-luxury-2026-gcc-specs-2-027---0bfda4448e3f42fc85440f25168fbc3a/",
+    "first_seen": "2026-12-04T07:34:04Z",
+    "prices": [
+      {
+        "price": 89000,
+        "date": "2026-12-04T07:34:04Z"
+      }
+    ],
+    "date": "2026-12-03"
+  },
+  "101169700": {
+    "id": "101169700",
+    "title": "Lepas L8 2026 | GCC specs | New Brand",
+    "price": 91999,
+    "make": "LEPAS",
+    "model": "L8",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l8/2026/12/03/lepas-l8-2026-gcc-specs-new-brand-2-810---b8bbbbad8ae04e9283923dca5206fa76/",
+    "first_seen": "2026-12-04T07:34:04Z",
+    "prices": [
+      {
+        "price": 91999,
+        "date": "2026-12-04T07:34:04Z"
+      }
+    ],
+    "date": "2026-12-03"
+  },
+  "101170694": {
+    "id": "101170694",
+    "title": "212 T01 Adventurer 2026 GCC Specs",
+    "price": 105000,
+    "make": "212",
+    "model": "T01",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/03/212-t01-adventurer-2026-gcc-specs-2-838---9e2b68a388dd4aa4bbfd21a0c2cc13a7/",
+    "first_seen": "2026-12-04T07:34:04Z",
+    "prices": [
+      {
+        "price": 105000,
+        "date": "2026-12-04T07:34:04Z"
+      }
+    ],
+    "date": "2026-12-03"
   }
 }
