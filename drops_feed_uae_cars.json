@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26687,
+  "total_tracked": 26691,
   "total_drops": 501,
-  "total_new": 26687,
-  "last_updated": "2026-12-04T07:34:04Z",
+  "total_new": 26691,
+  "last_updated": "2026-12-04T16:40:56Z",
   "drops": [
-    {
-      "id": "16891979",
-      "title": "Rox 01 2026 Chinese Specs",
-      "old_price": 190000,
-      "new_price": 180000,
-      "drop_pct": 5.3,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rox/01/2026/06/30/rox-01-2026-chinese-specs-2-365---8fbd9f800c2a4b58a03ce1495a555d0f/",
-      "category": "Used Cars",
-      "make": "Rox",
-      "model": "01",
-      "year": "2026",
-      "mileage": "0",
-      "date": "2026-09-30T14:40:00Z"
-    },
     {
       "id": "16952039",
       "title": "AED 530 EMI PM | MG ZS | STD | FREE ACCIDENT | LOW MILEAGE | 0% DOWNPAYMENT",
@@ -7003,9 +6989,71 @@
       "year": "2027",
       "mileage": "55",
       "date": "2026-12-04T07:34:04Z"
+    },
+    {
+      "id": "16841197",
+      "title": "WARRANTY AND SERVICE CONTRACT TILL 2027 | EXTENDED WHEELBASE | BLACK BADGE | ACCIDENT-FREE",
+      "old_price": 1799000,
+      "new_price": 1699000,
+      "drop_pct": 5.6,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/05/16/warranty-and-service-contract-till-2027-ex-2-269---c89e900f929a4cbdba4a543320f25791/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2024",
+      "mileage": "26000",
+      "date": "2026-12-04T16:40:56Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101177745",
+      "title": "Foton Mars 7 2025 Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-087---58a4cf93846545da8188e43878c3c6f7/",
+      "category": "Used Cars",
+      "make": "Foton",
+      "model": "Mars 7",
+      "year": "2025",
+      "mileage": "13807",
+      "price": 68000,
+      "first_seen": "2026-12-04T16:40:56Z"
+    },
+    {
+      "id": "101179463",
+      "title": "Rolls-Royce Ghost Extended 2026 | Certified Pre-Owned | Warranty",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/04/rolls-royce-ghost-extended-2026-certified--2-612---e5d20b7a94a54cd28e792045f99bdb5e/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Ghost Extended",
+      "year": "2026",
+      "mileage": "970",
+      "price": 1650000,
+      "first_seen": "2026-12-04T16:40:56Z"
+    },
+    {
+      "id": "101175019",
+      "title": "2027 iCaur V27 Flagship GCC Specs Export Price @ 118,000 AED",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/12/04/2027-icaur-v27-flagship-gcc-specs-export-p-2-689---ca3b3fb7b8ee4cb49b28ab6d0ea5e3e3/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "V27",
+      "year": "2027",
+      "mileage": "0",
+      "price": 118000,
+      "first_seen": "2026-12-04T16:40:56Z"
+    },
+    {
+      "id": "101178649",
+      "title": "2021 FORD BRONCO SPORT-Excellent Condition-Bank Finance Available",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/12/04/2021-ford-bronco-sport-excellent-condition-2-328---b083303c3e3e4a6eb6257484110083b9/",
+      "category": "Used Cars",
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "year": "2021",
+      "mileage": "52000",
+      "price": 55000,
+      "first_seen": "2026-12-04T16:40:56Z"
+    },
     {
       "id": "101167350",
       "title": "2014 GMC Sierra 1500 SLT GCC Specs 2014 GCC MODIFIED",
@@ -7597,13 +7645,13 @@
     {
       "id": "16841197",
       "title": "WARRANTY AND SERVICE CONTRACT TILL 2027 | EXTENDED WHEELBASE | BLACK BADGE | ACCIDENT-FREE",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/05/16/warranty-and-service-contract-till-2027-ex-2-745---c89e900f929a4cbdba4a543320f25791/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/05/16/warranty-and-service-contract-till-2027-ex-2-269---c89e900f929a4cbdba4a543320f25791/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2024",
       "mileage": "26000",
-      "price": 1799000,
+      "price": 1699000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -9601,13 +9649,13 @@
     {
       "id": "100809341",
       "title": "BRABUS SE 900 ROCKET | BRABUS CERTIFIED | BRAND NEW CONDITION | FULL OPTIONS",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-lamborghini-urus-se/2026/11/02/brabus-se-900-rocket-brabus-certified-bran-2-088---05eb852b9464437f85eed3915f3f12d3/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-lamborghini-urus-se/2026/11/02/brabus-se-900-rocket-brabus-certified-bran-2-947---05eb852b9464437f85eed3915f3f12d3/",
       "category": "Used Cars",
       "make": "BRABUS",
       "model": "900 - Lamborghini Urus SE",
       "year": "2026",
       "mileage": "0",
-      "price": 2449000,
+      "price": 2349000,
       "first_seen": "2026-11-02T17:52:59Z"
     },
     {
@@ -12956,54 +13004,6 @@
       "year": "2023",
       "mileage": "11000",
       "price": 1050000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100544050",
-      "title": "5,484 P.M |  X5 M-Kit | 0% Downpayment | UNDER WARRANTY!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/x5/2026/10/10/5484-pm-x5-m-kit-0-downpayment-under-warra-2-005---89169e626a494b2997b7083571df9175/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "X5",
-      "year": "2025",
-      "mileage": "5000",
-      "price": 279999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757162",
-      "title": "Honda CR-V EX 2015 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/cr-v/2026/10/28/honda-cr-v-ex-2015-gcc-specs-2-272---570e0cea8c974750a1624b6ea9bd0364/",
-      "category": "Used Cars",
-      "make": "Honda",
-      "model": "CR-V",
-      "year": "2015",
-      "mileage": "163000",
-      "price": 32500,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757021",
-      "title": "2025 G63 AMG | A22 | FULL OPTION | Carbon package",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/g-class/2026/10/28/2025-g63-amg-a22-full-option-carbon-packag-2-141---993b318c21e14c7e8b29214080f25db5/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "G-Class",
-      "year": "2025",
-      "mileage": "22640",
-      "price": 835000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100756978",
-      "title": "2023 Alfa Romeo Giulia Veloce | GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/alfa-romeo/giulia/2026/10/28/2023-alfa-romeo-giulia-veloce-gcc-specs-2-113---e69738967d834f4e961f9ab6470464da/",
-      "category": "Used Cars",
-      "make": "Alfa Romeo",
-      "model": "Giulia",
-      "year": "2023",
-      "mileage": "8000",
-      "price": 104999,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

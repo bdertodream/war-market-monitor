@@ -632154,7 +632154,7 @@
   "100809341": {
     "id": "100809341",
     "title": "BRABUS SE 900 ROCKET | BRABUS CERTIFIED | BRAND NEW CONDITION | FULL OPTIONS",
-    "price": 2449000,
+    "price": 2349000,
     "make": "BRABUS",
     "model": "900 - Lamborghini Urus SE",
     "year": "2026",
@@ -632163,12 +632163,16 @@
     "fuel_type": "Plug-in Hybrid",
     "area": "Sheikh Zayed Road",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-lamborghini-urus-se/2026/11/02/brabus-se-900-rocket-brabus-certified-bran-2-088---05eb852b9464437f85eed3915f3f12d3/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-lamborghini-urus-se/2026/11/02/brabus-se-900-rocket-brabus-certified-bran-2-947---05eb852b9464437f85eed3915f3f12d3/",
     "first_seen": "2026-11-02T17:52:59Z",
     "prices": [
       {
         "price": 2449000,
         "date": "2026-11-02T17:52:59Z"
+      },
+      {
+        "price": 2349000,
+        "date": "2026-12-04T16:40:56Z"
       }
     ],
     "date": "2026-11-02"
@@ -635218,7 +635222,7 @@
   "16841197": {
     "id": "16841197",
     "title": "WARRANTY AND SERVICE CONTRACT TILL 2027 | EXTENDED WHEELBASE | BLACK BADGE | ACCIDENT-FREE",
-    "price": 1799000,
+    "price": 1699000,
     "make": "Rolls-Royce",
     "model": "Phantom Extended",
     "year": "2024",
@@ -635227,12 +635231,16 @@
     "fuel_type": "Petrol",
     "area": "Sheikh Zayed Road",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/05/16/warranty-and-service-contract-till-2027-ex-2-745---c89e900f929a4cbdba4a543320f25791/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/05/16/warranty-and-service-contract-till-2027-ex-2-269---c89e900f929a4cbdba4a543320f25791/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
         "price": 1799000,
         "date": "2026-11-25T13:55:59Z"
+      },
+      {
+        "price": 1699000,
+        "date": "2026-12-04T16:40:56Z"
       }
     ],
     "date": "2026-10-31"
@@ -637164,5 +637172,93 @@
       }
     ],
     "date": "2026-12-03"
+  },
+  "101177745": {
+    "id": "101177745",
+    "title": "Foton Mars 7 2025 Chinese Specs",
+    "price": 68000,
+    "make": "Foton",
+    "model": "Mars 7",
+    "year": "2025",
+    "kilometers": "13807",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Diesel",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-087---58a4cf93846545da8188e43878c3c6f7/",
+    "first_seen": "2026-12-04T16:40:56Z",
+    "prices": [
+      {
+        "price": 68000,
+        "date": "2026-12-04T16:40:56Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "101179463": {
+    "id": "101179463",
+    "title": "Rolls-Royce Ghost Extended 2026 | Certified Pre-Owned | Warranty",
+    "price": 1650000,
+    "make": "Rolls-Royce",
+    "model": "Ghost Extended",
+    "year": "2026",
+    "kilometers": "970",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Jumeirah Village Circle (JVC)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/04/rolls-royce-ghost-extended-2026-certified--2-612---e5d20b7a94a54cd28e792045f99bdb5e/",
+    "first_seen": "2026-12-04T16:40:56Z",
+    "prices": [
+      {
+        "price": 1650000,
+        "date": "2026-12-04T16:40:56Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "101175019": {
+    "id": "101175019",
+    "title": "2027 iCaur V27 Flagship GCC Specs Export Price @ 118,000 AED",
+    "price": 118000,
+    "make": "iCaur",
+    "model": "V27",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/12/04/2027-icaur-v27-flagship-gcc-specs-export-p-2-689---ca3b3fb7b8ee4cb49b28ab6d0ea5e3e3/",
+    "first_seen": "2026-12-04T16:40:56Z",
+    "prices": [
+      {
+        "price": 118000,
+        "date": "2026-12-04T16:40:56Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "101178649": {
+    "id": "101178649",
+    "title": "2021 FORD BRONCO SPORT-Excellent Condition-Bank Finance Available",
+    "price": 55000,
+    "make": "Ford",
+    "model": "Bronco Sport",
+    "year": "2021",
+    "kilometers": "52000",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/12/04/2021-ford-bronco-sport-excellent-condition-2-328---b083303c3e3e4a6eb6257484110083b9/",
+    "first_seen": "2026-12-04T16:40:56Z",
+    "prices": [
+      {
+        "price": 55000,
+        "date": "2026-12-04T16:40:56Z"
+      }
+    ],
+    "date": "2026-12-04"
   }
 }
