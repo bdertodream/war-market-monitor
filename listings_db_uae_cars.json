@@ -633717,8 +633717,8 @@
   },
   "100984345": {
     "id": "100984345",
-    "title": "3,525 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
-    "price": 179999,
+    "title": "3,428 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
+    "price": 174999,
     "make": "Cadillac",
     "model": "Optiq",
     "year": "2025",
@@ -633727,7 +633727,7 @@
     "fuel_type": "Electric",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3525-pm-cadillac-warranty-scontract-0-down-2-993---32f12c8883274ea98a79c2b6493ed64c/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3428-pm-cadillac-warranty-scontract-0-down-2-336---32f12c8883274ea98a79c2b6493ed64c/",
     "first_seen": "2026-11-16T17:59:52Z",
     "prices": [
       {
@@ -633741,6 +633741,10 @@
       {
         "price": 179999,
         "date": "2026-11-29T16:46:18Z"
+      },
+      {
+        "price": 174999,
+        "date": "2026-12-05T12:58:59Z"
       }
     ],
     "date": "2026-11-16"
@@ -636802,7 +636806,7 @@
   "101114928": {
     "id": "101114928",
     "title": "2025 Citro\u00ebn C5 Aircross | GCC | 1.6 Turbo | Warranty Until 2030 | AED 74,900",
-    "price": 69900,
+    "price": 59900,
     "make": "Citroen",
     "model": "C5 Aircross",
     "year": "2025",
@@ -636811,12 +636815,16 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz Industrial Area 2",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-654---8b2ec612c21f4ca894fd9df6aaedd494/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-176---8b2ec612c21f4ca894fd9df6aaedd494/",
     "first_seen": "2026-11-28T22:24:32Z",
     "prices": [
       {
         "price": 69900,
         "date": "2026-11-28T22:24:32Z"
+      },
+      {
+        "price": 59900,
+        "date": "2026-12-05T12:58:59Z"
       }
     ],
     "date": "2026-11-28"
@@ -637176,7 +637184,7 @@
   "101177745": {
     "id": "101177745",
     "title": "Foton Mars 7 2025 Chinese Specs",
-    "price": 68000,
+    "price": 64000,
     "make": "Foton",
     "model": "Mars 7",
     "year": "2025",
@@ -637185,12 +637193,16 @@
     "fuel_type": "Diesel",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-087---58a4cf93846545da8188e43878c3c6f7/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-332---58a4cf93846545da8188e43878c3c6f7/",
     "first_seen": "2026-12-04T16:40:56Z",
     "prices": [
       {
         "price": 68000,
         "date": "2026-12-04T16:40:56Z"
+      },
+      {
+        "price": 64000,
+        "date": "2026-12-05T12:58:59Z"
       }
     ],
     "date": "2026-12-04"
@@ -637304,5 +637316,27 @@
       }
     ],
     "date": "2026-12-04"
+  },
+  "101184652": {
+    "id": "101184652",
+    "title": "AED 1,118/month | Okavango GF | Manufacturer Warranty | GCC Specs | REF#G02048",
+    "price": 68000,
+    "make": "Geely",
+    "model": "Okavango",
+    "year": "2025",
+    "kilometers": "50158",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Dubai Festival City",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/12/05/aed-1118month-okavango-gf-manufacturer-war-2-119---bdd1d1155dc343adae904998b9ee7abf/",
+    "first_seen": "2026-12-05T12:58:59Z",
+    "prices": [
+      {
+        "price": 68000,
+        "date": "2026-12-05T12:58:59Z"
+      }
+    ],
+    "date": "2026-12-05"
   }
 }

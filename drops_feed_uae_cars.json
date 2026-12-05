@@ -1,37 +1,9 @@
 {
-  "total_tracked": 26693,
-  "total_drops": 500,
-  "total_new": 26693,
-  "last_updated": "2026-12-05T02:17:11Z",
+  "total_tracked": 26694,
+  "total_drops": 502,
+  "total_new": 26694,
+  "last_updated": "2026-12-05T12:58:59Z",
   "drops": [
-    {
-      "id": "16952039",
-      "title": "AED 530 EMI PM | MG ZS | STD | FREE ACCIDENT | LOW MILEAGE | 0% DOWNPAYMENT",
-      "old_price": 34500,
-      "new_price": 32000,
-      "drop_pct": 7.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mg/zs/2026/08/23/aed-530-emi-pm-mg-zs-std-free-accident-low-2-827---ae822a127b274f0c8072e39a1dc4faf1/",
-      "category": "Used Cars",
-      "make": "MG",
-      "model": "ZS",
-      "year": "2023",
-      "mileage": "83000",
-      "date": "2026-09-30T14:40:00Z"
-    },
-    {
-      "id": "16836592",
-      "title": "2019 DODGE CHALLENGER 3.6L V6 WITH SRT KIT AMERICAN SPECIFICATION IN VERY EXCELLENT CONDITION",
-      "old_price": 39500,
-      "new_price": 37500,
-      "drop_pct": 5.1,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/dodge/challenger/2026/05/12/2019-dodge-challenger-36l-v6-with-srt-kit--2-770---f02f4efa746940eaa85a0842ad1281f2/",
-      "category": "Used Cars",
-      "make": "Dodge",
-      "model": "Challenger",
-      "year": "2019",
-      "mileage": "73000",
-      "date": "2026-09-30T14:40:00Z"
-    },
     {
       "id": "16964996",
       "title": "Mercedes-Benz GLE Coupe 53 AMG 2026 | GCC Specs | Brand New",
@@ -7003,9 +6975,49 @@
       "year": "2024",
       "mileage": "26000",
       "date": "2026-12-04T16:40:56Z"
+    },
+    {
+      "id": "101177745",
+      "title": "Foton Mars 7 2025 Chinese Specs",
+      "old_price": 68000,
+      "new_price": 64000,
+      "drop_pct": 5.9,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-332---58a4cf93846545da8188e43878c3c6f7/",
+      "category": "Used Cars",
+      "make": "Foton",
+      "model": "Mars 7",
+      "year": "2025",
+      "mileage": "13807",
+      "date": "2026-12-05T12:58:59Z"
+    },
+    {
+      "id": "101114928",
+      "title": "2025 Citro\u00ebn C5 Aircross | GCC | 1.6 Turbo | Warranty Until 2030 | AED 74,900",
+      "old_price": 69900,
+      "new_price": 59900,
+      "drop_pct": 14.3,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-176---8b2ec612c21f4ca894fd9df6aaedd494/",
+      "category": "Used Cars",
+      "make": "Citroen",
+      "model": "C5 Aircross",
+      "year": "2025",
+      "mileage": "30800",
+      "date": "2026-12-05T12:58:59Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101184652",
+      "title": "AED 1,118/month | Okavango GF | Manufacturer Warranty | GCC Specs | REF#G02048",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/12/05/aed-1118month-okavango-gf-manufacturer-war-2-119---bdd1d1155dc343adae904998b9ee7abf/",
+      "category": "Used Cars",
+      "make": "Geely",
+      "model": "Okavango",
+      "year": "2025",
+      "mileage": "50158",
+      "price": 68000,
+      "first_seen": "2026-12-05T12:58:59Z"
+    },
     {
       "id": "101180039",
       "title": "1973 BMW 3.0 CS (E9)",
@@ -7033,13 +7045,13 @@
     {
       "id": "101177745",
       "title": "Foton Mars 7 2025 Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-087---58a4cf93846545da8188e43878c3c6f7/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-332---58a4cf93846545da8188e43878c3c6f7/",
       "category": "Used Cars",
       "make": "Foton",
       "model": "Mars 7",
       "year": "2025",
       "mileage": "13807",
-      "price": 68000,
+      "price": 64000,
       "first_seen": "2026-12-04T16:40:56Z"
     },
     {
@@ -7297,13 +7309,13 @@
     {
       "id": "101114928",
       "title": "2025 Citro\u00ebn C5 Aircross | GCC | 1.6 Turbo | Warranty Until 2030 | AED 74,900",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-654---8b2ec612c21f4ca894fd9df6aaedd494/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/11/28/2025-citroen-c5-aircross-gcc-16-turbo-warr-2-176---8b2ec612c21f4ca894fd9df6aaedd494/",
       "category": "Used Cars",
       "make": "Citroen",
       "model": "C5 Aircross",
       "year": "2025",
       "mileage": "30800",
-      "price": 69900,
+      "price": 59900,
       "first_seen": "2026-11-28T22:24:32Z"
     },
     {
@@ -8832,14 +8844,14 @@
     },
     {
       "id": "100984345",
-      "title": "3,525 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3525-pm-cadillac-warranty-scontract-0-down-2-993---32f12c8883274ea98a79c2b6493ed64c/",
+      "title": "3,428 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3428-pm-cadillac-warranty-scontract-0-down-2-336---32f12c8883274ea98a79c2b6493ed64c/",
       "category": "Used Cars",
       "make": "Cadillac",
       "model": "Optiq",
       "year": "2025",
       "mileage": "15000",
-      "price": 179999,
+      "price": 174999,
       "first_seen": "2026-11-16T17:59:52Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2014",
       "mileage": "178000",
       "price": 28500,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100572971",
-      "title": "4,563 P.M | Landrover Defender P400 130 | 0% Downpayment | WARRANTY!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/defender/2026/10/12/4563-pm-landrover-defender-p400-130-0-down-2-183---d4757f1eb9c544ee9b2e56c62c8938d4/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Defender",
-      "year": "2023",
-      "mileage": "107000",
-      "price": 232999,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
