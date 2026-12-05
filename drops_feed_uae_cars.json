@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26691,
-  "total_drops": 501,
-  "total_new": 26691,
-  "last_updated": "2026-12-04T16:40:56Z",
+  "total_tracked": 26693,
+  "total_drops": 500,
+  "total_new": 26693,
+  "last_updated": "2026-12-05T02:17:11Z",
   "drops": [
     {
       "id": "16952039",
@@ -7007,6 +7007,30 @@
   ],
   "new_listings": [
     {
+      "id": "101180039",
+      "title": "1973 BMW 3.0 CS (E9)",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/30-cs/2026/12/04/1973-bmw-30-cs-e9-2-817---c38cabe3918b4e01bb983234fc642c98/",
+      "category": "Used Cars",
+      "make": "BMW",
+      "model": "3.0 CS",
+      "year": "1973",
+      "mileage": "33012",
+      "price": 400000,
+      "first_seen": "2026-12-05T02:17:11Z"
+    },
+    {
+      "id": "101179604",
+      "title": "Rolls-Royce Cullinan Black Badge 2026 | Certified Pre-Owned | Warranty and Service",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/rolls-royce-cullinan-black-badge-2026-cert-2-442---76825ee463334c26b290047a3612bbe6/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2026",
+      "mileage": "1478",
+      "price": 2250000,
+      "first_seen": "2026-12-05T02:17:11Z"
+    },
+    {
       "id": "101177745",
       "title": "Foton Mars 7 2025 Chinese Specs",
       "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-087---58a4cf93846545da8188e43878c3c6f7/",
@@ -12980,30 +13004,6 @@
       "year": "2023",
       "mileage": "107000",
       "price": 232999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757329",
-      "title": "Bentley Continental GT V8 Millionaire 2024 European Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bentley/continental/2026/10/28/bentley-continental-gt-v8-millionaire-2024-2-654---7863f922ac894e57b6a052b43d99cd09/",
-      "category": "Used Cars",
-      "make": "Bentley",
-      "model": "Continental",
-      "year": "2024",
-      "mileage": "15750",
-      "price": 800000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757266",
-      "title": "2023 Ferrari F8 Spider V8 Turbo HELE European Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/f8-spider/2026/10/28/2023-ferrari-f8-spider-v8-turbo-hele-europ-2-402---9f248d91844746c7916af2d2e68e4a5a/",
-      "category": "Used Cars",
-      "make": "Ferrari",
-      "model": "F8 Spider",
-      "year": "2023",
-      "mileage": "11000",
-      "price": 1050000,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

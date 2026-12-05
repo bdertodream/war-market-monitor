@@ -637260,5 +637260,49 @@
       }
     ],
     "date": "2026-12-04"
+  },
+  "101180039": {
+    "id": "101180039",
+    "title": "1973 BMW 3.0 CS (E9)",
+    "price": 400000,
+    "make": "BMW",
+    "model": "3.0 CS",
+    "year": "1973",
+    "kilometers": "33012",
+    "body_type": "Coupe",
+    "fuel_type": "Petrol",
+    "area": "Dubai Production City (IMPZ)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/30-cs/2026/12/04/1973-bmw-30-cs-e9-2-817---c38cabe3918b4e01bb983234fc642c98/",
+    "first_seen": "2026-12-05T02:17:11Z",
+    "prices": [
+      {
+        "price": 400000,
+        "date": "2026-12-05T02:17:11Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "101179604": {
+    "id": "101179604",
+    "title": "Rolls-Royce Cullinan Black Badge 2026 | Certified Pre-Owned | Warranty and Service",
+    "price": 2250000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2026",
+    "kilometers": "1478",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Jumeirah Village Circle (JVC)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/rolls-royce-cullinan-black-badge-2026-cert-2-442---76825ee463334c26b290047a3612bbe6/",
+    "first_seen": "2026-12-05T02:17:11Z",
+    "prices": [
+      {
+        "price": 2250000,
+        "date": "2026-12-05T02:17:11Z"
+      }
+    ],
+    "date": "2026-12-04"
   }
 }
