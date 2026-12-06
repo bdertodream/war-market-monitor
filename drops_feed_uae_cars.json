@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26694,
+  "total_tracked": 26696,
   "total_drops": 500,
-  "total_new": 26694,
-  "last_updated": "2026-12-06T06:01:08Z",
+  "total_new": 26696,
+  "last_updated": "2026-12-06T16:51:20Z",
   "drops": [
     {
       "id": "16964996",
@@ -7007,6 +7007,30 @@
   ],
   "new_listings": [
     {
+      "id": "101180613",
+      "title": "Rolls-Royce Cullinan Series II 2025 | 17,100 km | US Specs | Free Carfax",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/rolls-royce-cullinan-series-ii-2025-17100--2-665---bbd3a1617db74b18b61b25dfe08f0b8c/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2025",
+      "mileage": "17100",
+      "price": 1683500,
+      "first_seen": "2026-12-06T16:51:20Z"
+    },
+    {
+      "id": "101004956",
+      "title": "1983 Buick Electra Limited | 58k Miles | Very clean & well maintained",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/buick/electra/2026/11/18/1983-buick-electra-limited-58k-miles-very--2-153---d650af5bb9244243911d03df11652306/",
+      "category": "Used Cars",
+      "make": "Buick",
+      "model": "Electra",
+      "year": "1983",
+      "mileage": "93000",
+      "price": 50000,
+      "first_seen": "2026-12-06T16:51:20Z"
+    },
+    {
       "id": "101184652",
       "title": "AED 1,118/month | Okavango GF | Manufacturer Warranty | GCC Specs | REF#G02048",
       "url": "https://dubai.dubizzle.com/motors/used-cars/geely/okavango/2026/12/05/aed-1118month-okavango-gf-manufacturer-war-2-119---bdd1d1155dc343adae904998b9ee7abf/",
@@ -7837,13 +7861,13 @@
     {
       "id": "16969985",
       "title": "ZENITH COLLECTION | PHANTOM DROPHEAD | TWO TONE INTERIOR | WARRANTY AVAILABLE",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/09/08/zenith-collection-phantom-drophead-two-ton-2-277---4385f023de7c4437ad69af86694593b3/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/09/08/zenith-collection-phantom-drophead-two-ton-2-193---4385f023de7c4437ad69af86694593b3/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Drophead Coupe",
       "year": "2017",
       "mileage": "5000",
-      "price": 4500000,
+      "price": 4290000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "2025",
       "mileage": "5000",
       "price": 479999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100743882",
-      "title": "1,626 P.M |  Edge SEL | 0% Downpayment | AGENCY WARRANTY 2029!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/edge/2026/10/27/1626-pm-edge-sel-0-downpayment-agency-warr-2-115---9d512d1669ea4b8796a93cd5a636b6d5/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Edge",
-      "year": "2023",
-      "mileage": "73",
-      "price": 82999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757371",
-      "title": "Honda CR-V EX-L 2014 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/cr-v/2026/10/28/honda-cr-v-ex-l-2014-gcc-specs-2-794---c70365871b3a49a09703acbe94177fa1/",
-      "category": "Used Cars",
-      "make": "Honda",
-      "model": "CR-V",
-      "year": "2014",
-      "mileage": "178000",
-      "price": 28500,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

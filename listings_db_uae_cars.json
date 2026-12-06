@@ -635516,7 +635516,7 @@
   "16969985": {
     "id": "16969985",
     "title": "ZENITH COLLECTION | PHANTOM DROPHEAD | TWO TONE INTERIOR | WARRANTY AVAILABLE",
-    "price": 4500000,
+    "price": 4290000,
     "make": "Rolls-Royce",
     "model": "Phantom Drophead Coupe",
     "year": "2017",
@@ -635525,12 +635525,16 @@
     "fuel_type": "Petrol",
     "area": "Al Safa",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/09/08/zenith-collection-phantom-drophead-two-ton-2-277---4385f023de7c4437ad69af86694593b3/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/09/08/zenith-collection-phantom-drophead-two-ton-2-193---4385f023de7c4437ad69af86694593b3/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
         "price": 4500000,
         "date": "2026-11-25T13:55:59Z"
+      },
+      {
+        "price": 4290000,
+        "date": "2026-12-06T16:51:20Z"
       }
     ],
     "date": "2026-11-07"
@@ -637338,5 +637342,49 @@
       }
     ],
     "date": "2026-12-05"
+  },
+  "101180613": {
+    "id": "101180613",
+    "title": "Rolls-Royce Cullinan Series II 2025 | 17,100 km | US Specs | Free Carfax",
+    "price": 1683500,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2025",
+    "kilometers": "17100",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Business Bay",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/rolls-royce-cullinan-series-ii-2025-17100--2-665---bbd3a1617db74b18b61b25dfe08f0b8c/",
+    "first_seen": "2026-12-06T16:51:20Z",
+    "prices": [
+      {
+        "price": 1683500,
+        "date": "2026-12-06T16:51:20Z"
+      }
+    ],
+    "date": "2026-12-05"
+  },
+  "101004956": {
+    "id": "101004956",
+    "title": "1983 Buick Electra Limited | 58k Miles | Very clean & well maintained",
+    "price": 50000,
+    "make": "Buick",
+    "model": "Electra",
+    "year": "1983",
+    "kilometers": "93000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Cedre Villas",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/buick/electra/2026/11/18/1983-buick-electra-limited-58k-miles-very--2-153---d650af5bb9244243911d03df11652306/",
+    "first_seen": "2026-12-06T16:51:20Z",
+    "prices": [
+      {
+        "price": 50000,
+        "date": "2026-12-06T16:51:20Z"
+      }
+    ],
+    "date": "2026-12-06"
   }
 }
