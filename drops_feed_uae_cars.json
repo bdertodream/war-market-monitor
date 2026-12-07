@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26696,
-  "total_drops": 500,
-  "total_new": 26696,
-  "last_updated": "2026-12-07T01:46:00Z",
+  "total_tracked": 26698,
+  "total_drops": 501,
+  "total_new": 26698,
+  "last_updated": "2026-12-07T14:44:27Z",
   "drops": [
-    {
-      "id": "16964996",
-      "title": "Mercedes-Benz GLE Coupe 53 AMG 2026 | GCC Specs | Brand New",
-      "old_price": 485000,
-      "new_price": 455000,
-      "drop_pct": 6.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/gle-coupe/2026/09/04/mercedes-benz-gle-coupe-53-amg-2026-gcc-sp-2-654---08b81a55c9384e75b312ec3f444f639d/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "GLE Coupe",
-      "year": "2026",
-      "mileage": "0",
-      "date": "2026-09-30T20:35:41Z"
-    },
     {
       "id": "100339401",
       "title": "2026 Mercedes-Benz GLE Coupe GLE 53 AMG GCC Specs",
@@ -7003,9 +6989,47 @@
       "year": "2025",
       "mileage": "30800",
       "date": "2026-12-05T12:58:59Z"
+    },
+    {
+      "id": "101177745",
+      "title": "Foton Mars 7 2025 Chinese Specs",
+      "old_price": 64000,
+      "new_price": 59000,
+      "drop_pct": 7.8,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-700---58a4cf93846545da8188e43878c3c6f7/",
+      "category": "Used Cars",
+      "make": "Foton",
+      "model": "Mars 7",
+      "year": "2025",
+      "mileage": "13807",
+      "date": "2026-12-07T14:44:27Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101208622",
+      "title": "2027 iCaur 03T GCC Specs Export Price @ 105,000 AED",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/12/07/2027-icaur-03t-gcc-specs-export-price-1050-2-622---19c1a1b7b7744ca89868f246200cb1b6/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "03T",
+      "year": "2027",
+      "mileage": "0",
+      "price": 105000,
+      "first_seen": "2026-12-07T14:44:27Z"
+    },
+    {
+      "id": "101211266",
+      "title": "212 T01 Adventurer | AED 1,429 Monthly | 4 Year Dealership Warranty | Free Courtesy Car Included",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/07/212-t01-adventurer-aed-1429-monthly-4-year-2-428---09f0035117a546a6a4fcdade17725025/",
+      "category": "Used Cars",
+      "make": "212",
+      "model": "T01",
+      "year": "2026",
+      "mileage": "11062",
+      "price": 88999,
+      "first_seen": "2026-12-07T14:44:27Z"
+    },
     {
       "id": "101180613",
       "title": "Rolls-Royce Cullinan Series II 2025 | 17,100 km | US Specs | Free Carfax",
@@ -7069,13 +7093,13 @@
     {
       "id": "101177745",
       "title": "Foton Mars 7 2025 Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-332---58a4cf93846545da8188e43878c3c6f7/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-700---58a4cf93846545da8188e43878c3c6f7/",
       "category": "Used Cars",
       "make": "Foton",
       "model": "Mars 7",
       "year": "2025",
       "mileage": "13807",
-      "price": 64000,
+      "price": 59000,
       "first_seen": "2026-12-04T16:40:56Z"
     },
     {
@@ -8053,13 +8077,13 @@
     {
       "id": "100952523",
       "title": "GMC HUMMER - EV Edition 1 - 2023 - FULLY LOADED - EXCELLENT CONDITION",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/11/13/gmc-hummer-ev-edition-1-2023-fully-loaded--2-928---33f6687ab1c046e9809fb429f3a880e6/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/11/13/gmc-hummer-ev-edition-1-2023-fully-loaded--2-660---33f6687ab1c046e9809fb429f3a880e6/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Hummer EV Pickup",
       "year": "2023",
       "mileage": "35000",
-      "price": 310000,
+      "price": 305000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -8197,13 +8221,13 @@
     {
       "id": "100963039",
       "title": "2015 GMC Yukon XL Denali GCC Specs Single Owner Used 100% Original Paint Well Maintained",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-173---d2eefa9b583542e4bc518a8532ed8072/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-599---d2eefa9b583542e4bc518a8532ed8072/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Yukon XL",
       "year": "2015",
       "mileage": "207000",
-      "price": 69000,
+      "price": 67000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -8389,13 +8413,13 @@
     {
       "id": "100873917",
       "title": "GCC SPECS WARRANTY + S.C - 2026 ROLLS-ROYCE GHOST SERIES II - BESPOKE INTERIOR - STARLIGHT HEADLINER",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/11/06/gcc-specs-warranty-sc-2026-rolls-royce-gho-2-945---0d1784200eab4ef0b75dfededdaeb5e2/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/11/06/gcc-specs-warranty-sc-2026-rolls-royce-gho-2-110---0d1784200eab4ef0b75dfededdaeb5e2/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Series II",
       "year": "2026",
       "mileage": "3000",
-      "price": 1395000,
+      "price": 1379000,
       "first_seen": "2026-11-24T19:22:33Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "2024",
       "mileage": "57000",
       "price": 109999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100537137",
-      "title": "4,309 P.M |  Macan | 0% Downpayment | Excellent Condition!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/porsche/macan/2026/10/09/4309-pm-macan-0-downpayment-excellent-cond-2-252---f38a3fdd01dc47b49cafffeb2bc3ace7/",
-      "category": "Used Cars",
-      "make": "Porsche",
-      "model": "Macan",
-      "year": "2023",
-      "mileage": "53000",
-      "price": 219999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100686058",
-      "title": "9,400 P.M |  Cayenne S | 0% Downpayment | WARRANTY",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/porsche/cayenne/2026/10/22/9400-pm-cayenne-s-0-downpayment-warranty-2-725---bb0a224f0c544906a4b49043788a4c08/",
-      "category": "Used Cars",
-      "make": "Porsche",
-      "model": "Cayenne",
-      "year": "2025",
-      "mileage": "5000",
-      "price": 479999,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

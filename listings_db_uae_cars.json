@@ -634870,7 +634870,7 @@
   "100873917": {
     "id": "100873917",
     "title": "GCC SPECS WARRANTY + S.C - 2026 ROLLS-ROYCE GHOST SERIES II - BESPOKE INTERIOR - STARLIGHT HEADLINER",
-    "price": 1395000,
+    "price": 1379000,
     "make": "Rolls-Royce",
     "model": "Ghost Series II",
     "year": "2026",
@@ -634879,12 +634879,16 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz Industrial Area 3",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/11/06/gcc-specs-warranty-sc-2026-rolls-royce-gho-2-945---0d1784200eab4ef0b75dfededdaeb5e2/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/11/06/gcc-specs-warranty-sc-2026-rolls-royce-gho-2-110---0d1784200eab4ef0b75dfededdaeb5e2/",
     "first_seen": "2026-11-24T19:22:33Z",
     "prices": [
       {
         "price": 1395000,
         "date": "2026-11-24T19:22:33Z"
+      },
+      {
+        "price": 1379000,
+        "date": "2026-12-07T14:44:27Z"
       }
     ],
     "date": "2026-11-20"
@@ -635876,7 +635880,7 @@
   "100952523": {
     "id": "100952523",
     "title": "GMC HUMMER - EV Edition 1 - 2023 - FULLY LOADED - EXCELLENT CONDITION",
-    "price": 310000,
+    "price": 305000,
     "make": "GMC",
     "model": "Hummer EV Pickup",
     "year": "2023",
@@ -635885,12 +635889,16 @@
     "fuel_type": "Electric",
     "area": "Ras Al Khor Industrial 3",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/11/13/gmc-hummer-ev-edition-1-2023-fully-loaded--2-928---33f6687ab1c046e9809fb429f3a880e6/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/11/13/gmc-hummer-ev-edition-1-2023-fully-loaded--2-660---33f6687ab1c046e9809fb429f3a880e6/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
         "price": 310000,
         "date": "2026-11-25T13:55:59Z"
+      },
+      {
+        "price": 305000,
+        "date": "2026-12-07T14:44:27Z"
       }
     ],
     "date": "2026-11-13"
@@ -636156,7 +636164,7 @@
   "100963039": {
     "id": "100963039",
     "title": "2015 GMC Yukon XL Denali GCC Specs Single Owner Used 100% Original Paint Well Maintained",
-    "price": 69000,
+    "price": 67000,
     "make": "GMC",
     "model": "Yukon XL",
     "year": "2015",
@@ -636165,7 +636173,7 @@
     "fuel_type": "Petrol",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-173---d2eefa9b583542e4bc518a8532ed8072/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-599---d2eefa9b583542e4bc518a8532ed8072/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
@@ -636175,6 +636183,10 @@
       {
         "price": 69000,
         "date": "2026-12-02T05:26:45Z"
+      },
+      {
+        "price": 67000,
+        "date": "2026-12-07T14:44:27Z"
       }
     ],
     "date": "2026-11-14"
@@ -637188,7 +637200,7 @@
   "101177745": {
     "id": "101177745",
     "title": "Foton Mars 7 2025 Chinese Specs",
-    "price": 64000,
+    "price": 59000,
     "make": "Foton",
     "model": "Mars 7",
     "year": "2025",
@@ -637197,7 +637209,7 @@
     "fuel_type": "Diesel",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-332---58a4cf93846545da8188e43878c3c6f7/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/04/foton-mars-7-2025-chinese-specs-2-700---58a4cf93846545da8188e43878c3c6f7/",
     "first_seen": "2026-12-04T16:40:56Z",
     "prices": [
       {
@@ -637207,6 +637219,10 @@
       {
         "price": 64000,
         "date": "2026-12-05T12:58:59Z"
+      },
+      {
+        "price": 59000,
+        "date": "2026-12-07T14:44:27Z"
       }
     ],
     "date": "2026-12-04"
@@ -637386,5 +637402,49 @@
       }
     ],
     "date": "2026-12-06"
+  },
+  "101208622": {
+    "id": "101208622",
+    "title": "2027 iCaur 03T GCC Specs Export Price @ 105,000 AED",
+    "price": 105000,
+    "make": "iCaur",
+    "model": "03T",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Electric",
+    "area": "Ras Al Khor",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/12/07/2027-icaur-03t-gcc-specs-export-price-1050-2-622---19c1a1b7b7744ca89868f246200cb1b6/",
+    "first_seen": "2026-12-07T14:44:27Z",
+    "prices": [
+      {
+        "price": 105000,
+        "date": "2026-12-07T14:44:27Z"
+      }
+    ],
+    "date": "2026-12-07"
+  },
+  "101211266": {
+    "id": "101211266",
+    "title": "212 T01 Adventurer | AED 1,429 Monthly | 4 Year Dealership Warranty | Free Courtesy Car Included",
+    "price": 88999,
+    "make": "212",
+    "model": "T01",
+    "year": "2026",
+    "kilometers": "11062",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/07/212-t01-adventurer-aed-1429-monthly-4-year-2-428---09f0035117a546a6a4fcdade17725025/",
+    "first_seen": "2026-12-07T14:44:27Z",
+    "prices": [
+      {
+        "price": 88999,
+        "date": "2026-12-07T14:44:27Z"
+      }
+    ],
+    "date": "2026-12-07"
   }
 }
