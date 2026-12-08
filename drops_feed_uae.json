@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 33555,
+  "total_tracked": 33563,
   "total_drops": 500,
-  "total_new": 33555,
+  "total_new": 33563,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,94 @@
   ],
   "new_listings": [
     {
+      "id": "18382817",
+      "title": "Lake View | Upgraded | Rare Layout",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/1/lake-view-upgraded-rare-layout-2-279067/",
+      "area": "The Meadows",
+      "category": "Villa",
+      "size": "4763",
+      "bedrooms": "4",
+      "price": 22000000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "18398791",
+      "title": "Motivated | 10,000 Sq.ft Plot | Renovation Project",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/7/motivated-10000-sqft-plot-renovation-pr-2-310711/",
+      "area": "The Meadows",
+      "category": "Villa",
+      "size": "4099",
+      "bedrooms": "4",
+      "price": 12000000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "18398784",
+      "title": "Lake View | Trophy Villa | Fully Upgraded",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/7/lake-view-trophy-villa-fully-upgraded-2-161378/",
+      "area": "The Meadows",
+      "category": "Villa",
+      "size": "4918",
+      "bedrooms": "6",
+      "price": 22995000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "18218850",
+      "title": "Upgraded | Extended | 5 Bed | Pool | Vacant",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/27/upgraded-extended-5-bed-pool-vacant-2-233173/",
+      "area": "Arabian Ranches",
+      "category": "Villa",
+      "size": "4515",
+      "bedrooms": "5",
+      "price": 13495000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "18385801",
+      "title": "Walk to JESS | Huge Plot | Best location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/2/walk-to-jess-huge-plot-best-location-2-295908/",
+      "area": "Arabian Ranches",
+      "category": "Villa",
+      "size": "4909",
+      "bedrooms": "5",
+      "price": 11490000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "17846373",
+      "title": "Stunning 2-Bedroom Golf Course View | Mid Floor",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/8/10/stunning-2-bedroom-golf-course-view-mid-2-157611/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "1315",
+      "bedrooms": "2",
+      "price": 2520000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "9840302",
+      "title": "Fitted Furnished Office | Tamani Arts | Downtown City View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/10/16/fitted-furnished-office-tamani-arts-dow-2-277710/",
+      "area": "Business Bay",
+      "category": "Office",
+      "size": "314",
+      "bedrooms": "",
+      "price": 875000,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "9821595",
+      "title": "Best Location | G + Unlimited | | Mixed Used Plot",
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/7/best-location-g-unlimited-mixed-used-pl-2-237442/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Land",
+      "size": "17660",
+      "bedrooms": "",
+      "price": 50000000,
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "18383445",
       "title": "Exclusive 3BR | Burj & Fountain Views | Vacant",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/1/exclusive-3br-burj-fountain-views-vacan-2-161572/",
@@ -8776,7 +8864,7 @@
       "category": "Apartment",
       "size": "1787",
       "bedrooms": "3",
-      "price": 3950000,
+      "price": 3900000,
       "first_seen": "2026-12-05"
     },
     {
@@ -12419,96 +12507,8 @@
       "bedrooms": "0",
       "price": 1220000,
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18228624",
-      "title": "Bestdeal for Investor | Even for End User | Ready To Move | Inquire Now",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/28/vacant-1bhk-ready-to-move-inquire-now-2-148926/",
-      "area": "Jumeirah Village Circle (JVC)",
-      "category": "Apartment",
-      "size": "925",
-      "bedrooms": "1",
-      "price": 835000,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18384791",
-      "title": "TRUE CORNER UNIT | UPGRADED | EXTENDED | VASTU",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/2/true-corner-unit-upgraded-extended-vast-2-229801/",
-      "area": "Mudon",
-      "category": "Townhouse",
-      "size": "2479",
-      "bedrooms": "4",
-      "price": 4375000,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18336883",
-      "title": "Single Row | Vacant | Golf Course Living",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/11/21/single-row-vacant-golf-course-living-2-797742/",
-      "area": "Dubai South",
-      "category": "Townhouse",
-      "size": "2081",
-      "bedrooms": "3",
-      "price": 2575000,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18130592",
-      "title": "Rare Corner | Front Row | VOT | 4 Bedroom",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/9/rare-corner-front-row-vot-4-bedroom-2-194408/",
-      "area": "Al Barari",
-      "category": "Villa",
-      "size": "4740",
-      "bedrooms": "4",
-      "price": 10500000,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "17972540",
-      "title": "Investor Deal | Strong Rental Yield Potential",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/9/8/investor-deal-strong-rental-yield-poten-2-586991/",
-      "area": "Jumeirah Village Circle (JVC)",
-      "category": "Apartment",
-      "size": "467",
-      "bedrooms": "0",
-      "price": 549999,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18336877",
-      "title": "Corner Unit | Large Plot | Brand New",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/21/corner-unit-large-plot-brand-new-2-991558/",
-      "area": "Dubai South",
-      "category": "Villa",
-      "size": "3073",
-      "bedrooms": "3",
-      "price": 4700000,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18327486",
-      "title": "Freehold | Handover in 1 Month | Chiller Free | 2BR + Maid's Room",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/19/near-handover-2080-payment-plan-semi-fu-2-327574/",
-      "area": "Nad Al Hamar",
-      "category": "Apartment",
-      "size": "1052",
-      "bedrooms": "2",
-      "price": 1445000,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "18312804",
-      "title": "SNAGGING DONE| READY| LAGOON VIEW",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/11/16/prime-location-snagging-done-ready-lago-2-302461/",
-      "area": "DAMAC Lagoons",
-      "category": "Townhouse",
-      "size": "3111",
-      "bedrooms": "5",
-      "price": 3600000,
-      "first_seen": "2026-12-03"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-08"
 }
