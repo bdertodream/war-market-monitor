@@ -1,37 +1,9 @@
 {
-  "total_tracked": 26698,
-  "total_drops": 500,
-  "total_new": 26698,
-  "last_updated": "2026-12-08T04:50:10Z",
+  "total_tracked": 26700,
+  "total_drops": 502,
+  "total_new": 26700,
+  "last_updated": "2026-12-08T20:02:51Z",
   "drops": [
-    {
-      "id": "100339401",
-      "title": "2026 Mercedes-Benz GLE Coupe GLE 53 AMG GCC Specs",
-      "old_price": 485000,
-      "new_price": 455000,
-      "drop_pct": 6.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/gle-coupe/2026/09/22/2026-mercedes-benz-gle-coupe-gle-53-amg-gc-2-335---d2f9d1cfc1954deaa845b091369b60f5/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "GLE Coupe",
-      "year": "2026",
-      "mileage": "0",
-      "date": "2026-09-30T20:35:41Z"
-    },
-    {
-      "id": "16635622",
-      "title": "BMW | 2019 | X1 | FULL OPTION |TURBO ENG",
-      "old_price": 53000,
-      "new_price": 48000,
-      "drop_pct": 9.4,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/x1/2025/11/13/bmw-2019-x1-full-option-turbo-eng-2-921---5440ef728951436ba800f20b270eda1a/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "X1",
-      "year": "2019",
-      "mileage": "90340",
-      "date": "2026-10-01T04:26:46Z"
-    },
     {
       "id": "16826619",
       "title": "Land Rover Range Rover Supercharged 2016 - GCC Specs",
@@ -7003,9 +6975,61 @@
       "year": "2025",
       "mileage": "13807",
       "date": "2026-12-07T14:44:27Z"
+    },
+    {
+      "id": "16961045",
+      "title": "2026 ROLLS ROYCE PHANTOM  EXTENDED WHEEL BASE / GCC SPECS / DEALER WARRANTY AND SERVICE",
+      "old_price": 3349000,
+      "new_price": 3149000,
+      "drop_pct": 6.0,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/09/01/2026-rolls-royce-phantom-extended-wheel-ba-2-408---b95f21e230c44d5e9d00461db466416f/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2026",
+      "mileage": "54",
+      "date": "2026-12-08T20:02:51Z"
+    },
+    {
+      "id": "100687206",
+      "title": "BUICK VELIE 6 PLUG IN HYBRID BRAND NEW (0 KM)",
+      "old_price": 45000,
+      "new_price": 35000,
+      "drop_pct": 22.2,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/buick/velite-6/2026/10/22/buick-velie-6-plug-in-hybrid-brand-new-0-k-2-599---d6570ed743fb46008ac69aa675de9597/",
+      "category": "Used Cars",
+      "make": "Buick",
+      "model": "Velite 6",
+      "year": "2022",
+      "mileage": "0",
+      "date": "2026-12-08T20:02:51Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101220878",
+      "title": "GMC Hummer EV Pickup 3X 2024 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/12/08/gmc-hummer-ev-pickup-3x-2024-gcc-specs-2-681---f01d3a87ce5b4d48bf0e560927e13ba6/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Hummer EV Pickup",
+      "year": "2024",
+      "mileage": "19652",
+      "price": 369000,
+      "first_seen": "2026-12-08T20:02:51Z"
+    },
+    {
+      "id": "101208555",
+      "title": "iCAUR 03T Flagship AWD | 2027 (GCC Specs)",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/12/07/icaur-03t-flagship-awd-2027-gcc-specs-2-151---2aac59b0bc8149c79142217354f17a30/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "03T",
+      "year": "2027",
+      "mileage": "0",
+      "price": 120000,
+      "first_seen": "2026-12-08T20:02:51Z"
+    },
     {
       "id": "101208622",
       "title": "2027 iCaur 03T GCC Specs Export Price @ 105,000 AED",
@@ -7393,13 +7417,13 @@
     {
       "id": "101112143",
       "title": "GCC | Low Mileage | Al Ghandi Warranty 01/2027 | Al Ghandi Full Service History",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/28/gcc-low-mileage-al-ghandi-warranty-012027--2-584---02ffbad38bde433fba1849dfc5b51678/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/28/gcc-low-mileage-al-ghandi-warranty-012027--2-244---02ffbad38bde433fba1849dfc5b51678/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "47500",
-      "price": 165000,
+      "price": 160000,
       "first_seen": "2026-11-28T12:44:35Z"
     },
     {
@@ -7669,13 +7693,13 @@
     {
       "id": "16961045",
       "title": "2026 ROLLS ROYCE PHANTOM  EXTENDED WHEEL BASE / GCC SPECS / DEALER WARRANTY AND SERVICE",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/09/01/2026-rolls-royce-phantom-extended-wheel-ba-2-839---b95f21e230c44d5e9d00461db466416f/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/09/01/2026-rolls-royce-phantom-extended-wheel-ba-2-408---b95f21e230c44d5e9d00461db466416f/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2026",
       "mileage": "54",
-      "price": 3349000,
+      "price": 3149000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -7753,13 +7777,13 @@
     {
       "id": "16749114",
       "title": "Rolls Royce Phantom Extended",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/02/18/rolls-royce-phantom-extended-2-611---53966c3d7d874e86b388f145e2f17b41/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/02/18/rolls-royce-phantom-extended-2-455---53966c3d7d874e86b388f145e2f17b41/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2026",
       "mileage": "50",
-      "price": 2890000,
+      "price": 2750000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -7861,13 +7885,13 @@
     {
       "id": "100510979",
       "title": "Rolls-Royce Phantom EWB+4-SEATS+BESPOKE+SHOOTING STAR+FOOT REST",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/10/07/rolls-royce-phantom-ewb4-seatsbespokeshoot-2-575---cfecb04d37a64729bebe769ab4b34116/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/10/07/rolls-royce-phantom-ewb4-seatsbespokeshoot-2-938---cfecb04d37a64729bebe769ab4b34116/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2027",
       "mileage": "50",
-      "price": 2890000,
+      "price": 2750000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -7891,7 +7915,7 @@
       "model": "Phantom Drophead Coupe",
       "year": "2017",
       "mileage": "5000",
-      "price": 4290000,
+      "price": 4500000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -8353,13 +8377,13 @@
     {
       "id": "101060122",
       "title": "Rolls-Royce Ghost 2019 GCC",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/11/23/rolls-royce-ghost-2019-gcc-2-887---28562d8160ea4bbdaaec2dcbf579b341/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/11/23/rolls-royce-ghost-2019-gcc-2-096---28562d8160ea4bbdaaec2dcbf579b341/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Series II",
       "year": "2019",
       "mileage": "83038",
-      "price": 499750,
+      "price": 479750,
       "first_seen": "2026-11-24T19:22:33Z"
     },
     {
@@ -8491,7 +8515,7 @@
       "model": "SQ8 e-tron",
       "year": "2024",
       "mileage": "9750",
-      "price": 249900,
+      "price": 270000,
       "first_seen": "2026-11-24T04:38:46Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "2022",
       "mileage": "58000",
       "price": 119999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100711186",
-      "title": "Urgent Sale! Full Original Paint Porsche Panamera Platinum Edition |GCC Specs | 24999Dhs Only Cash",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/porsche/panamera/2026/10/24/urgent-sale-full-original-paint-porsche-pa-2-615---97a8e0d09288416e9c69d7ba5e9f2db8/",
-      "category": "Used Cars",
-      "make": "Porsche",
-      "model": "Panamera",
-      "year": "2014",
-      "mileage": "225800",
-      "price": 24999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100677524",
-      "title": "2,155 P.M |  A200 AMG | 0% Downpayment | 2028 WARRANTY!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/a-class/2026/10/21/2155-pm-a200-amg-0-downpayment-2028-warran-2-713---e57f65291c804eb693e6fcbc0dd216af/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "A-Class",
-      "year": "2024",
-      "mileage": "57000",
-      "price": 109999,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
