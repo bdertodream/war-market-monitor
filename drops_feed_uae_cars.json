@@ -1,37 +1,9 @@
 {
-  "total_tracked": 26700,
+  "total_tracked": 26702,
   "total_drops": 502,
-  "total_new": 26700,
-  "last_updated": "2026-12-08T20:02:51Z",
+  "total_new": 26702,
+  "last_updated": "2026-12-09T09:56:17Z",
   "drops": [
-    {
-      "id": "16826619",
-      "title": "Land Rover Range Rover Supercharged 2016 - GCC Specs",
-      "old_price": 63000,
-      "new_price": 58000,
-      "drop_pct": 7.9,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover/2026/05/04/land-rover-range-rover-supercharged-2016-g-2-130---dcbf02f9c4a94c2aaf2255c5b85c47bd/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover",
-      "year": "2016",
-      "mileage": "115250",
-      "date": "2026-10-01T04:26:46Z"
-    },
-    {
-      "id": "16770844",
-      "title": "M-BENZ | I 2018 | V4 | TURBO | TOP",
-      "old_price": 58000,
-      "new_price": 53000,
-      "drop_pct": 8.6,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/gla-class/2026/03/10/m-benz-i-2018-v4-turbo-top-2-382---54ff02a2b67e495e8b30bab1f3ffdc0f/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "GLA-Class",
-      "year": "2018",
-      "mileage": "107250",
-      "date": "2026-10-01T04:26:46Z"
-    },
     {
       "id": "16436806",
       "title": "M-BENZ | 2016 | C 450 | V6 { TOP RANGE",
@@ -7003,9 +6975,61 @@
       "year": "2022",
       "mileage": "0",
       "date": "2026-12-08T20:02:51Z"
+    },
+    {
+      "id": "101144209",
+      "title": "1984 Pontiac Fiero Classic Mid-Engine",
+      "old_price": 19000,
+      "new_price": 15000,
+      "drop_pct": 21.1,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-2-592---0c1d36d4b1444a619c4736579966938c/",
+      "category": "Used Cars",
+      "make": "Pontiac",
+      "model": "Fiero",
+      "year": "1984",
+      "mileage": "70000",
+      "date": "2026-12-09T09:56:17Z"
+    },
+    {
+      "id": "100617845",
+      "title": "2027 - ICAUR V27 REEV 1.5L PETROL AWD FLAGSHIP AUTO",
+      "old_price": 145000,
+      "new_price": 130000,
+      "drop_pct": 10.3,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/10/16/2027-icaur-v27-reev-15l-petrol-awd-flagshi-2-770---237d179a61a5400d999753e357dc6d19/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "V27",
+      "year": "2027",
+      "mileage": "0",
+      "date": "2026-12-09T09:56:17Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101231982",
+      "title": "1970 | Ferrari | 365 | GT 2+2 | Canadian Spec | An Icon of Italian Grand Touring",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/365/2026/12/09/1970-ferrari-365-gt-22-canadian-spec-an-ic-2-402---fb66a42f81e14f8d8f82c21d8a038735/",
+      "category": "Used Cars",
+      "make": "Ferrari",
+      "model": "365",
+      "year": "1970",
+      "mileage": "55813",
+      "price": 1150000,
+      "first_seen": "2026-12-09T09:56:17Z"
+    },
+    {
+      "id": "101232529",
+      "title": "\ud83c\udf84Year-End Offer \ud83c\udf81 | GAC | Smilodon Pro 4X4 | 2027 | Gargash Warranty | Service History",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gac/smilodon/2026/12/09/year-end-offer-gac-smilodon-pro-4x4-2027-g-2-516---46f5275f38494eaf9476ae751f3bd4d0/",
+      "category": "Used Cars",
+      "make": "GAC",
+      "model": "Smilodon",
+      "year": "2027",
+      "mileage": "100",
+      "price": 89900,
+      "first_seen": "2026-12-09T09:56:17Z"
+    },
     {
       "id": "101220878",
       "title": "GMC Hummer EV Pickup 3X 2024 GCC Specs",
@@ -7044,14 +7068,14 @@
     },
     {
       "id": "101211266",
-      "title": "212 T01 Adventurer | AED 1,429 Monthly | 4 Year Dealership Warranty | Free Courtesy Car Included",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/07/212-t01-adventurer-aed-1429-monthly-4-year-2-428---09f0035117a546a6a4fcdade17725025/",
+      "title": "212 T01 Adventurer | AED 1,413 Monthly | 4 Year Dealership Warranty | Free Courtesy Car Included",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/07/212-t01-adventurer-aed-1413-monthly-4-year-2-819---09f0035117a546a6a4fcdade17725025/",
       "category": "Used Cars",
       "make": "212",
       "model": "T01",
       "year": "2026",
       "mileage": "11062",
-      "price": 88999,
+      "price": 88000,
       "first_seen": "2026-12-07T14:44:27Z"
     },
     {
@@ -7272,14 +7296,14 @@
     },
     {
       "id": "101144209",
-      "title": "1984 Pontiac Fiero Classic Mid-Engine Coupe",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-coup-2-923---0c1d36d4b1444a619c4736579966938c/",
+      "title": "1984 Pontiac Fiero Classic Mid-Engine",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-2-592---0c1d36d4b1444a619c4736579966938c/",
       "category": "Used Cars",
       "make": "Pontiac",
       "model": "Fiero",
       "year": "1984",
       "mileage": "70000",
-      "price": 19000,
+      "price": 15000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -7717,13 +7741,13 @@
     {
       "id": "16944755",
       "title": "Rolls Royce Phantom EWB 2026",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/08/16/rolls-royce-phantom-ewb-2026-2-844---9a1d46443894448dbe938e4a8a338ef3/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/08/16/rolls-royce-phantom-ewb-2026-2-112---9a1d46443894448dbe938e4a8a338ef3/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2026",
       "mileage": "20",
-      "price": 3200000,
+      "price": 3100000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "2021",
       "mileage": "102000",
       "price": 164999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100718842",
-      "title": "3,428 P.M |  GLE 450 | 0% Downpayment | UNDER WARRANTY",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/gle-class/2026/10/25/3428-pm-gle-450-0-downpayment-under-warran-2-915---4476d9dd2cd240bbabec057ba8463e5c/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "GLE-Class",
-      "year": "2020",
-      "mileage": "87000",
-      "price": 174999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100745873",
-      "title": "2,350 P.M | Mercedes Warranty + S/Contract (Gargash) | 0% Downpayment",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/gla-class/2026/10/27/2350-pm-mercedes-warranty-scontract-gargas-2-600---d736e8b3ea0a42a19f6c4923555ec068/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "GLA-Class",
-      "year": "2022",
-      "mileage": "58000",
-      "price": 119999,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
