@@ -1,51 +1,9 @@
 {
-  "total_tracked": 26702,
-  "total_drops": 502,
-  "total_new": 26702,
-  "last_updated": "2026-12-09T09:56:17Z",
+  "total_tracked": 26705,
+  "total_drops": 503,
+  "total_new": 26705,
+  "last_updated": "2026-12-10T02:30:01Z",
   "drops": [
-    {
-      "id": "16436806",
-      "title": "M-BENZ | 2016 | C 450 | V6 { TOP RANGE",
-      "old_price": 58000,
-      "new_price": 49000,
-      "drop_pct": 15.5,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/c-class/2025/06/05/m-benz-2016-c-450-v6-top-range-2-961---81de6e9ac0124e1aae98ddc45301ec9b/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "C-Class",
-      "year": "2016",
-      "mileage": "105250",
-      "date": "2026-10-01T04:26:46Z"
-    },
-    {
-      "id": "15908020",
-      "title": "Volkswagen Jetta 2.0L 2016 Model Full Options GCC Spec Single Hand Used Car For Sale",
-      "old_price": 18900,
-      "new_price": 15500,
-      "drop_pct": 18.0,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/volkswagen/jetta/2024/08/03/volkswagen-jetta-20l-2016-model-full-optio-2-144---e6049afce1964f4fbbc2ec6cfd147160/",
-      "category": "Used Cars",
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "year": "2016",
-      "mileage": "176000",
-      "date": "2026-10-01T15:08:46Z"
-    },
-    {
-      "id": "16918264",
-      "title": "PORSCHE CAYENNE TURBO 2016 | FULL SERVICE HISTORY | TWO KEYS | VERY LOW MILEAGE!",
-      "old_price": 139900,
-      "new_price": 129900,
-      "drop_pct": 7.1,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/porsche/cayenne/2026/07/22/porsche-cayenne-turbo-2016-full-service-hi-2-774---5294c3c48bb742e7886775f76e9920f9/",
-      "category": "Used Cars",
-      "make": "Porsche",
-      "model": "Cayenne",
-      "year": "2016",
-      "mileage": "29200",
-      "date": "2026-10-01T15:08:46Z"
-    },
     {
       "id": "16946682",
       "title": "2018 BMW 5 Series 520i GCC Specs",
@@ -7003,9 +6961,87 @@
       "year": "2027",
       "mileage": "0",
       "date": "2026-12-09T09:56:17Z"
+    },
+    {
+      "id": "101115842",
+      "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
+      "old_price": 139999,
+      "new_price": 124999,
+      "drop_pct": 10.7,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-280---3dc36f2b5c6c4fad88903082ca1465f4/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "V27",
+      "year": "2027",
+      "mileage": "0",
+      "date": "2026-12-10T02:30:01Z"
+    },
+    {
+      "id": "101064586",
+      "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
+      "old_price": 139999,
+      "new_price": 124999,
+      "drop_pct": 10.7,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/23/icaur-v27-awd-flagship-model-2027-2-420---b2d89090bbf847fdb19e54fcc9854874/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "V27",
+      "year": "2027",
+      "mileage": "0",
+      "date": "2026-12-10T02:30:01Z"
+    },
+    {
+      "id": "100919667",
+      "title": "Ford Bronco Sport Base 2022 American Specs",
+      "old_price": 39900,
+      "new_price": 36000,
+      "drop_pct": 9.8,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/11/10/ford-bronco-sport-base-2022-american-specs-2-638---8ade58693a524e88ab761829fbd6ae24/",
+      "category": "Used Cars",
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "year": "2022",
+      "mileage": "125000",
+      "date": "2026-12-10T02:30:01Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101235580",
+      "title": "\ud83c\udf84Year-End Offer \ud83c\udf81 | GAC | Smilodon Pro 4X4 | 2027 | Gargash Warranty | Service History",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gac/smilodon/2026/12/09/year-end-offer-gac-smilodon-pro-4x4-2027-g-2-103---0aa976cfea7440df8450f07acbc96703/",
+      "category": "Used Cars",
+      "make": "GAC",
+      "model": "Smilodon",
+      "year": "2027",
+      "mileage": "100",
+      "price": 89900,
+      "first_seen": "2026-12-10T02:30:01Z"
+    },
+    {
+      "id": "101236313",
+      "title": "2027 ICAUR 03T FLAGSHIP AWD | BRAND NEW | WARRANTY",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/12/09/2027-icaur-03t-flagship-awd-brand-new-warr-2-974---c84f511b121044a588f01bdb674b8d08/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "03T",
+      "year": "2027",
+      "mileage": "0",
+      "price": 115000,
+      "first_seen": "2026-12-10T02:30:01Z"
+    },
+    {
+      "id": "101236217",
+      "title": "2027 ICAUR 03T FLAGSHIP AWD | BRAND NEW | WARRANTY",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/12/09/2027-icaur-03t-flagship-awd-brand-new-warr-2-613---7165557d6ab249e4a1283a4f4f5d9df3/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "03T",
+      "year": "2027",
+      "mileage": "0",
+      "price": 115000,
+      "first_seen": "2026-12-10T02:30:01Z"
+    },
     {
       "id": "101231982",
       "title": "1970 | Ferrari | 365 | GT 2+2 | Canadian Spec | An Icon of Italian Grand Touring",
@@ -7393,13 +7429,13 @@
     {
       "id": "101115842",
       "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-591---3dc36f2b5c6c4fad88903082ca1465f4/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-280---3dc36f2b5c6c4fad88903082ca1465f4/",
       "category": "Used Cars",
       "make": "iCaur",
       "model": "V27",
       "year": "2027",
       "mileage": "0",
-      "price": 139999,
+      "price": 124999,
       "first_seen": "2026-11-28T22:24:32Z"
     },
     {
@@ -7555,7 +7591,7 @@
       "model": "T01",
       "year": "2026",
       "mileage": "27438",
-      "price": 87999,
+      "price": 88000,
       "first_seen": "2026-11-27T17:52:59Z"
     },
     {
@@ -8545,13 +8581,13 @@
     {
       "id": "101064586",
       "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/23/icaur-v27-awd-flagship-model-2027-2-529---b2d89090bbf847fdb19e54fcc9854874/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/23/icaur-v27-awd-flagship-model-2027-2-420---b2d89090bbf847fdb19e54fcc9854874/",
       "category": "Used Cars",
       "make": "iCaur",
       "model": "V27",
       "year": "2027",
       "mileage": "0",
-      "price": 139999,
+      "price": 124999,
       "first_seen": "2026-11-23T19:53:58Z"
     },
     {
@@ -9277,13 +9313,13 @@
     {
       "id": "100919667",
       "title": "Ford Bronco Sport Base 2022 American Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/11/10/ford-bronco-sport-base-2022-american-specs-2-453---8ade58693a524e88ab761829fbd6ae24/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/11/10/ford-bronco-sport-base-2022-american-specs-2-638---8ade58693a524e88ab761829fbd6ae24/",
       "category": "Used Cars",
       "make": "Ford",
       "model": "Bronco Sport",
       "year": "2022",
       "mileage": "125000",
-      "price": 39900,
+      "price": 36000,
       "first_seen": "2026-11-10T21:40:35Z"
     },
     {
@@ -9996,14 +10032,14 @@
     },
     {
       "id": "100592821",
-      "title": "CASH ONLY: 609,000 AED | 1991 Honda NSX / Japanese Spec Grade 4.5B",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/nsx/2026/10/14/cash-only-609000-aed-1991-honda-nsx-japane-2-802---80786868a186497c9e68a63b6f096002/",
+      "title": "CASH ONLY: 595,000 AED | 1991 Honda NSX / Japanese Spec Grade 4.5B",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/nsx/2026/10/14/cash-only-595000-aed-1991-honda-nsx-japane-2-352---80786868a186497c9e68a63b6f096002/",
       "category": "Used Cars",
       "make": "Honda",
       "model": "NSX",
       "year": "1991",
       "mileage": "21134",
-      "price": 609000,
+      "price": 595000,
       "first_seen": "2026-10-30T14:52:27Z"
     },
     {
@@ -12968,42 +13004,6 @@
       "year": "2020",
       "mileage": "150654",
       "price": 12750,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100549794",
-      "title": "2021 | Rolls Royce Phantom | 2 Keys | European Specs | Fully loaded",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom/2026/10/10/2021-rolls-royce-phantom-2-keys-european-s-2-060---be942457888b4ccbac2ba35a27b17417/",
-      "category": "Used Cars",
-      "make": "Rolls-Royce",
-      "model": "Phantom",
-      "year": "2021",
-      "mileage": "48000",
-      "price": 999000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100746555",
-      "title": "2,448 P.M | CLS 350 AMG | GARGASH WARRANTY!! | 0% Downpayment",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/cls-class/2026/10/27/2448-pm-cls-350-amg-gargash-warranty-0-dow-2-154---e5746e240cd440828e62697e57f58f28/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "CLS-Class",
-      "year": "2019",
-      "mileage": "96000",
-      "price": 124999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100684590",
-      "title": "3,232 P.M |  CLA 45 S | 0% Downpayment | UNDER WARRANTY!",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/cla-class/2026/10/22/3232-pm-cla-45-s-0-downpayment-under-warra-2-129---167e006442b745ab81c5f4eb444ee97d/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "CLA-Class",
-      "year": "2021",
-      "mileage": "102000",
-      "price": 164999,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
