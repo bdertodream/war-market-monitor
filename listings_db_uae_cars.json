@@ -633498,7 +633498,7 @@
   "100942878": {
     "id": "100942878",
     "title": "Lepas L4 2027 | GCC specs | Brand New",
-    "price": 63999,
+    "price": 59999,
     "make": "LEPAS",
     "model": "L4",
     "year": "2027",
@@ -633507,7 +633507,7 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz Industrial Area 2",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-164---b5a422e7d4b1474db1718d0cb1199c2f/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-860---b5a422e7d4b1474db1718d0cb1199c2f/",
     "first_seen": "2026-11-13T00:55:20Z",
     "prices": [
       {
@@ -633517,6 +633517,10 @@
       {
         "price": 63999,
         "date": "2026-11-24T19:22:33Z"
+      },
+      {
+        "price": 59999,
+        "date": "2026-12-10T19:16:53Z"
       }
     ],
     "date": "2026-11-12"
@@ -633882,7 +633886,7 @@
   "100986433": {
     "id": "100986433",
     "title": "ICAUR 03T REEV LUXURY-AWD-1.5T-2026-GCC-UNDER WARRANTY-0% DP- FINANCE 5 YEARS",
-    "price": 120900,
+    "price": 118900,
     "make": "iCaur",
     "model": "03T",
     "year": "2026",
@@ -633891,12 +633895,16 @@
     "fuel_type": "Plug-in Hybrid",
     "area": "Al Khabaisi",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/16/icaur-03t-reev-luxury-awd-15t-2026-gcc-und-2-766---4188fab8365f48459ee08a129897e190/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/16/icaur-03t-reev-luxury-awd-15t-2026-gcc-und-2-844---4188fab8365f48459ee08a129897e190/",
     "first_seen": "2026-11-16T17:59:52Z",
     "prices": [
       {
         "price": 120900,
         "date": "2026-11-16T17:59:52Z"
+      },
+      {
+        "price": 118900,
+        "date": "2026-12-10T19:16:53Z"
       }
     ],
     "date": "2026-11-16"
@@ -634526,7 +634534,7 @@
   "101058750": {
     "id": "101058750",
     "title": "2027 ICAUR 03T IWD REEV | BRAND NEW | GCC SPEC",
-    "price": 119000,
+    "price": 118000,
     "make": "iCaur",
     "model": "03T",
     "year": "2027",
@@ -634535,12 +634543,16 @@
     "fuel_type": "Hybrid",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/23/2027-icaur-03t-iwd-reev-brand-new-gcc-spec-2-050---a0c228c1a6b44d258b1295bd385c4265/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/23/2027-icaur-03t-iwd-reev-brand-new-gcc-spec-2-233---a0c228c1a6b44d258b1295bd385c4265/",
     "first_seen": "2026-11-23T19:53:58Z",
     "prices": [
       {
         "price": 119000,
         "date": "2026-11-23T19:53:58Z"
+      },
+      {
+        "price": 118000,
+        "date": "2026-12-10T19:16:53Z"
       }
     ],
     "date": "2026-11-23"
@@ -637026,7 +637038,7 @@
   "101143307": {
     "id": "101143307",
     "title": "Rolls Royce Phantom Extended Wheel Base Low Mileage | Bespoke Interior | Pristine Condition",
-    "price": 2799000,
+    "price": 2699000,
     "make": "Rolls-Royce",
     "model": "Phantom Extended",
     "year": "2026",
@@ -637035,12 +637047,16 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz 1",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/01/rolls-royce-phantom-extended-wheel-base-lo-2-115---7b3f311df4a04424b57c96a1faf02cc3/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/01/rolls-royce-phantom-extended-wheel-base-lo-2-740---7b3f311df4a04424b57c96a1faf02cc3/",
     "first_seen": "2026-12-02T05:26:45Z",
     "prices": [
       {
         "price": 2799000,
         "date": "2026-12-02T05:26:45Z"
+      },
+      {
+        "price": 2699000,
+        "date": "2026-12-10T19:16:53Z"
       }
     ],
     "date": "2026-12-01"
@@ -637672,5 +637688,137 @@
       }
     ],
     "date": "2026-12-09"
+  },
+  "101246474": {
+    "id": "101246474",
+    "title": "2026 XPeng G9L Chinese Specs Electric SUV",
+    "price": 180000,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/12/10/2026-xpeng-g9l-chinese-specs-electric-suv-2-876---d464dd22de4b4de0ab91524de6516f80/",
+    "first_seen": "2026-12-10T19:16:53Z",
+    "prices": [
+      {
+        "price": 180000,
+        "date": "2026-12-10T19:16:53Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "101245260": {
+    "id": "101245260",
+    "title": "2026 Rolls-Royce Phantom Extended Wheelbase (Series II) | Brand New | Bespoke Grace White Interior",
+    "price": 3095000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Extended",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/10/2026-rolls-royce-phantom-extended-wheelbas-2-798---91fd5f1a207f4026a231d0f7dd789ce9/",
+    "first_seen": "2026-12-10T19:16:53Z",
+    "prices": [
+      {
+        "price": 3095000,
+        "date": "2026-12-10T19:16:53Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "101248393": {
+    "id": "101248393",
+    "title": "2009 Rolls-Royce Phantom Drophead GCC DONE ONLY 51,000KM",
+    "price": 890000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Drophead Coupe",
+    "year": "2009",
+    "kilometers": "51000",
+    "body_type": "Soft Top Convertible",
+    "fuel_type": "Petrol",
+    "area": "Fronds Building",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/10/2009-rolls-royce-phantom-drophead-gcc-done-2-264---b838a6a852cb4b508cdf762964e8670b/",
+    "first_seen": "2026-12-10T19:16:53Z",
+    "prices": [
+      {
+        "price": 890000,
+        "date": "2026-12-10T19:16:53Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "101245757": {
+    "id": "101245757",
+    "title": "2025 GMC Sierra 1500 V8 in Great condition",
+    "price": 169000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2025",
+    "kilometers": "23678",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Mamzar",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/10/2025-gmc-sierra-1500-v8-in-great-condition-2-637---cfa74817845f4a638ac7b25c356ac914/",
+    "first_seen": "2026-12-10T19:16:53Z",
+    "prices": [
+      {
+        "price": 169000,
+        "date": "2026-12-10T19:16:53Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "101248370": {
+    "id": "101248370",
+    "title": "Foton Toano Executive 2026 GCC Specs",
+    "price": 65000,
+    "make": "Foton",
+    "model": "Toano",
+    "year": "2026",
+    "kilometers": "28000",
+    "body_type": "Van",
+    "fuel_type": "Diesel",
+    "area": "Dubai Industrial City",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/toano/2026/12/10/foton-toano-executive-2026-gcc-specs-2-561---5bd7a9229062496b9ef19846d2ce4054/",
+    "first_seen": "2026-12-10T19:16:53Z",
+    "prices": [
+      {
+        "price": 65000,
+        "date": "2026-12-10T19:16:53Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "101245949": {
+    "id": "101245949",
+    "title": "212 T01 Battlefield Edition 2025 Brand New Chinese Specs For Export Only",
+    "price": 179000,
+    "make": "212",
+    "model": "T01",
+    "year": "2025",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/10/212-t01-battlefield-edition-2025-brand-new-2-739---8027c122a38a4d26a93e6fddc6529412/",
+    "first_seen": "2026-12-10T19:16:53Z",
+    "prices": [
+      {
+        "price": 179000,
+        "date": "2026-12-10T19:16:53Z"
+      }
+    ],
+    "date": "2026-12-10"
   }
 }

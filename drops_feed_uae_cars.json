@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26705,
-  "total_drops": 503,
-  "total_new": 26705,
-  "last_updated": "2026-12-10T02:30:01Z",
+  "total_tracked": 26711,
+  "total_drops": 501,
+  "total_new": 26711,
+  "last_updated": "2026-12-10T19:16:53Z",
   "drops": [
-    {
-      "id": "16946682",
-      "title": "2018 BMW 5 Series 520i GCC Specs",
-      "old_price": 46500,
-      "new_price": 44000,
-      "drop_pct": 5.4,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/5-series/2026/08/18/2018-bmw-5-series-520i-gcc-specs-2-434---5f300f0d7ddd453bb487388b683a6cc6/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "5-Series",
-      "year": "2018",
-      "mileage": "150000",
-      "date": "2026-10-01T15:08:46Z"
-    },
     {
       "id": "16949875",
       "title": "MG 5 Luxury 2026 - Chinese Specs - Brand New",
@@ -7003,9 +6989,95 @@
       "year": "2022",
       "mileage": "125000",
       "date": "2026-12-10T02:30:01Z"
+    },
+    {
+      "id": "100942878",
+      "title": "Lepas L4 2027 | GCC specs | Brand New",
+      "old_price": 63999,
+      "new_price": 59999,
+      "drop_pct": 6.3,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-860---b5a422e7d4b1474db1718d0cb1199c2f/",
+      "category": "Used Cars",
+      "make": "LEPAS",
+      "model": "L4",
+      "year": "2027",
+      "mileage": "0",
+      "date": "2026-12-10T19:16:53Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101246474",
+      "title": "2026 XPeng G9L Chinese Specs Electric SUV",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/12/10/2026-xpeng-g9l-chinese-specs-electric-suv-2-876---d464dd22de4b4de0ab91524de6516f80/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2026",
+      "mileage": "0",
+      "price": 180000,
+      "first_seen": "2026-12-10T19:16:53Z"
+    },
+    {
+      "id": "101245260",
+      "title": "2026 Rolls-Royce Phantom Extended Wheelbase (Series II) | Brand New | Bespoke Grace White Interior",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/10/2026-rolls-royce-phantom-extended-wheelbas-2-798---91fd5f1a207f4026a231d0f7dd789ce9/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2026",
+      "mileage": "0",
+      "price": 3095000,
+      "first_seen": "2026-12-10T19:16:53Z"
+    },
+    {
+      "id": "101248393",
+      "title": "2009 Rolls-Royce Phantom Drophead GCC DONE ONLY 51,000KM",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/10/2009-rolls-royce-phantom-drophead-gcc-done-2-264---b838a6a852cb4b508cdf762964e8670b/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Drophead Coupe",
+      "year": "2009",
+      "mileage": "51000",
+      "price": 890000,
+      "first_seen": "2026-12-10T19:16:53Z"
+    },
+    {
+      "id": "101245757",
+      "title": "2025 GMC Sierra 1500 V8 in Great condition",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/10/2025-gmc-sierra-1500-v8-in-great-condition-2-637---cfa74817845f4a638ac7b25c356ac914/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2025",
+      "mileage": "23678",
+      "price": 169000,
+      "first_seen": "2026-12-10T19:16:53Z"
+    },
+    {
+      "id": "101248370",
+      "title": "Foton Toano Executive 2026 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/toano/2026/12/10/foton-toano-executive-2026-gcc-specs-2-561---5bd7a9229062496b9ef19846d2ce4054/",
+      "category": "Used Cars",
+      "make": "Foton",
+      "model": "Toano",
+      "year": "2026",
+      "mileage": "28000",
+      "price": 65000,
+      "first_seen": "2026-12-10T19:16:53Z"
+    },
+    {
+      "id": "101245949",
+      "title": "212 T01 Battlefield Edition 2025 Brand New Chinese Specs For Export Only",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/10/212-t01-battlefield-edition-2025-brand-new-2-739---8027c122a38a4d26a93e6fddc6529412/",
+      "category": "Used Cars",
+      "make": "212",
+      "model": "T01",
+      "year": "2025",
+      "mileage": "0",
+      "price": 179000,
+      "first_seen": "2026-12-10T19:16:53Z"
+    },
     {
       "id": "101235580",
       "title": "\ud83c\udf84Year-End Offer \ud83c\udf81 | GAC | Smilodon Pro 4X4 | 2027 | Gargash Warranty | Service History",
@@ -7357,13 +7429,13 @@
     {
       "id": "101143307",
       "title": "Rolls Royce Phantom Extended Wheel Base Low Mileage | Bespoke Interior | Pristine Condition",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/01/rolls-royce-phantom-extended-wheel-base-lo-2-115---7b3f311df4a04424b57c96a1faf02cc3/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/01/rolls-royce-phantom-extended-wheel-base-lo-2-740---7b3f311df4a04424b57c96a1faf02cc3/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2026",
       "mileage": "4300",
-      "price": 2799000,
+      "price": 2699000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -8593,13 +8665,13 @@
     {
       "id": "101058750",
       "title": "2027 ICAUR 03T IWD REEV | BRAND NEW | GCC SPEC",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/23/2027-icaur-03t-iwd-reev-brand-new-gcc-spec-2-050---a0c228c1a6b44d258b1295bd385c4265/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/23/2027-icaur-03t-iwd-reev-brand-new-gcc-spec-2-233---a0c228c1a6b44d258b1295bd385c4265/",
       "category": "Used Cars",
       "make": "iCaur",
       "model": "03T",
       "year": "2027",
       "mileage": "0",
-      "price": 119000,
+      "price": 118000,
       "first_seen": "2026-11-23T19:53:58Z"
     },
     {
@@ -9049,13 +9121,13 @@
     {
       "id": "100986433",
       "title": "ICAUR 03T REEV LUXURY-AWD-1.5T-2026-GCC-UNDER WARRANTY-0% DP- FINANCE 5 YEARS",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/16/icaur-03t-reev-luxury-awd-15t-2026-gcc-und-2-766---4188fab8365f48459ee08a129897e190/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/03t/2026/11/16/icaur-03t-reev-luxury-awd-15t-2026-gcc-und-2-844---4188fab8365f48459ee08a129897e190/",
       "category": "Used Cars",
       "make": "iCaur",
       "model": "03T",
       "year": "2026",
       "mileage": "2439",
-      "price": 120900,
+      "price": 118900,
       "first_seen": "2026-11-16T17:59:52Z"
     },
     {
@@ -9145,13 +9217,13 @@
     {
       "id": "100942878",
       "title": "Lepas L4 2027 | GCC specs | Brand New",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-164---b5a422e7d4b1474db1718d0cb1199c2f/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-860---b5a422e7d4b1474db1718d0cb1199c2f/",
       "category": "Used Cars",
       "make": "LEPAS",
       "model": "L4",
       "year": "2027",
       "mileage": "0",
-      "price": 63999,
+      "price": 59999,
       "first_seen": "2026-11-13T00:55:20Z"
     },
     {
@@ -12932,78 +13004,6 @@
       "year": "2009",
       "mileage": "150000",
       "price": 9500,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100632314",
-      "title": "2022 Nissan Maxima SR GCC Specs | First Owner | Full Service History",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/maxima/2026/10/17/2022-nissan-maxima-sr-gcc-specs-first-owne-2-829---173bf82a1fd943c682bdaac5660c84c7/",
-      "category": "Used Cars",
-      "make": "Nissan",
-      "model": "Maxima",
-      "year": "2022",
-      "mileage": "79000",
-      "price": 65000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100542141",
-      "title": "Lincoln Navigator L AWD 2018 GCC Specs | Excellent Condition |",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lincoln/navigator/2026/10/09/lincoln-navigator-l-awd-2018-gcc-specs-exc-2-050---0516e85c88814628ae565bd05b0032f3/",
-      "category": "Used Cars",
-      "make": "Lincoln",
-      "model": "Navigator",
-      "year": "2018",
-      "mileage": "128000",
-      "price": 59000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100758153",
-      "title": "Porsche 911 GT3 Touring 2024 European Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/porsche/911/2026/10/28/porsche-911-gt3-touring-2024-european-spec-2-488---d800da64d3994e9eba39e9a607dc737c/",
-      "category": "Used Cars",
-      "make": "Porsche",
-      "model": "911",
-      "year": "2024",
-      "mileage": "23000",
-      "price": 699000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100758099",
-      "title": "BMW M135i xDrive | 300 BHP | Agency Warranty + Service Contract",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/1-series/2026/10/28/bmw-m135i-xdrive-300-bhp-agency-warranty-s-2-863---13026945d707471ea7557d22728bd5a0/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "1-Series",
-      "year": "2025",
-      "mileage": "7900",
-      "price": 199950,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757614",
-      "title": "2022 NISSAN URVAN / GCC / HALF CARGO VAN + AUTOMATIC GEAR + 6 SEATER + STANDARD ROOF",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/urvan/2026/10/28/2022-nissan-urvan-gcc-half-cargo-van-autom-2-435---5fcdf390c1d94592a1b2ebe472919147/",
-      "category": "Used Cars",
-      "make": "Nissan",
-      "model": "Urvan",
-      "year": "2022",
-      "mileage": "107436",
-      "price": 48950,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100757554",
-      "title": "UNLIMITED MILEAGE WARRANTY / GCC SPECS + SEDAN + BLUETOOTH + USB + POWER LOCKS",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/figo/2026/10/28/unlimited-mileage-warranty-gcc-specs-sedan-2-496---58defabd530e4f31a5b269cec592e1ac/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Figo",
-      "year": "2020",
-      "mileage": "150654",
-      "price": 12750,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]
