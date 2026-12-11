@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26711,
+  "total_tracked": 26715,
   "total_drops": 501,
-  "total_new": 26711,
-  "last_updated": "2026-12-10T19:16:53Z",
+  "total_new": 26715,
+  "last_updated": "2026-12-11T09:59:43Z",
   "drops": [
-    {
-      "id": "16949875",
-      "title": "MG 5 Luxury 2026 - Chinese Specs - Brand New",
-      "old_price": 49500,
-      "new_price": 44500,
-      "drop_pct": 10.1,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mg/mg5/2026/08/21/mg-5-luxury-2026-chinese-specs-brand-new-2-218---b544d0301d8645b79a3de3943e148bef/",
-      "category": "Used Cars",
-      "make": "MG",
-      "model": "MG5",
-      "year": "2026",
-      "mileage": "0",
-      "date": "2026-10-01T15:08:46Z"
-    },
     {
       "id": "16906717",
       "title": "Peugeot Traveller VIP 2018 | GCC Specs | Luxury 7-Seater",
@@ -7003,9 +6989,71 @@
       "year": "2027",
       "mileage": "0",
       "date": "2026-12-10T19:16:53Z"
+    },
+    {
+      "id": "101066404",
+      "title": "Brand New SQ8 e-tron GCC Specs | Audi Warranty and Service Package | 503 HP",
+      "old_price": 270000,
+      "new_price": 249000,
+      "drop_pct": 7.8,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/sq8-e-tron/2026/11/24/brand-new-sq8-e-tron-gcc-specs-audi-warran-2-074---34fd25dc0cdd4619be3f7198a63889a9/",
+      "category": "Used Cars",
+      "make": "Audi",
+      "model": "SQ8 e-tron",
+      "year": "2024",
+      "mileage": "9750",
+      "date": "2026-12-11T09:59:43Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101252330",
+      "title": "FERRARI 849 TESTAROSSA, 2026, FULL OPTIONS, ZERO KM",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/849-testarossa/2026/12/11/ferrari-849-testarossa-2026-full-options-z-2-973---9d74bf0d259546ed84ddca1a455d2eb3/",
+      "category": "Used Cars",
+      "make": "Ferrari",
+      "model": "849 Testarossa",
+      "year": "2026",
+      "mileage": "55",
+      "price": 2499000,
+      "first_seen": "2026-12-11T09:59:43Z"
+    },
+    {
+      "id": "101252442",
+      "title": "CHERY HIMLA 2.3L DIESEL LUXURY - AUTO (EXPORT ONLY)",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/12/11/chery-himla-23l-diesel-luxury-auto-export--2-375---94e5ab78cb944c27976cb5862ba7af27/",
+      "category": "Used Cars",
+      "make": "Chery",
+      "model": "Himla",
+      "year": "2026",
+      "mileage": "0",
+      "price": 78000,
+      "first_seen": "2026-12-11T09:59:43Z"
+    },
+    {
+      "id": "101253183",
+      "title": "212 T01 Adventurer Special Edition | AED 1,552 Monthly | 3 Year Agency Warranty | Free Courtesy Car",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/11/212-t01-adventurer-special-edition-aed-155-2-373---4ff3d935c4ce4a2b98d3df213782830b/",
+      "category": "Used Cars",
+      "make": "212",
+      "model": "T01",
+      "year": "2025",
+      "mileage": "55081",
+      "price": 95000,
+      "first_seen": "2026-12-11T09:59:43Z"
+    },
+    {
+      "id": "101252536",
+      "title": "Leapmotor B10 - EV - 2025 - Full option - 460 km range",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/leapmotor/b10/2026/12/11/leapmotor-b10-ev-2025-full-option-460-km-r-2-751---5be3c854fd8a4d6fb342a8afb25fa4b2/",
+      "category": "Used Cars",
+      "make": "Leapmotor",
+      "model": "B10",
+      "year": "2025",
+      "mileage": "0",
+      "price": 85000,
+      "first_seen": "2026-12-11T09:59:43Z"
+    },
     {
       "id": "101246474",
       "title": "2026 XPeng G9L Chinese Specs Electric SUV",
@@ -7417,13 +7465,13 @@
     {
       "id": "101144254",
       "title": "2019 Rolls-Royce Ghost Extended Wheelbase (EWB), Warranty, Full Agency Service History, GCC Specs.",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-369---6473fbd01cb04e7397c5a90cb75572f4/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-362---6473fbd01cb04e7397c5a90cb75572f4/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Extended",
       "year": "2019",
       "mileage": "51400",
-      "price": 639000,
+      "price": 629000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -8641,13 +8689,13 @@
     {
       "id": "101066404",
       "title": "Brand New SQ8 e-tron GCC Specs | Audi Warranty and Service Package | 503 HP",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/sq8-e-tron/2026/11/24/brand-new-sq8-e-tron-gcc-specs-audi-warran-2-309---34fd25dc0cdd4619be3f7198a63889a9/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/sq8-e-tron/2026/11/24/brand-new-sq8-e-tron-gcc-specs-audi-warran-2-074---34fd25dc0cdd4619be3f7198a63889a9/",
       "category": "Used Cars",
       "make": "Audi",
       "model": "SQ8 e-tron",
       "year": "2024",
       "mileage": "9750",
-      "price": 270000,
+      "price": 249000,
       "first_seen": "2026-11-24T04:38:46Z"
     },
     {
@@ -12956,54 +13004,6 @@
       "year": "2026",
       "mileage": "0",
       "price": 179999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100758572",
-      "title": "2026 BYD Sealion 6 DMI",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/byd/sealion-6/2026/10/28/2026-byd-sealion-6-dmi-2-248---4370755d079e4174a6455854ff5eaabe/",
-      "category": "Used Cars",
-      "make": "BYD",
-      "model": "Sealion 6",
-      "year": "2026",
-      "mileage": "0",
-      "price": 101000,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100711536",
-      "title": "2018 MY | Ferrari 488 GTB | Rosso Scuderia",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/488-gtb/2026/10/24/2018-my-ferrari-488-gtb-rosso-scuderia-2-773---19d0911d42654c43abe0e37c6e5b79fa/",
-      "category": "Used Cars",
-      "make": "Ferrari",
-      "model": "488 GTB",
-      "year": "2018",
-      "mileage": "39100",
-      "price": 599999,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100732817",
-      "title": "AED 1,532 P.M \u2022 0% Downpayment \u2022 BMW X3 xDrive30i \u2022 1 Year Warranty",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/x3/2026/10/26/aed-1532-pm-0-downpayment-bmw-x3-xdrive30i-2-962---106a486a0b894dada0d06724809f926f/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "X3",
-      "year": "2019",
-      "mileage": "59562",
-      "price": 79950,
-      "first_seen": "2026-10-28T14:53:52Z"
-    },
-    {
-      "id": "100758203",
-      "title": "2009 Land Rover LR3 HSE GCC Specs V6 Full Option Very good Condition",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/lr3/2026/10/28/2009-land-rover-lr3-hse-gcc-specs-v6-full--2-896---e9fa2a52230545d8b98e9ee54173a37e/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "LR3",
-      "year": "2009",
-      "mileage": "150000",
-      "price": 9500,
       "first_seen": "2026-10-28T14:53:52Z"
     }
   ]

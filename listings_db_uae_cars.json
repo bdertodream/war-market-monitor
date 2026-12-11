@@ -626041,8 +626041,8 @@
   },
   "100756972": {
     "id": "100756972",
-    "title": "7,305 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
-    "price": 372999,
+    "title": "7,285 P.M |  HUMMER EV Pickup | 0% Downpayment | Excellent Condition!",
+    "price": 371999,
     "make": "GMC",
     "model": "Hummer",
     "year": "2024",
@@ -626051,7 +626051,7 @@
     "fuel_type": "Electric",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7305-pm-hummer-ev-pickup-0-downpayment-exc-2-544---94818efc9a3c469295dc898b18d4a60a/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/10/28/7285-pm-hummer-ev-pickup-0-downpayment-exc-2-729---94818efc9a3c469295dc898b18d4a60a/",
     "first_seen": "2026-10-28T14:53:52Z",
     "prices": [
       {
@@ -626069,6 +626069,10 @@
       {
         "price": 372999,
         "date": "2026-12-04T07:34:04Z"
+      },
+      {
+        "price": 371999,
+        "date": "2026-12-11T09:59:43Z"
       }
     ],
     "date": "2026-10-28"
@@ -634670,7 +634674,7 @@
   "101066404": {
     "id": "101066404",
     "title": "Brand New SQ8 e-tron GCC Specs | Audi Warranty and Service Package | 503 HP",
-    "price": 270000,
+    "price": 249000,
     "make": "Audi",
     "model": "SQ8 e-tron",
     "year": "2024",
@@ -634679,7 +634683,7 @@
     "fuel_type": "Electric",
     "area": "Dubai Creek Harbour",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/audi/sq8-e-tron/2026/11/24/brand-new-sq8-e-tron-gcc-specs-audi-warran-2-309---34fd25dc0cdd4619be3f7198a63889a9/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/audi/sq8-e-tron/2026/11/24/brand-new-sq8-e-tron-gcc-specs-audi-warran-2-074---34fd25dc0cdd4619be3f7198a63889a9/",
     "first_seen": "2026-11-24T04:38:46Z",
     "prices": [
       {
@@ -634697,6 +634701,10 @@
       {
         "price": 270000,
         "date": "2026-12-08T20:02:51Z"
+      },
+      {
+        "price": 249000,
+        "date": "2026-12-11T09:59:43Z"
       }
     ],
     "date": "2026-11-24"
@@ -637016,7 +637024,7 @@
   "101144254": {
     "id": "101144254",
     "title": "2019 Rolls-Royce Ghost Extended Wheelbase (EWB), Warranty, Full Agency Service History, GCC Specs.",
-    "price": 639000,
+    "price": 629000,
     "make": "Rolls-Royce",
     "model": "Ghost Extended",
     "year": "2019",
@@ -637025,12 +637033,16 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz Industrial Area 1",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-369---6473fbd01cb04e7397c5a90cb75572f4/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-362---6473fbd01cb04e7397c5a90cb75572f4/",
     "first_seen": "2026-12-02T05:26:45Z",
     "prices": [
       {
         "price": 639000,
         "date": "2026-12-02T05:26:45Z"
+      },
+      {
+        "price": 629000,
+        "date": "2026-12-11T09:59:43Z"
       }
     ],
     "date": "2026-12-01"
@@ -637820,5 +637832,93 @@
       }
     ],
     "date": "2026-12-10"
+  },
+  "101252330": {
+    "id": "101252330",
+    "title": "FERRARI 849 TESTAROSSA, 2026, FULL OPTIONS, ZERO KM",
+    "price": 2499000,
+    "make": "Ferrari",
+    "model": "849 Testarossa",
+    "year": "2026",
+    "kilometers": "55",
+    "body_type": "Coupe",
+    "fuel_type": "Petrol",
+    "area": "Sheikh Zayed Road",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/849-testarossa/2026/12/11/ferrari-849-testarossa-2026-full-options-z-2-973---9d74bf0d259546ed84ddca1a455d2eb3/",
+    "first_seen": "2026-12-11T09:59:43Z",
+    "prices": [
+      {
+        "price": 2499000,
+        "date": "2026-12-11T09:59:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101252442": {
+    "id": "101252442",
+    "title": "CHERY HIMLA 2.3L DIESEL LUXURY - AUTO (EXPORT ONLY)",
+    "price": 78000,
+    "make": "Chery",
+    "model": "Himla",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Diesel",
+    "area": "Ras Al Khor",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/12/11/chery-himla-23l-diesel-luxury-auto-export--2-375---94e5ab78cb944c27976cb5862ba7af27/",
+    "first_seen": "2026-12-11T09:59:43Z",
+    "prices": [
+      {
+        "price": 78000,
+        "date": "2026-12-11T09:59:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101253183": {
+    "id": "101253183",
+    "title": "212 T01 Adventurer Special Edition | AED 1,552 Monthly | 3 Year Agency Warranty | Free Courtesy Car",
+    "price": 95000,
+    "make": "212",
+    "model": "T01",
+    "year": "2025",
+    "kilometers": "55081",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/12/11/212-t01-adventurer-special-edition-aed-155-2-373---4ff3d935c4ce4a2b98d3df213782830b/",
+    "first_seen": "2026-12-11T09:59:43Z",
+    "prices": [
+      {
+        "price": 95000,
+        "date": "2026-12-11T09:59:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101252536": {
+    "id": "101252536",
+    "title": "Leapmotor B10 - EV - 2025 - Full option - 460 km range",
+    "price": 85000,
+    "make": "Leapmotor",
+    "model": "B10",
+    "year": "2025",
+    "kilometers": "0",
+    "body_type": "Sedan",
+    "fuel_type": "Electric",
+    "area": "Nad Al Sheba 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/leapmotor/b10/2026/12/11/leapmotor-b10-ev-2025-full-option-460-km-r-2-751---5be3c854fd8a4d6fb342a8afb25fa4b2/",
+    "first_seen": "2026-12-11T09:59:43Z",
+    "prices": [
+      {
+        "price": 85000,
+        "date": "2026-12-11T09:59:43Z"
+      }
+    ],
+    "date": "2026-12-11"
   }
 }
