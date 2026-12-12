@@ -635952,7 +635952,7 @@
   "100952523": {
     "id": "100952523",
     "title": "GMC HUMMER - EV Edition 1 - 2023 - FULLY LOADED - EXCELLENT CONDITION",
-    "price": 305000,
+    "price": 299000,
     "make": "GMC",
     "model": "Hummer EV Pickup",
     "year": "2023",
@@ -635961,7 +635961,7 @@
     "fuel_type": "Electric",
     "area": "Ras Al Khor Industrial 3",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/11/13/gmc-hummer-ev-edition-1-2023-fully-loaded--2-660---33f6687ab1c046e9809fb429f3a880e6/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/hummer-ev-pickup/2026/11/13/gmc-hummer-ev-edition-1-2023-fully-loaded--2-478---33f6687ab1c046e9809fb429f3a880e6/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
@@ -635971,6 +635971,10 @@
       {
         "price": 305000,
         "date": "2026-12-07T14:44:27Z"
+      },
+      {
+        "price": 299000,
+        "date": "2026-12-12T05:13:43Z"
       }
     ],
     "date": "2026-11-13"
@@ -636648,7 +636652,7 @@
   "101107675": {
     "id": "101107675",
     "title": "2025 Rolls-Royce Cullinan Series II Black Badge - European Specs",
-    "price": 1930000,
+    "price": 1890000,
     "make": "Rolls-Royce",
     "model": "Cullinan Series II",
     "year": "2025",
@@ -636657,12 +636661,16 @@
     "fuel_type": "Petrol",
     "area": "Palm Jumeirah",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/11/27/2025-rolls-royce-cullinan-series-ii-black--2-974---b36943cea0d54d5b94500bad0dbdc99f/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/11/27/2025-rolls-royce-cullinan-series-ii-black--2-291---b36943cea0d54d5b94500bad0dbdc99f/",
     "first_seen": "2026-11-28T02:30:55Z",
     "prices": [
       {
         "price": 1930000,
         "date": "2026-11-28T02:30:55Z"
+      },
+      {
+        "price": 1890000,
+        "date": "2026-12-12T05:13:43Z"
       }
     ],
     "date": "2026-11-27"
@@ -637917,6 +637925,138 @@
       {
         "price": 85000,
         "date": "2026-12-11T09:59:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101257815": {
+    "id": "101257815",
+    "title": "AED 2705/month | 2023 GMC Sierra 1500  | GCC Specs | Ref#568305",
+    "price": 178000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2023",
+    "kilometers": "45701",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Umm Ramool",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/11/aed-2705month-2023-gmc-sierra-1500-gcc-spe-2-139---5bfcdb8da73c460d96b0748b79dbc43e/",
+    "first_seen": "2026-12-12T05:13:43Z",
+    "prices": [
+      {
+        "price": 178000,
+        "date": "2026-12-12T05:13:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101257416": {
+    "id": "101257416",
+    "title": "2024 GMC Sierra 1500 AT4 ShaheenEX GCC Specs",
+    "price": 170000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "45000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Reem",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/11/2024-gmc-sierra-1500-at4-shaheenex-gcc-spe-2-553---2edfe807581c4550886c3b49c7ebd00e/",
+    "first_seen": "2026-12-12T05:13:43Z",
+    "prices": [
+      {
+        "price": 170000,
+        "date": "2026-12-12T05:13:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101254352": {
+    "id": "101254352",
+    "title": "2023 GMC Sierra AT4, 1 Year Unlimited Km Warranty, Full Service History, Excellent Condition, GCC",
+    "price": 149000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2023",
+    "kilometers": "81761",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/11/2023-gmc-sierra-at4-1-year-unlimited-km-wa-2-970---6a1b6dd4db2f42a1bb19aa1b9f3b0191/",
+    "first_seen": "2026-12-12T05:13:43Z",
+    "prices": [
+      {
+        "price": 149000,
+        "date": "2026-12-12T05:13:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101254472": {
+    "id": "101254472",
+    "title": "2015 Nissan Versa Note SV | American Specs | Clean & Fuel Efficient",
+    "price": 11000,
+    "make": "Nissan",
+    "model": "Versa Note",
+    "year": "2015",
+    "kilometers": "141000",
+    "body_type": "Hatchback",
+    "fuel_type": "Petrol",
+    "area": "Golden Sands Al Barsha",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/11/2015-nissan-versa-note-sv-american-specs-c-2-674---a23857b3bcf94d80b773ff5d27fe9cc9/",
+    "first_seen": "2026-12-12T05:13:43Z",
+    "prices": [
+      {
+        "price": 11000,
+        "date": "2026-12-12T05:13:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101258094": {
+    "id": "101258094",
+    "title": "2025 XPeng X9 Long Range, 8 Years XPeng Warranty, Full XPeng Service History, Fully Loaded, GCC",
+    "price": 179000,
+    "make": "XPeng",
+    "model": "X9",
+    "year": "2025",
+    "kilometers": "80000",
+    "body_type": "Van",
+    "fuel_type": "Electric",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/x9/2026/12/11/2025-xpeng-x9-long-range-8-years-xpeng-war-2-364---66558473f80942b693b0cf2ded444ba9/",
+    "first_seen": "2026-12-12T05:13:43Z",
+    "prices": [
+      {
+        "price": 179000,
+        "date": "2026-12-12T05:13:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101257538": {
+    "id": "101257538",
+    "title": "BJ40 SE FLAGSHIP | 2.0L TURBO | AGENCY WARRANTY | 221 HP | 4WD | GCC SPECS",
+    "price": 79990,
+    "make": "BAIC",
+    "model": "BJ40",
+    "year": "2024",
+    "kilometers": "71450",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Green Community",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/baic/bj40/2026/12/11/bj40-se-flagship-20l-turbo-agency-warranty-2-607---989c2dcb92c44c11870b4c01576a46aa/",
+    "first_seen": "2026-12-12T05:13:43Z",
+    "prices": [
+      {
+        "price": 79990,
+        "date": "2026-12-12T05:13:43Z"
       }
     ],
     "date": "2026-12-11"
