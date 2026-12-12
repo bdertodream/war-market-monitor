@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26721,
-  "total_drops": 500,
-  "total_new": 26721,
-  "last_updated": "2026-12-12T05:13:43Z",
+  "total_tracked": 26726,
+  "total_drops": 501,
+  "total_new": 26726,
+  "last_updated": "2026-12-12T23:44:00Z",
   "drops": [
-    {
-      "id": "16906717",
-      "title": "Peugeot Traveller VIP 2018 | GCC Specs | Luxury 7-Seater",
-      "old_price": 43000,
-      "new_price": 40000,
-      "drop_pct": 7.0,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/peugeot/traveller/2026/07/12/peugeot-traveller-vip-2018-gcc-specs-luxur-2-333---b6121ea707b84dfab54bfea2985a6e8b/",
-      "category": "Used Cars",
-      "make": "Peugeot",
-      "model": "Traveller",
-      "year": "2018",
-      "mileage": "160000",
-      "date": "2026-10-01T15:08:46Z"
-    },
     {
       "id": "16725308",
       "title": "0% DP - AGENCY MAINTAINED - FORD FIGO 1.5L V4 2020 - ORIGINAL PAINT - GCC",
@@ -7003,9 +6989,83 @@
       "year": "2024",
       "mileage": "9750",
       "date": "2026-12-11T09:59:43Z"
+    },
+    {
+      "id": "100573269",
+      "title": "2018 Rolls-Royce Ghost EWB | Black Badge\uff5cGCC Specs | Ultimate Luxury",
+      "old_price": 549999,
+      "new_price": 499999,
+      "drop_pct": 9.1,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-088---760067863ca24afba128a0f6f07f1fca/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Ghost Extended",
+      "year": "2018",
+      "mileage": "75027",
+      "date": "2026-12-12T23:44:00Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101264207",
+      "title": "2025 Cullinan Series II, Black Badge Kit, Rear Screens, Rear Individual Seats, Bespoke Audio!!",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/12/2025-cullinan-series-ii-black-badge-kit-re-2-325---b7692edd0e85447491086503410f7680/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2025",
+      "mileage": "2000",
+      "price": 1700000,
+      "first_seen": "2026-12-12T23:44:00Z"
+    },
+    {
+      "id": "101264606",
+      "title": "2015 Nissan Versa Note SV American Specs for Sale",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-371---10c0602bb1fb427992a00d77daf37842/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2015",
+      "mileage": "309754",
+      "price": 11000,
+      "first_seen": "2026-12-12T23:44:00Z"
+    },
+    {
+      "id": "101266296",
+      "title": "2027 GAC Smilodon Pro Luxury 2.0T 4X4 GCC 0KM With 5 Years warranty at the official dealer",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gac/smilodon/2026/12/12/2027-gac-smilodon-pro-luxury-20t-4x4-gcc-0-2-120---ca7aea0512a94846be5189ed2f84d69e/",
+      "category": "Used Cars",
+      "make": "GAC",
+      "model": "Smilodon",
+      "year": "2027",
+      "mileage": "0",
+      "price": 74999,
+      "first_seen": "2026-12-12T23:44:00Z"
+    },
+    {
+      "id": "101266223",
+      "title": "AED 2583/month | 2025 Cadillac Optiq  | GCC Specs | Ref#565067",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/12/12/aed-2583month-2025-cadillac-optiq-gcc-spec-2-908---be43cadd41af4ff4a55d3b766729be94/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "OPTIQ",
+      "year": "2025",
+      "mileage": "4110",
+      "price": 170000,
+      "first_seen": "2026-12-12T23:44:00Z"
+    },
+    {
+      "id": "101271009",
+      "title": "2027 212 T10 Standard GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t10/2026/12/12/2027-212-t10-standard-gcc-specs-2-789---3611be2873974365aa6adb7bf4b84ede/",
+      "category": "Used Cars",
+      "make": "212",
+      "model": "T10",
+      "year": "2027",
+      "mileage": "20000",
+      "price": 95000,
+      "first_seen": "2026-12-12T23:44:00Z"
+    },
     {
       "id": "101257815",
       "title": "AED 2705/month | 2023 GMC Sierra 1500  | GCC Specs | Ref#568305",
@@ -8605,13 +8665,13 @@
     {
       "id": "100573269",
       "title": "2018 Rolls-Royce Ghost EWB | Black Badge\uff5cGCC Specs | Ultimate Luxury",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-018---760067863ca24afba128a0f6f07f1fca/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-088---760067863ca24afba128a0f6f07f1fca/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Extended",
       "year": "2018",
       "mileage": "75027",
-      "price": 549999,
+      "price": 499999,
       "first_seen": "2026-11-24T19:22:33Z"
     },
     {
@@ -9337,13 +9397,13 @@
     {
       "id": "100942878",
       "title": "Lepas L4 2027 | GCC specs | Brand New",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-860---b5a422e7d4b1474db1718d0cb1199c2f/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-655---b5a422e7d4b1474db1718d0cb1199c2f/",
       "category": "Used Cars",
       "make": "LEPAS",
       "model": "L4",
       "year": "2027",
       "mileage": "0",
-      "price": 59999,
+      "price": 57999,
       "first_seen": "2026-11-13T00:55:20Z"
     },
     {
@@ -12944,66 +13004,6 @@
       "year": "2023",
       "mileage": "64000",
       "price": 300000,
-      "first_seen": "2026-10-28T20:48:43Z"
-    },
-    {
-      "id": "100452755",
-      "title": "2008 Cadillac CTS-V Standard Japanese Specs first owner",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts-v/2026/10/02/2008-cadillac-cts-v-standard-japanese-spec-2-539---e7211c6a70f04406856ae2ebbd966324/",
-      "category": "Used Cars",
-      "make": "Cadillac",
-      "model": "CTS-V",
-      "year": "2008",
-      "mileage": "98000",
-      "price": 15000,
-      "first_seen": "2026-10-28T20:48:43Z"
-    },
-    {
-      "id": "100721996",
-      "title": "Single Philippino Owner Full Option Honda CR-V EX GCC Specs Full Original Paint with Service History",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/cr-v/2026/10/25/single-philippino-owner-full-option-honda--2-788---da55666434814cbfa0b154423aa7e1a2/",
-      "category": "Used Cars",
-      "make": "Honda",
-      "model": "CR-V",
-      "year": "2015",
-      "mileage": "219365",
-      "price": 24999,
-      "first_seen": "2026-10-28T20:48:43Z"
-    },
-    {
-      "id": "100760788",
-      "title": "Hyundai Kona 2019 Comfort American Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/hyundai/kona/2026/10/28/hyundai-kona-2019-comfort-american-specs-2-468---4c360198cb0244a3b7f6c91c8528e619/",
-      "category": "Used Cars",
-      "make": "Hyundai",
-      "model": "Kona",
-      "year": "2019",
-      "mileage": "146000",
-      "price": 25000,
-      "first_seen": "2026-10-28T20:48:43Z"
-    },
-    {
-      "id": "100760614",
-      "title": "2020 Chevrolet Malibu LT American Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/chevrolet/malibu/2026/10/28/2020-chevrolet-malibu-lt-american-specs-2-381---04ad854f35be4989a1fb7196ae017c6e/",
-      "category": "Used Cars",
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "year": "2020",
-      "mileage": "205000",
-      "price": 19500,
-      "first_seen": "2026-10-28T20:48:43Z"
-    },
-    {
-      "id": "100760206",
-      "title": "2023 Mitsubishi Attrage GLX Top Line GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/attrage/2026/10/28/2023-mitsubishi-attrage-glx-top-line-gcc-s-2-524---959a1886ac854bf9b0ba9d9a8fc1db86/",
-      "category": "Used Cars",
-      "make": "Mitsubishi",
-      "model": "Attrage",
-      "year": "2023",
-      "mileage": "6000",
-      "price": 29000,
       "first_seen": "2026-10-28T20:48:43Z"
     }
   ]

@@ -633502,7 +633502,7 @@
   "100942878": {
     "id": "100942878",
     "title": "Lepas L4 2027 | GCC specs | Brand New",
-    "price": 59999,
+    "price": 57999,
     "make": "LEPAS",
     "model": "L4",
     "year": "2027",
@@ -633511,7 +633511,7 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz Industrial Area 2",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-860---b5a422e7d4b1474db1718d0cb1199c2f/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l4/2026/11/12/lepas-l4-2027-gcc-specs-brand-new-2-655---b5a422e7d4b1474db1718d0cb1199c2f/",
     "first_seen": "2026-11-13T00:55:20Z",
     "prices": [
       {
@@ -633525,6 +633525,10 @@
       {
         "price": 59999,
         "date": "2026-12-10T19:16:53Z"
+      },
+      {
+        "price": 57999,
+        "date": "2026-12-12T23:44:00Z"
       }
     ],
     "date": "2026-11-12"
@@ -634760,7 +634764,7 @@
   "100573269": {
     "id": "100573269",
     "title": "2018 Rolls-Royce Ghost EWB | Black Badge\uff5cGCC Specs | Ultimate Luxury",
-    "price": 549999,
+    "price": 499999,
     "make": "Rolls-Royce",
     "model": "Ghost Extended",
     "year": "2018",
@@ -634769,7 +634773,7 @@
     "fuel_type": "Petrol",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-018---760067863ca24afba128a0f6f07f1fca/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/10/12/2018-rolls-royce-ghost-ewb-black-badgegcc--2-088---760067863ca24afba128a0f6f07f1fca/",
     "first_seen": "2026-11-24T19:22:33Z",
     "prices": [
       {
@@ -634779,6 +634783,10 @@
       {
         "price": 549999,
         "date": "2026-11-30T14:57:01Z"
+      },
+      {
+        "price": 499999,
+        "date": "2026-12-12T23:44:00Z"
       }
     ],
     "date": "2026-11-11"
@@ -638060,5 +638068,115 @@
       }
     ],
     "date": "2026-12-11"
+  },
+  "101264207": {
+    "id": "101264207",
+    "title": "2025 Cullinan Series II, Black Badge Kit, Rear Screens, Rear Individual Seats, Bespoke Audio!!",
+    "price": 1700000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2025",
+    "kilometers": "2000",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ibri House",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/12/2025-cullinan-series-ii-black-badge-kit-re-2-325---b7692edd0e85447491086503410f7680/",
+    "first_seen": "2026-12-12T23:44:00Z",
+    "prices": [
+      {
+        "price": 1700000,
+        "date": "2026-12-12T23:44:00Z"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "101264606": {
+    "id": "101264606",
+    "title": "2015 Nissan Versa Note SV American Specs for Sale",
+    "price": 11000,
+    "make": "Nissan",
+    "model": "Versa Note",
+    "year": "2015",
+    "kilometers": "309754",
+    "body_type": "Hatchback",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-371---10c0602bb1fb427992a00d77daf37842/",
+    "first_seen": "2026-12-12T23:44:00Z",
+    "prices": [
+      {
+        "price": 11000,
+        "date": "2026-12-12T23:44:00Z"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "101266296": {
+    "id": "101266296",
+    "title": "2027 GAC Smilodon Pro Luxury 2.0T 4X4 GCC 0KM With 5 Years warranty at the official dealer",
+    "price": 74999,
+    "make": "GAC",
+    "model": "Smilodon",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gac/smilodon/2026/12/12/2027-gac-smilodon-pro-luxury-20t-4x4-gcc-0-2-120---ca7aea0512a94846be5189ed2f84d69e/",
+    "first_seen": "2026-12-12T23:44:00Z",
+    "prices": [
+      {
+        "price": 74999,
+        "date": "2026-12-12T23:44:00Z"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "101266223": {
+    "id": "101266223",
+    "title": "AED 2583/month | 2025 Cadillac Optiq  | GCC Specs | Ref#565067",
+    "price": 170000,
+    "make": "Cadillac",
+    "model": "OPTIQ",
+    "year": "2025",
+    "kilometers": "4110",
+    "body_type": "SUV",
+    "fuel_type": "Electric",
+    "area": "Mira",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/12/12/aed-2583month-2025-cadillac-optiq-gcc-spec-2-908---be43cadd41af4ff4a55d3b766729be94/",
+    "first_seen": "2026-12-12T23:44:00Z",
+    "prices": [
+      {
+        "price": 170000,
+        "date": "2026-12-12T23:44:00Z"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "101271009": {
+    "id": "101271009",
+    "title": "2027 212 T10 Standard GCC Specs",
+    "price": 95000,
+    "make": "212",
+    "model": "T10",
+    "year": "2027",
+    "kilometers": "20000",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/212/t10/2026/12/12/2027-212-t10-standard-gcc-specs-2-789---3611be2873974365aa6adb7bf4b84ede/",
+    "first_seen": "2026-12-12T23:44:00Z",
+    "prices": [
+      {
+        "price": 95000,
+        "date": "2026-12-12T23:44:00Z"
+      }
+    ],
+    "date": "2026-12-12"
   }
 }
