@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 33978,
+  "total_tracked": 33986,
   "total_drops": 500,
-  "total_new": 33978,
+  "total_new": 33986,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,94 @@
   ],
   "new_listings": [
     {
+      "id": "18431387",
+      "title": "Ready To Move | 5 Mins to Dubai Hills | High Rental Yield | Park View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/13/near-ready-investment-q1-2027-5-mins-to-2-125737/",
+      "area": "Dubai Science Park",
+      "category": "Apartment",
+      "size": "646",
+      "bedrooms": "0",
+      "price": 720000,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "18217760",
+      "title": "Sea View | With Maids Room | Unfurnished",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/26/sea-view-with-maids-room-unfurnished-2-145138/",
+      "area": "Bluewaters Island",
+      "category": "Apartment",
+      "size": "2042",
+      "bedrooms": "3",
+      "price": 11900000,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "18312785",
+      "title": "Genuine listing | Golf View | Priced to Sell",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/16/genuine-listing-golf-view-priced-to-sel-2-615088/",
+      "area": "Dubai South",
+      "category": "Villa",
+      "size": "4581",
+      "bedrooms": "4",
+      "price": 5750000,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "18094562",
+      "title": "Big Plot | Immaculate condition | Priced to sell",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/10/2/big-plot-spacious-living-room-vot-2-637726/",
+      "area": "Dubai South",
+      "category": "Townhouse",
+      "size": "3006",
+      "bedrooms": "4",
+      "price": 3000000,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "18344617",
+      "title": "Brand New | View Today | Multiple Options",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/brand-new-view-today-multiple-options-2-336752/",
+      "area": "Dubai South",
+      "category": "Villa",
+      "size": "4581",
+      "bedrooms": "3",
+      "price": 4000000,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "9849230",
+      "title": "WAREHOUSE IN COMPOUND | VACANT UNIT | 5000 SQFT",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/warehouse/2026/12/13/warehouse-in-compound-vacant-unit-5000--2-197207/",
+      "area": "Dubai Investments Park (DIP)",
+      "category": "Warehouse",
+      "size": "5000",
+      "bedrooms": "",
+      "price": 4500000,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "9836231",
+      "title": "Premium Fitted Office | Al Manara Tower | Canal View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/9/22/premium-fitted-office-al-manara-tower-c-2-245322/",
+      "area": "Business Bay",
+      "category": "Office",
+      "size": "1511",
+      "bedrooms": "",
+      "price": 3324200,
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "9842403",
+      "title": "E&V Exclusive | Ultra-Luxury | Upgraded Furniture",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/10/28/ev-exclusive-ultra-luxury-upgraded-furn-2-133712/",
+      "area": "Business Bay",
+      "category": "Office",
+      "size": "2455",
+      "bedrooms": "",
+      "price": 12790000,
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "18380924",
       "title": "Lake View | Reno Project | Vacant Now",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/1/lake-view-reno-project-vacant-now-2-165038/",
@@ -12419,96 +12507,8 @@
       "bedrooms": "6",
       "price": 13999000,
       "first_seen": "2026-12-07"
-    },
-    {
-      "id": "18366300",
-      "title": "Exclusive | Brand New | Park Viewa",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/27/exclusive-brand-new-park-viewa-2-197949/",
-      "area": "Dubai Hills Estate",
-      "category": "Apartment",
-      "size": "1079",
-      "bedrooms": "2",
-      "price": 2500000,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "18343735",
-      "title": "Unique Layout | High Floor | Burj Khalifa View",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/23/unique-layout-high-floor-burj-khalifa-v-2-712172/",
-      "area": "Downtown Dubai",
-      "category": "Apartment",
-      "size": "2825",
-      "bedrooms": "3",
-      "price": 8000000,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "18184892",
-      "title": "EXCEPTIONAL DESIGN | PRIVATE SANCTUARY | GRAND SPACES",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/20/exceptional-design-private-sanctuary-gr-2-256219/",
-      "area": "The Oasis by Emaar",
-      "category": "Villa",
-      "size": "10363",
-      "bedrooms": "5",
-      "price": 20960888,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "18366262",
-      "title": "New Launch with 40/60 Payment Plan | Offering 4% Special Discount | Investor Product | 12% ROI",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/27/new-launch-with-4060-payment-plan-offer-2-495661/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "361",
-      "bedrooms": "0",
-      "price": 580000,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "9848363",
-      "title": "12% ROI | High Visibility | Prime Location | Below Market Price",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/7/12-roi-high-visibility-prime-location-b-2-463903/",
-      "area": "Downtown Jebel Ali",
-      "category": "Shop",
-      "size": "777",
-      "bedrooms": "",
-      "price": 1900000,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "9848349",
-      "title": "MODERN OFFICE SPACE FOR SALE | PRIME LOCATION | EXCLUSIVE DISCOUNT 15%",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/7/modern-office-space-for-sale-prime-loca-2-328803/",
-      "area": "Majan",
-      "category": "Office",
-      "size": "1078",
-      "bedrooms": "",
-      "price": 2229761,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "9848372",
-      "title": "50/50 PP | Priority Access | A Grade Branded Commercial Tower",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/7/5050-pp-priority-access-a-grade-branded-2-289174/",
-      "area": "Business Bay",
-      "category": "Office",
-      "size": "2869",
-      "bedrooms": "",
-      "price": 4200000,
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "9842445",
-      "title": "Retail Shop | 614 Sqft | Great Investment",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/10/29/furnished-retail-shop-samana-barari-lag-2-139489/",
-      "area": "Majan",
-      "category": "Shop",
-      "size": "614",
-      "bedrooms": "",
-      "price": 1300000,
-      "first_seen": "2026-12-07"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }
