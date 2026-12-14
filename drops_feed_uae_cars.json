@@ -1,37 +1,9 @@
 {
-  "total_tracked": 26726,
-  "total_drops": 500,
-  "total_new": 26726,
-  "last_updated": "2026-12-14T03:22:22Z",
+  "total_tracked": 26733,
+  "total_drops": 502,
+  "total_new": 26733,
+  "last_updated": "2026-12-14T20:28:10Z",
   "drops": [
-    {
-      "id": "16977340",
-      "title": "2017 LINCOLN MKC PREMIUM GCC SPECIFICATION FULL AGENCY SERVICE IN EXCELLENT CONDITION",
-      "old_price": 29500,
-      "new_price": 27500,
-      "drop_pct": 6.8,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lincoln/mkc/2026/09/15/2017-lincoln-mkc-premium-gcc-specification-2-528---4cb81506a61c48fb9d9c493c9809302e/",
-      "category": "Used Cars",
-      "make": "Lincoln",
-      "model": "MKC",
-      "year": "2017",
-      "mileage": "96000",
-      "date": "2026-10-01T15:08:46Z"
-    },
-    {
-      "id": "16154404",
-      "title": "2004 Bentley Continental GT  6.0L W12 || FULL SERVICE HISTORY ||Accident  free ||pristine condition",
-      "old_price": 85000,
-      "new_price": 69950,
-      "drop_pct": 17.7,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bentley/continental/2024/11/07/2004-bentley-continental-gt-60l-w12-full-s-2-811---a531f951962c411c8c930628765cbc6b/",
-      "category": "Used Cars",
-      "make": "Bentley",
-      "model": "Continental",
-      "year": "2004",
-      "mileage": "73000",
-      "date": "2026-10-02T04:19:29Z"
-    },
     {
       "id": "16971085",
       "title": "FORD FOCUS ECO BOOST FOR SALE",
@@ -7003,9 +6975,121 @@
       "year": "2027",
       "mileage": "0",
       "date": "2026-12-13T11:54:40Z"
+    },
+    {
+      "id": "101264606",
+      "title": "2015 Nissan Versa Note SV American Specs for Sale",
+      "old_price": 11000,
+      "new_price": 9500,
+      "drop_pct": 13.6,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-032---10c0602bb1fb427992a00d77daf37842/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2015",
+      "mileage": "309754",
+      "date": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101115842",
+      "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
+      "old_price": 124999,
+      "new_price": 117999,
+      "drop_pct": 5.6,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-605---3dc36f2b5c6c4fad88903082ca1465f4/",
+      "category": "Used Cars",
+      "make": "iCaur",
+      "model": "V27",
+      "year": "2027",
+      "mileage": "0",
+      "date": "2026-12-14T20:28:10Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101291924",
+      "title": "2026 XPeng G9L Long Range Ultra SE Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/12/14/2026-xpeng-g9l-long-range-ultra-se-chinese-2-565---48d27b6b9c8042d09b791335c0544f14/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2026",
+      "mileage": "0",
+      "price": 175000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101291302",
+      "title": "2026 Cullinan Series II, BRAND NEW, Rear Screens, Starlight, Bespoke Audio, Dealer Warr + Serv!!",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/14/2026-cullinan-series-ii-brand-new-rear-scr-2-935---a6a445e5dea740c38e460cac19794b58/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2026",
+      "mileage": "40",
+      "price": 2299000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101290046",
+      "title": "2026 Cullinan Black Badge OVERDOSE by NOVITEC, BRAND NEW, Rear Screens, Dealer Warr + Serv!!",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/14/2026-cullinan-black-badge-overdose-by-novi-2-061---16946510c7e84e0497b164e3e5ef3398/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2026",
+      "mileage": "80",
+      "price": 2849000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101288258",
+      "title": "2021 GMC Sierra 1500 AT4 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/14/2021-gmc-sierra-1500-at4-gcc-specs-2-718---d656f90760a7475f8ade66bbc0751bda/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "61000",
+      "price": 170000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101283608",
+      "title": "2019 Nissan Versa Note S - American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/14/2019-nissan-versa-note-s-american-specs-2-498---919a2f7b65b24393acb1fee3d3ba070c/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2019",
+      "mileage": "130000",
+      "price": 12000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101290414",
+      "title": "2022 Cadillac Escalade IQ Sport GCC Specs Under Warranty / Full service History",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-iq/2026/12/14/2022-cadillac-escalade-iq-sport-gcc-specs--2-285---4ab4c4ca3a4d4d5d8bc7cbc5e9c1dff0/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade IQ",
+      "year": "2022",
+      "mileage": "89204",
+      "price": 245000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
+    {
+      "id": "101288004",
+      "title": "2015 King Long Kingo GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/king-long/kingo/2026/12/14/2015-king-long-kingo-gcc-specs-2-018---c40873ebb09444febb2579962b7e4af1/",
+      "category": "Used Cars",
+      "make": "King Long",
+      "model": "Kingo",
+      "year": "2015",
+      "mileage": "485966",
+      "price": 12000,
+      "first_seen": "2026-12-14T20:28:10Z"
+    },
     {
       "id": "101264207",
       "title": "2025 Cullinan Series II, Black Badge Kit, Rear Screens, Rear Individual Seats, Bespoke Audio!!",
@@ -7021,13 +7105,13 @@
     {
       "id": "101264606",
       "title": "2015 Nissan Versa Note SV American Specs for Sale",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-371---10c0602bb1fb427992a00d77daf37842/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-032---10c0602bb1fb427992a00d77daf37842/",
       "category": "Used Cars",
       "make": "Nissan",
       "model": "Versa Note",
       "year": "2015",
       "mileage": "309754",
-      "price": 11000,
+      "price": 9500,
       "first_seen": "2026-12-12T23:44:00Z"
     },
     {
@@ -7339,7 +7423,7 @@
       "model": "03T",
       "year": "2027",
       "mileage": "0",
-      "price": 105000,
+      "price": 120000,
       "first_seen": "2026-12-08T20:02:51Z"
     },
     {
@@ -7681,13 +7765,13 @@
     {
       "id": "101115842",
       "title": "iCAUR V27 AWD FLAGSHIP \u2013 MODEL 2027",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-280---3dc36f2b5c6c4fad88903082ca1465f4/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/11/28/icaur-v27-awd-flagship-model-2027-2-605---3dc36f2b5c6c4fad88903082ca1465f4/",
       "category": "Used Cars",
       "make": "iCaur",
       "model": "V27",
       "year": "2027",
       "mileage": "0",
-      "price": 124999,
+      "price": 117999,
       "first_seen": "2026-11-28T22:24:32Z"
     },
     {
@@ -8041,13 +8125,13 @@
     {
       "id": "16913496",
       "title": "4 YEARS WARRANTY + SERVICE | REAR ENTERTAINMENT | BESPOKE AUDIO",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/07/18/4-years-warranty-service-rear-entertainmen-2-181---01433bbd0d7a4d3cbda2b9107e091f64/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/07/18/4-years-warranty-service-rear-entertainmen-2-910---01433bbd0d7a4d3cbda2b9107e091f64/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2026",
       "mileage": "60",
-      "price": 3099000,
+      "price": 2999000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12921,90 +13005,6 @@
       "mileage": "56000",
       "price": 142900,
       "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100764078",
-      "title": "JX35  full options GCC not negotiable \u0641\u0644 \u0627\u0648\u0628\u0634\u0646 \u0627\u0644\u0633\u0639\u0631 \u0646\u0647\u0627\u0626\u064a \u0644\u0644\u062c\u0627\u062f\u064a\u0646",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jxseries/2026/10/29/jx35-full-options-gcc-not-negotiable-2-424---51d036a2fa954db98328bf2e52882620/",
-      "category": "Used Cars",
-      "make": "Infiniti",
-      "model": "JX-Series",
-      "year": "2013",
-      "mileage": "200000",
-      "price": 24000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100763864",
-      "title": "Alfa Romeo Stelvio Veloce 2022 GCC Specs # ACCIDENT FREE # FULL AGENCY SERVICE # UNDER WARRANTY",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/alfa-romeo/stelvio/2026/10/29/alfa-romeo-stelvio-veloce-2022-gcc-specs-a-2-624---4635c18b8c384507ae4c08382601080f/",
-      "category": "Used Cars",
-      "make": "Alfa Romeo",
-      "model": "Stelvio",
-      "year": "2022",
-      "mileage": "22000",
-      "price": 94999,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100421666",
-      "title": "2026 Land Rover Range Rover SV Long Wheel Base with 5 years Warranty",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover/2026/09/29/2026-land-rover-range-rover-sv-long-wheel--2-969---23fac6c27f83458ea051116cbac1ba9a/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover",
-      "year": "2026",
-      "mileage": "34",
-      "price": 1299000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100762773",
-      "title": "2025 Mitsubishi Attrage GLX GCC LOW LOW MILEAGE",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/attrage/2026/10/28/2025-mitsubishi-attrage-glx-gcc-low-low-mi-2-219---42b9b18a550847a3bb4e254386027ad4/",
-      "category": "Used Cars",
-      "make": "Mitsubishi",
-      "model": "Attrage",
-      "year": "2025",
-      "mileage": "3400",
-      "price": 30500,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100495890",
-      "title": "Renault Express Van 2023 Comfort GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/renault/express-van/2026/10/06/renault-express-van-2023-comfort-gcc-specs-2-695---7dc2c5e3bfaf4dcda38bff70d8a14628/",
-      "category": "Used Cars",
-      "make": "Renault",
-      "model": "Express Van",
-      "year": "2023",
-      "mileage": "120000",
-      "price": 24000,
-      "first_seen": "2026-10-29T04:37:14Z"
-    },
-    {
-      "id": "100763059",
-      "title": "2013 BMW 5-Series 520i M Sport 4 cylinder.GCC Specs. Well maintained.Original paint. Agency service.",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/5-series/2026/10/28/2013-bmw-5-series-520i-m-sport-4-cylinderg-2-352---247fb2c194354003b2bd2d2c8c2863e9/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "5-Series",
-      "year": "2013",
-      "mileage": "195000",
-      "price": 14500,
-      "first_seen": "2026-10-29T04:37:14Z"
-    },
-    {
-      "id": "100412701",
-      "title": "Excellent condition X7 M60i 2023 AGMC warranty and service contract till 2028",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/x7/2026/09/28/excellent-condition-x7-m60i-2023-agmc-warr-2-387---cf1ecde201214705af31d2c887caef3f/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "X7",
-      "year": "2023",
-      "mileage": "64000",
-      "price": 300000,
-      "first_seen": "2026-10-28T20:48:43Z"
     }
   ]
 }
