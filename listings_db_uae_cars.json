@@ -301514,7 +301514,7 @@
   "16861249": {
     "id": "16861249",
     "title": "GMC Sierra Elevation 2024 GCC Specs",
-    "price": 145000,
+    "price": 139000,
     "make": "GMC",
     "model": "Sierra",
     "year": "2024",
@@ -301523,7 +301523,7 @@
     "fuel_type": "Petrol",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra/2026/06/04/gmc-sierra-elevation-2024-gcc-specs-2-797---827d992537a4451597e2b1b55e688110/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/06/04/gmc-sierra-elevation-2024-gcc-specs-2-900---827d992537a4451597e2b1b55e688110/",
     "first_seen": "2026-06-04T21:42:31Z",
     "prices": [
       {
@@ -301533,6 +301533,10 @@
       {
         "price": 145000,
         "date": "2026-09-23T16:13:22Z"
+      },
+      {
+        "price": 139000,
+        "date": "2026-12-16T09:08:05Z"
       }
     ],
     "date": "2026-06-04"
@@ -539955,8 +539959,8 @@
   },
   "16972244": {
     "id": "16972244",
-    "title": "3,193 P.M |  Sierra 1500 Denali Double Cab | 0% Downpayment | Under Warranty!",
-    "price": 162999,
+    "title": "3,114 P.M | Denali Crew Cab GMC Service History | 0% Downpayment | Low Kilometers",
+    "price": 158999,
     "make": "GMC",
     "model": "Sierra",
     "year": "2021",
@@ -539965,7 +539969,7 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra/2026/09/10/3193-pm-sierra-1500-denali-double-cab-0-do-2-135---75b8655503a748708f9c964bdb28cf9e/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/09/10/3114-pm-denali-crew-cab-gmc-service-histor-2-350---75b8655503a748708f9c964bdb28cf9e/",
     "first_seen": "2026-09-14T17:49:09Z",
     "prices": [
       {
@@ -539983,6 +539987,10 @@
       {
         "price": 162999,
         "date": "2026-10-02T14:29:58Z"
+      },
+      {
+        "price": 158999,
+        "date": "2026-12-16T09:08:05Z"
       }
     ],
     "date": "2026-09-14"
@@ -574778,7 +574786,7 @@
   "16951223": {
     "id": "16951223",
     "title": "GMC Sierra denali \u0635\u0628\u063a \u0648\u0643\u0627\u0644\u0647 \u0628\u062d\u0627\u0644\u0647 \u0627\u0644\u0648\u0643\u0627\u0644\u0647 \u0645\u0627\u0644\u0643 \u0627\u0648\u0644",
-    "price": 123000,
+    "price": 122000,
     "make": "GMC",
     "model": "Sierra",
     "year": "2021",
@@ -574787,12 +574795,16 @@
     "fuel_type": "Petrol",
     "area": "Mirdif Hills",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra/2026/08/22/gmc-sierra-denali-2-191---2921baf83ee74e609f4b8f886fb7f6c2/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/22/gmc-sierra-denali-2-490---2921baf83ee74e609f4b8f886fb7f6c2/",
     "first_seen": "2026-10-01T20:50:13Z",
     "prices": [
       {
         "price": 123000,
         "date": "2026-10-01T20:50:13Z"
+      },
+      {
+        "price": 122000,
+        "date": "2026-12-16T09:08:05Z"
       }
     ],
     "date": "2026-10-01"
@@ -585978,7 +585990,7 @@
   "100527310": {
     "id": "100527310",
     "title": "2026 GMC Sierra SLE GCC Specs under warranti",
-    "price": 170000,
+    "price": 167000,
     "make": "GMC",
     "model": "Sierra",
     "year": "2026",
@@ -585987,12 +585999,16 @@
     "fuel_type": "Petrol",
     "area": "Sheikh Zayed Road",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra/2026/10/08/2026-gmc-sierra-sle-gcc-specs-under-warran-2-637---0d6b0136567648ad80e05327be9fa951/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/08/2026-gmc-sierra-sle-gcc-specs-under-warran-2-301---0d6b0136567648ad80e05327be9fa951/",
     "first_seen": "2026-10-08T15:15:55Z",
     "prices": [
       {
         "price": 170000,
         "date": "2026-10-08T15:15:55Z"
+      },
+      {
+        "price": 167000,
+        "date": "2026-12-16T09:08:05Z"
       }
     ],
     "date": "2026-10-08"
@@ -635001,8 +635017,8 @@
   },
   "101071203": {
     "id": "101071203",
-    "title": "GMC Sierra 1500 AT4 2022 GCC Specs",
-    "price": 134000,
+    "title": "GMC Sierra  AT4 2022 GCC Specs",
+    "price": 128000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2022",
@@ -635011,12 +635027,16 @@
     "fuel_type": "Petrol",
     "area": "Al Rashidiya",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/24/gmc-sierra-1500-at4-2022-gcc-specs-2-672---0c186daffaf14087a01c8751edfe8f1f/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/24/gmc-sierra-at4-2022-gcc-specs-2-820---0c186daffaf14087a01c8751edfe8f1f/",
     "first_seen": "2026-11-24T19:22:33Z",
     "prices": [
       {
         "price": 134000,
         "date": "2026-11-24T19:22:33Z"
+      },
+      {
+        "price": 128000,
+        "date": "2026-12-16T09:08:05Z"
       }
     ],
     "date": "2026-11-24"
@@ -636766,7 +636786,7 @@
   "101112143": {
     "id": "101112143",
     "title": "GCC | Low Mileage | Al Ghandi Warranty 01/2027 | Al Ghandi Full Service History",
-    "price": 160000,
+    "price": 155000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2024",
@@ -636775,7 +636795,7 @@
     "fuel_type": "Petrol",
     "area": "Al Quoz Industrial Area 1",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/28/gcc-low-mileage-al-ghandi-warranty-012027--2-244---02ffbad38bde433fba1849dfc5b51678/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/28/gcc-low-mileage-al-ghandi-warranty-012027--2-212---02ffbad38bde433fba1849dfc5b51678/",
     "first_seen": "2026-11-28T12:44:35Z",
     "prices": [
       {
@@ -636785,6 +636805,10 @@
       {
         "price": 160000,
         "date": "2026-12-08T20:02:51Z"
+      },
+      {
+        "price": 155000,
+        "date": "2026-12-16T09:08:05Z"
       }
     ],
     "date": "2026-11-28"
@@ -638778,5 +638802,687 @@
       }
     ],
     "date": "2026-12-15"
+  },
+  "16974081": {
+    "id": "16974081",
+    "title": "3,800 P.M |  Sierra Denali Utimate | 0% Downpayment | GMC WARRANTY!",
+    "price": 193999,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2022",
+    "kilometers": "46000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/09/12/3800-pm-sierra-denali-utimate-0-downpaymen-2-831---e822bfe760c04da79e69a5f6e5833f6a/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 193999,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "16961145": {
+    "id": "16961145",
+    "title": "GMC SIERRA ELEVATION | V8 | 5.3L | SINGLE CAB 4WD | 2026",
+    "price": 180000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/09/01/gmc-sierra-elevation-v8-53l-single-cab-4wd-2-556---f556fcb68dd0452d9d79902f67e5ece5/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 180000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-11-30"
+  },
+  "16933126": {
+    "id": "16933126",
+    "title": "Gmc Sierra Elevation GCC Specs Single Owner 100% Original Paint Very Well Maintained",
+    "price": 143000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "96000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/05/gmc-sierra-elevation-gcc-specs-single-owne-2-477---6dad0764ceb9434985e63cf1c03668c2/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 143000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-03"
+  },
+  "16932031": {
+    "id": "16932031",
+    "title": "GMC Sierra Elevation GCC Specs Single Owner All Service History From Company Very Well Maintenaned",
+    "price": 133000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "75000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/04/gmc-sierra-elevation-gcc-specs-single-owne-2-114---6226ab625f604efe82de2f840dc02af1/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 133000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "16868321": {
+    "id": "16868321",
+    "title": "GMC SIERRA ELEVATION 2024 GCC UNDER WARRANTY FULL SERVICE HISTORY NO ACCIDENTS NO PAINT",
+    "price": 147000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "39000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/06/10/gmc-sierra-elevation-2024-gcc-under-warran-2-232---4c5ca5ec1ae7435f970b0a19cce1ea59/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 147000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-07"
+  },
+  "16828278": {
+    "id": "16828278",
+    "title": "GMC Sierra SLE 2018 - GCC Specs - Well Maintained",
+    "price": 75000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2018",
+    "kilometers": "180000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/05/05/gmc-sierra-sle-2018-gcc-specs-well-maintai-2-680---8fad8fde23f64dd8a9f18aea654786e9/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 75000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "101260172": {
+    "id": "101260172",
+    "title": "GMC Sierra Single cab Z71 \u2013 Full Option | Excellent Condition",
+    "price": 49000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2014",
+    "kilometers": "268000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Barsha South 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/11/gmc-sierra-single-cab-z71-full-option-exce-2-740---dca9ed4352464a52b5fef1f8a7d78011/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 49000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101223425": {
+    "id": "101223425",
+    "title": "GMC Sierra 2024 GCC specs for 1,746.00 AED monthly",
+    "price": 120000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "100709",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/08/gmc-sierra-2024-gcc-specs-for-174600-aed-m-2-774---a8ee0b918e034a13a84cf63cdb8f567d/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 120000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-08"
+  },
+  "101211237": {
+    "id": "101211237",
+    "title": "2024 GMC Sierra Denali Ultimate, GMC Warranty + Service Contrac, Full GMC Service History, GCC",
+    "price": 225000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "36643",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/07/2024-gmc-sierra-denali-ultimate-gmc-warran-2-193---fe0db1c243a649ee9dc024f50d601526/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 225000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-07"
+  },
+  "101210130": {
+    "id": "101210130",
+    "title": "2025 GMC Sierra Elevation GCC Specs",
+    "price": 188000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2025",
+    "kilometers": "35000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Garhoud",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/07/2025-gmc-sierra-elevation-gcc-specs-2-947---77d650cdcb2d4efab650d4da6493ca75/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 188000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-07"
+  },
+  "101188680": {
+    "id": "101188680",
+    "title": "2016 GMC Sierra Denali | GCC Specs | Well Maintained/ \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0641\u0627\u0648\u0636",
+    "price": 62000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2016",
+    "kilometers": "218650",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/05/2016-gmc-sierra-denali-gcc-specs-well-main-2-800---0e1380835ee14918ad1e0552385ca7c4/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 62000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-05"
+  },
+  "101178153": {
+    "id": "101178153",
+    "title": "GMC Sierra 2021 GCC specs - Original Paint - Full Service History - For 1,746.00 AED monthly",
+    "price": 120000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "141061",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/04/gmc-sierra-2021-gcc-specs-original-paint-f-2-907---ee4ee80dde5a41868a14e9d12c95fcaa/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 120000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "101071835": {
+    "id": "101071835",
+    "title": "2019 GMC Sierra 1500 - Leather Seats, 4 Wheel Drive, Apple Play  (New 2020 Shape)",
+    "price": 69000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2020",
+    "kilometers": "74500",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Business Bay",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/24/2019-gmc-sierra-1500-leather-seats-4-wheel-2-439---7cf60f1cc02a44969c0d3f324fb72a6a/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 69000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "101048672": {
+    "id": "101048672",
+    "title": "AED 3951/month | 2025 GMC Sierra 1500 Denali | GCC Specs | Ref#544346",
+    "price": 260000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2025",
+    "kilometers": "14991",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/22/aed-3951month-2025-gmc-sierra-1500-denali--2-690---13f58254e516403da5be87aac8b14f45/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 260000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-13"
+  },
+  "101048143": {
+    "id": "101048143",
+    "title": "GMC Sierra 2018 SLE GCC Specs Well Maintained Lady Driven",
+    "price": 62000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2018",
+    "kilometers": "248903",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Nahda (Dubai)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/22/gmc-sierra-2018-sle-gcc-specs-well-maintai-2-482---e4709cdf48e04df2b574cb29ed395f16/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 62000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-11-22"
+  },
+  "100992099": {
+    "id": "100992099",
+    "title": "GMC Pickup AT4 GCC from Al Ghandi Auto Showroom",
+    "price": 107000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "64000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Jumeirah Apartments",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/17/gmc-pickup-at4-gcc-from-al-ghandi-auto-sho-2-348---b5862f8c831c48b6bbf643ca459e1724/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 107000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-15"
+  },
+  "100983483": {
+    "id": "100983483",
+    "title": "2024 GMC Sierra Denali Ultimate - American Specs",
+    "price": 188000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "58000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/16/2024-gmc-sierra-denali-ultimate-american-s-2-688---d7933e8677fd4f1591d1f61c3cf1992c/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 188000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-09"
+  },
+  "100980792": {
+    "id": "100980792",
+    "title": "GMC Sierra AT4 2026 GCC Specs",
+    "price": 180000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2026",
+    "kilometers": "14000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Warqaa 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/16/gmc-sierra-at4-2026-gcc-specs-2-837---11cdcdfe913744bf821589ad2ed3c480/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 180000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-02"
+  },
+  "100973782": {
+    "id": "100973782",
+    "title": "2016 GMC Sierra Elevation - American Specs",
+    "price": 43000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2016",
+    "kilometers": "203000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/15/2016-gmc-sierra-elevation-american-specs-2-601---e265e0557bc6446fbc73be405eebb34c/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 43000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "100832903": {
+    "id": "100832903",
+    "title": "2021 GMC Sierra Denali | GCC Specs | V8 6.2 Pristine Condition Full Option Very Clean Car No Acciden",
+    "price": 119000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "170000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Mamzar",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/04/2021-gmc-sierra-denali-gcc-specs-v8-62-pri-2-817---6026e7ebba434f62b4a4cd05b8e98bf6/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 119000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "100815140": {
+    "id": "100815140",
+    "title": "2024 GMC Sierra Denali Ultimate | GCC Specs | Top of the Line",
+    "price": 249000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "67949",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/02/2024-gmc-sierra-denali-ultimate-gcc-specs--2-346---75b0583c789c450f90fa487487787ad5/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 249000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-02"
+  },
+  "100806602": {
+    "id": "100806602",
+    "title": "AED 1900/month | 2021 GMC Sierra 1500 Denali | GCC Specs | Ref#545843",
+    "price": 125000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "149439",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Umm Ramool",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/01/aed-1900month-2021-gmc-sierra-1500-denali--2-677---90e7a4a3cb954788ab1006cdd1a3cc82/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 125000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-13"
+  },
+  "100804581": {
+    "id": "100804581",
+    "title": "2020 GMC Sierra Sarab Edition GCC Specs Fully Agency Maintained",
+    "price": 105000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2020",
+    "kilometers": "51900",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Mizhar",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/01/2020-gmc-sierra-sarab-edition-gcc-specs-fu-2-880---4f100696776c44b59994a49ea87beaf9/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 105000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-08"
+  },
+  "100788336": {
+    "id": "100788336",
+    "title": "AED 2,421/month | 0 DP | Manufacturer Warranty | Service History | 30 Day Return | GMC SIERRA 2025",
+    "price": 159299,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2025",
+    "kilometers": "92291",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Millennium Place Barsha Heights Hotel",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/31/aed-2421month-0-dp-manufacturer-warranty-s-2-981---a75c4d8406384c50bbe3b7ecde3995bf/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 159299,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-11-30"
+  },
+  "100754706": {
+    "id": "100754706",
+    "title": "2021 GMC Sierra AT4 American Specs",
+    "price": 69000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "43000",
+    "body_type": "Hard Top Convertible",
+    "fuel_type": "Petrol",
+    "area": "Umm Hurair 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/28/2021-gmc-sierra-at4-american-specs-2-265---3e192bb72d0f4cdf99de7e5ee62b7108/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 69000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-11-28"
+  },
+  "100742865": {
+    "id": "100742865",
+    "title": "4,015 P.M | DENALI ULTIMATE GMC WARRANTY! | 0% Downpayment",
+    "price": 204999,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2022",
+    "kilometers": "52000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/27/4015-pm-denali-ultimate-gmc-warranty-0-dow-2-941---84d09436137f41668f38936137eb53bf/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 204999,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-11-26"
+  },
+  "100734081": {
+    "id": "100734081",
+    "title": "2026 GMC Sierra SLE  v8 GCC Specs",
+    "price": 170000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/26/2026-gmc-sierra-sle-v8-gcc-specs-2-484---2a0fb197a2984f9095daf786f75331b3/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 170000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-11-25"
+  },
+  "100718130": {
+    "id": "100718130",
+    "title": "2015 GMC Sierra SLT GCC Specs Full Options Perfect Condition",
+    "price": 49000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2015",
+    "kilometers": "200000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/25/2015-gmc-sierra-slt-gcc-specs-full-options-2-715---a2f1e942573348949ee5ef87743d539b/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 49000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-02"
+  },
+  "100630196": {
+    "id": "100630196",
+    "title": "2,644 P.M |  Sierra Elevation | 0% Downpayment | GMC WARRANTY",
+    "price": 134999,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2023",
+    "kilometers": "41000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/17/2644-pm-sierra-elevation-0-downpayment-gmc-2-061---4e2369cd3f484e2891c7f34362637815/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 134999,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-16"
+  },
+  "100614181": {
+    "id": "100614181",
+    "title": "AED 1446/month | 2018 GMC Sierra  | GCC Specs | Ref#540826",
+    "price": 78000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2018",
+    "kilometers": "130843",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/16/aed-1446month-2018-gmc-sierra-gcc-specs-re-2-099---4b4ff5c236cc4ff5a1c9ded8484dfee0/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 78000,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "100418066": {
+    "id": "100418066",
+    "title": "GMC Sierra 1500 Denali Crew Cab 2022 GCC | Agency Warranty",
+    "price": 159750,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2022",
+    "kilometers": "77000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/09/29/gmc-sierra-1500-denali-crew-cab-2022-gcc-a-2-190---f085ba3a3afc40bcb055bf36b8e8d4b4/",
+    "first_seen": "2026-12-16T09:08:05Z",
+    "prices": [
+      {
+        "price": 159750,
+        "date": "2026-12-16T09:08:05Z"
+      }
+    ],
+    "date": "2026-12-04"
   }
 }
