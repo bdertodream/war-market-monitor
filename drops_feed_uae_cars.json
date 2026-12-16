@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26781,
-  "total_drops": 500,
-  "total_new": 26781,
-  "last_updated": "2026-12-16T09:08:05Z",
+  "total_tracked": 26788,
+  "total_drops": 501,
+  "total_new": 26788,
+  "last_updated": "2026-12-16T20:50:02Z",
   "drops": [
-    {
-      "id": "16814620",
-      "title": "[OCTOBER OFFER PRICE] [DODGE CHARGER SXT 3.6L V6]",
-      "old_price": 65000,
-      "new_price": 59000,
-      "drop_pct": 9.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/dodge/charger/2026/04/23/october-offer-price-dodge-charger-sxt-36l--2-001---47f9dd351b804d31b8652b0c17a7ab07/",
-      "category": "Used Cars",
-      "make": "Dodge",
-      "model": "Charger",
-      "year": "2022",
-      "mileage": "82258",
-      "date": "2026-10-02T14:29:58Z"
-    },
     {
       "id": "16845839",
       "title": "Brand New 2026 BMW X5 xDrive40i M Sport Pro",
@@ -7003,9 +6989,107 @@
       "year": "2015",
       "mileage": "141000",
       "date": "2026-12-15T18:33:27Z"
+    },
+    {
+      "id": "101180613",
+      "title": "2025 Rolls-Royce Cullinan Series II | V12 563 HP | Starlight | Black Diamond | 17,100 km | US Specs",
+      "old_price": 1683500,
+      "new_price": 1550000,
+      "drop_pct": 7.9,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/2025-rolls-royce-cullinan-series-ii-v12-56-2-874---bbd3a1617db74b18b61b25dfe08f0b8c/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2025",
+      "mileage": "17100",
+      "date": "2026-12-16T20:50:02Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101314746",
+      "title": "2026 Rolls-Royce Phantom (EWB) Centenary  Private Collection \u2013 1 of 25 Worldwide",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/16/2026-rolls-royce-phantom-ewb-centenary-pri-2-407---fe683a1c056245c5b78bbb701028c879/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2026",
+      "mileage": "0",
+      "price": 8800000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "101311827",
+      "title": "Rolls-Royce Spectre Series II Black Badge || Model Year 2027 || 700 Kms",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/spectre-series-ii/2026/12/16/rolls-royce-spectre-series-ii-black-badge--2-984---14387e9dbeeb454291fa751e1308fb9f/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Spectre Series II",
+      "year": "2027",
+      "mileage": "716",
+      "price": 2220000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "101265084",
+      "title": "2024 GMC Sierra 1500 Elevation - Canadian Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/12/2024-gmc-sierra-1500-elevation-canadian-sp-2-876---0b796a6049544d7ca586b678f4b201fa/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2024",
+      "mileage": "45663",
+      "price": 137000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "101125217",
+      "title": "AED 1930/month | 2023 GMC Sierra 1500 Elevation | GCC Specs | Ref#540231",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/29/aed-1930month-2023-gmc-sierra-1500-elevati-2-428---f7138ac0aa6c4fdba8dd50a542ca3ba6/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2023",
+      "mileage": "160681",
+      "price": 127000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "101049539",
+      "title": "2022 GMC Sierra 1500 Elevation",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/22/2022-gmc-sierra-1500-elevation-2-327---e4927e34d7d04be9b6e081ab7220cb83/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2022",
+      "mileage": "91000",
+      "price": 119000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "100518912",
+      "title": "2024 GMC Sierra Elevation 5.3L GCC! Free service till 100,000kms! Agency warranty!",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/07/2024-gmc-sierra-elevation-53l-gcc-free-ser-2-710---c431b6387af543a1a2a71ecd1a31d584/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2024",
+      "mileage": "62000",
+      "price": 140000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "101313979",
+      "title": "AED 3,650 // 20%DP // 2026 XPeng X9 Long Range",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/x9/2026/12/16/aed-3650-20dp-2026-xpeng-x9-long-range-2-797---04292ff029404bc284e6b1ab81897e09/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "X9",
+      "year": "2026",
+      "mileage": "25000",
+      "price": 235000,
+      "first_seen": "2026-12-16T20:50:02Z"
+    },
     {
       "id": "16974081",
       "title": "3,800 P.M |  Sierra Denali Utimate | 0% Downpayment | GMC WARRANTY!",
@@ -8028,14 +8112,14 @@
     },
     {
       "id": "101180613",
-      "title": "Rolls-Royce Cullinan Series II 2025 | 17,100 km | US Specs | Free Carfax",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/rolls-royce-cullinan-series-ii-2025-17100--2-665---bbd3a1617db74b18b61b25dfe08f0b8c/",
+      "title": "2025 Rolls-Royce Cullinan Series II | V12 563 HP | Starlight | Black Diamond | 17,100 km | US Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/04/2025-rolls-royce-cullinan-series-ii-v12-56-2-874---bbd3a1617db74b18b61b25dfe08f0b8c/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Cullinan Series II",
       "year": "2025",
       "mileage": "17100",
-      "price": 1683500,
+      "price": 1550000,
       "first_seen": "2026-12-06T16:51:20Z"
     },
     {
@@ -12920,90 +13004,6 @@
       "year": "2023",
       "mileage": "110000",
       "price": 74000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100754863",
-      "title": "AED 2,778 pm  \u2022 0% Downpayment \u2022 Ford Mustang GT Premium \u2022  Agency Service Contract",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/mustang/2026/10/28/aed-2778-pm-0-downpayment-ford-mustang-gt--2-147---2c6ee946edf94eb392d48cbf169b462b/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Mustang",
-      "year": "2021",
-      "mileage": "88158",
-      "price": 144950,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100769660",
-      "title": "2027 Mitsubishi L200 Sportero",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/l200/2026/10/29/2027-mitsubishi-l200-sportero-2-364---eb2fbdd09fd645bc8686e43d77414750/",
-      "category": "Used Cars",
-      "make": "Mitsubishi",
-      "model": "L200",
-      "year": "2027",
-      "mileage": "0",
-      "price": 104000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100769559",
-      "title": "2015 Land Rover Range Rover Sport HSE - European Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover-sport/2026/10/29/2015-land-rover-range-rover-sport-hse-euro-2-259---40317603e5a8446b851ae8e42b9b3a37/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover Sport",
-      "year": "2015",
-      "mileage": "98000",
-      "price": 52000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100769499",
-      "title": "NO CONVENIENCE FEES | UNDER WARRANTY | 0% DOWN PAYMENT | CERTIFIED PRE-OWNED |",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/renault/koleos/2026/10/29/no-convenience-fees-under-warranty-0-down--2-732---8dcbb6d571a94e0a8d15cb526fa8e4a6/",
-      "category": "Used Cars",
-      "make": "Renault",
-      "model": "Koleos",
-      "year": "2023",
-      "mileage": "64705",
-      "price": 49900,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100769088",
-      "title": "2024 Jeep Wrangler | Sahara Plus | GCC | Agency Warranty",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/jeep/wrangler/2026/10/29/2024-jeep-wrangler-sahara-plus-gcc-agency--2-886---56c7209d3b1a4026aabe7ec1fdb61f17/",
-      "category": "Used Cars",
-      "make": "Jeep",
-      "model": "Wrangler",
-      "year": "2023",
-      "mileage": "79913",
-      "price": 139900,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100769029",
-      "title": "Toyota Frontlander 2026 Chinese Specs LUXURY",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/toyota/frontlander/2026/10/29/toyota-frontlander-2026-chinese-specs-luxu-2-846---5efab9df77a440d18d29f514dcf4a941/",
-      "category": "Used Cars",
-      "make": "Toyota",
-      "model": "Frontlander",
-      "year": "2026",
-      "mileage": "0",
-      "price": 85000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100768976",
-      "title": "Mitsubishi L200 Sportero 2027 Brand New",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/l200/2026/10/29/mitsubishi-l200-sportero-2027-brand-new-2-313---470dd4a16ea447a09ec82fd74c392dcb/",
-      "category": "Used Cars",
-      "make": "Mitsubishi",
-      "model": "L200",
-      "year": "2027",
-      "mileage": "0",
-      "price": 104000,
       "first_seen": "2026-10-29T14:59:01Z"
     }
   ]
