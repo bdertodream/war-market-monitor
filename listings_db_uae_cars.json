@@ -639782,5 +639782,27 @@
       }
     ],
     "date": "2026-12-17"
+  },
+  "101324110": {
+    "id": "101324110",
+    "title": "2027 Spectre Series II, BRAND NEW, Bespoke Audio, Stralight, Illuminated Fascia, Dealer Warr + Serv!",
+    "price": 2190000,
+    "make": "Rolls-Royce",
+    "model": "Spectre Series II",
+    "year": "2027",
+    "kilometers": "20",
+    "body_type": "Coupe",
+    "fuel_type": "Electric",
+    "area": "Ibri House",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/spectre-series-ii/2026/12/17/2027-spectre-series-ii-brand-new-bespoke-a-2-112---5c0a7c907b0b4903b3549da1f4d70aae/",
+    "first_seen": "2026-12-17T20:19:54Z",
+    "prices": [
+      {
+        "price": 2190000,
+        "date": "2026-12-17T20:19:54Z"
+      }
+    ],
+    "date": "2026-12-17"
   }
 }

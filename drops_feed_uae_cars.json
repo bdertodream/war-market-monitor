@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26794,
+  "total_tracked": 26795,
   "total_drops": 500,
-  "total_new": 26794,
-  "last_updated": "2026-12-17T14:54:29Z",
+  "total_new": 26795,
+  "last_updated": "2026-12-17T20:19:54Z",
   "drops": [
     {
       "id": "16410196",
@@ -7007,6 +7007,18 @@
   ],
   "new_listings": [
     {
+      "id": "101324110",
+      "title": "2027 Spectre Series II, BRAND NEW, Bespoke Audio, Stralight, Illuminated Fascia, Dealer Warr + Serv!",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/spectre-series-ii/2026/12/17/2027-spectre-series-ii-brand-new-bespoke-a-2-112---5c0a7c907b0b4903b3549da1f4d70aae/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Spectre Series II",
+      "year": "2027",
+      "mileage": "20",
+      "price": 2190000,
+      "first_seen": "2026-12-17T20:19:54Z"
+    },
+    {
       "id": "101320769",
       "title": "BRAND NEW 2027 iCAUR V25",
       "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-032---1f73617a282b4714bf350baa8eec5ead/",
@@ -12992,18 +13004,6 @@
       "year": "2025",
       "mileage": "26000",
       "price": 288000,
-      "first_seen": "2026-10-29T14:59:01Z"
-    },
-    {
-      "id": "100770603",
-      "title": "2024 Mercedes-Benz E-Class E 300 Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/e-class/2026/10/29/2024-mercedes-benz-e-class-e-300-chinese-s-2-261---8dbeb89331da4c649c45af3b98336be0/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "E-Class",
-      "year": "2024",
-      "mileage": "16000",
-      "price": 185000,
       "first_seen": "2026-10-29T14:59:01Z"
     }
   ]
