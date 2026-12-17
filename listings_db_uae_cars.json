@@ -639496,7 +639496,7 @@
   "101314746": {
     "id": "101314746",
     "title": "2026 Rolls-Royce Phantom (EWB) Centenary  Private Collection \u2013 1 of 25 Worldwide",
-    "price": 8800000,
+    "price": 9900000,
     "make": "Rolls-Royce",
     "model": "Phantom Extended",
     "year": "2026",
@@ -639511,6 +639511,10 @@
       {
         "price": 8800000,
         "date": "2026-12-16T20:50:02Z"
+      },
+      {
+        "price": 9900000,
+        "date": "2026-12-17T14:54:29Z"
       }
     ],
     "date": "2026-12-16"
@@ -639646,5 +639650,137 @@
       }
     ],
     "date": "2026-12-16"
+  },
+  "101320769": {
+    "id": "101320769",
+    "title": "BRAND NEW 2027 iCAUR V25",
+    "price": 146900,
+    "make": "iCaur",
+    "model": "V25",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Hybrid",
+    "area": "Oasis Mall",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-032---1f73617a282b4714bf350baa8eec5ead/",
+    "first_seen": "2026-12-17T14:54:29Z",
+    "prices": [
+      {
+        "price": 146900,
+        "date": "2026-12-17T14:54:29Z"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "101320401": {
+    "id": "101320401",
+    "title": "WARRANTY OCT 2029 + SERVICE 2033 | 296 SPECIALE | CARBON INTERIOR | CARBON EXTERIOR",
+    "price": 2499000,
+    "make": "Ferrari",
+    "model": "296 Speciale",
+    "year": "2026",
+    "kilometers": "10",
+    "body_type": "Coupe",
+    "fuel_type": "Hybrid",
+    "area": "Al Safa",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/296-speciale/2026/12/17/warranty-oct-2029-service-2033-296-special-2-162---d55d9446cb8c43a78fb2b2765597a6d7/",
+    "first_seen": "2026-12-17T14:54:29Z",
+    "prices": [
+      {
+        "price": 2499000,
+        "date": "2026-12-17T14:54:29Z"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "101322599": {
+    "id": "101322599",
+    "title": "Rolls-Royce Cullinan Series II Black Badge | GCC | Warranty & Service | Mint Condition",
+    "price": 1769000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2025",
+    "kilometers": "35400",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/17/rolls-royce-cullinan-series-ii-black-badge-2-521---6ea4a04bcc2843adaea24f1db40d235b/",
+    "first_seen": "2026-12-17T14:54:29Z",
+    "prices": [
+      {
+        "price": 1769000,
+        "date": "2026-12-17T14:54:29Z"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "101322868": {
+    "id": "101322868",
+    "title": "Rolls-Royce Ghost LWB 2021 GCC specs",
+    "price": 830000,
+    "make": "Rolls-Royce",
+    "model": "Ghost Extended",
+    "year": "2021",
+    "kilometers": "18000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/17/rolls-royce-ghost-lwb-2021-gcc-specs-2-611---5b13900e9b6243988f35a13457e805c2/",
+    "first_seen": "2026-12-17T14:54:29Z",
+    "prices": [
+      {
+        "price": 830000,
+        "date": "2026-12-17T14:54:29Z"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "101323714": {
+    "id": "101323714",
+    "title": "GMC Yukon XL SLE YEAR 2017  GCC SPECS  FAMILY USED  CAR IS IN GOOD CONDITION",
+    "price": 46500,
+    "make": "GMC",
+    "model": "Yukon XL",
+    "year": "2017",
+    "kilometers": "183000",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/12/17/gmc-yukon-xl-sle-year-2017-gcc-specs-famil-2-344---b1d1a13e20d74f569d28e6c3d137613d/",
+    "first_seen": "2026-12-17T14:54:29Z",
+    "prices": [
+      {
+        "price": 46500,
+        "date": "2026-12-17T14:54:29Z"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "101320526": {
+    "id": "101320526",
+    "title": "2025 GMC Sierra 1500 Elevation GCC Specs",
+    "price": 189000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2025",
+    "kilometers": "13212",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/17/2025-gmc-sierra-1500-elevation-gcc-specs-2-767---29d92dd5299948e09811ee47b924cacd/",
+    "first_seen": "2026-12-17T14:54:29Z",
+    "prices": [
+      {
+        "price": 189000,
+        "date": "2026-12-17T14:54:29Z"
+      }
+    ],
+    "date": "2026-12-17"
   }
 }
