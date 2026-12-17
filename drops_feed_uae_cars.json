@@ -2,22 +2,8 @@
   "total_tracked": 26788,
   "total_drops": 501,
   "total_new": 26788,
-  "last_updated": "2026-12-16T20:50:02Z",
+  "last_updated": "2026-12-17T04:49:36Z",
   "drops": [
-    {
-      "id": "16845839",
-      "title": "Brand New 2026 BMW X5 xDrive40i M Sport Pro",
-      "old_price": 298000,
-      "new_price": 268000,
-      "drop_pct": 10.1,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/x5/2026/05/20/brand-new-2026-bmw-x5-xdrive40i-m-sport-pr-2-494---9535f2a1f31043c5a6f5a9f374159927/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "X5",
-      "year": "2026",
-      "mileage": "478",
-      "date": "2026-10-02T14:29:58Z"
-    },
     {
       "id": "16410196",
       "title": "From 1369 Pm. Massive Price Drop. Manufacturer Warranty",
@@ -7003,6 +6989,20 @@
       "year": "2025",
       "mileage": "17100",
       "date": "2026-12-16T20:50:02Z"
+    },
+    {
+      "id": "101264606",
+      "title": "2015 Nissan Versa Note SV American Specs for Sale",
+      "old_price": 9000,
+      "new_price": 8500,
+      "drop_pct": 5.6,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-160---10c0602bb1fb427992a00d77daf37842/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2015",
+      "mileage": "309754",
+      "date": "2026-12-17T04:49:36Z"
     }
   ],
   "new_listings": [
@@ -7765,13 +7765,13 @@
     {
       "id": "101264606",
       "title": "2015 Nissan Versa Note SV American Specs for Sale",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-491---10c0602bb1fb427992a00d77daf37842/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-160---10c0602bb1fb427992a00d77daf37842/",
       "category": "Used Cars",
       "make": "Nissan",
       "model": "Versa Note",
       "year": "2015",
       "mileage": "309754",
-      "price": 9000,
+      "price": 8500,
       "first_seen": "2026-12-12T23:44:00Z"
     },
     {

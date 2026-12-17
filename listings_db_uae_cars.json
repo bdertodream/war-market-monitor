@@ -638186,7 +638186,7 @@
   "101264606": {
     "id": "101264606",
     "title": "2015 Nissan Versa Note SV American Specs for Sale",
-    "price": 9000,
+    "price": 8500,
     "make": "Nissan",
     "model": "Versa Note",
     "year": "2015",
@@ -638195,7 +638195,7 @@
     "fuel_type": "Petrol",
     "area": "Dubai",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-491---10c0602bb1fb427992a00d77daf37842/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-160---10c0602bb1fb427992a00d77daf37842/",
     "first_seen": "2026-12-12T23:44:00Z",
     "prices": [
       {
@@ -638209,6 +638209,10 @@
       {
         "price": 9000,
         "date": "2026-12-15T18:33:27Z"
+      },
+      {
+        "price": 8500,
+        "date": "2026-12-17T04:49:36Z"
       }
     ],
     "date": "2026-12-12"
