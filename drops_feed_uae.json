@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 34390,
+  "total_tracked": 34391,
   "total_drops": 500,
-  "total_new": 34390,
+  "total_new": 34391,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,17 @@
   ],
   "new_listings": [
     {
+      "id": "17984475",
+      "title": "Ready Investment 1-Bedroom | Brand-New Kitchen | DEC Tower 1, Dubai Marina",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/9/10/ready-investment-1-bedroom-brand-new-ki-2-356099/",
+      "area": "Dubai Marina",
+      "category": "Apartment",
+      "size": "749",
+      "bedrooms": "1",
+      "price": 1020000,
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "18343702",
       "title": "2 BR + Study | Spacious Layout | Corner Apartment | Dubai Skylines & Island View",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/23/2-br-study-spacious-layout-corner-apart-2-162433/",
@@ -7148,7 +7159,7 @@
       "category": "Apartment",
       "size": "595",
       "bedrooms": "1",
-      "price": 735000,
+      "price": 715000,
       "first_seen": "2026-12-17"
     },
     {
@@ -12496,19 +12507,8 @@
       "bedrooms": "5",
       "price": 15999999,
       "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18349708",
-      "title": "BELOW OP | DISTRESS DEAL | INVESTMENT OPPORTUNITY",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/24/below-op-distress-deal-investment-oppor-2-318062/",
-      "area": "DAMAC Lagoons",
-      "category": "Apartment",
-      "size": "785",
-      "bedrooms": "1",
-      "price": 1040000,
-      "first_seen": "2026-12-13"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18"
 }
