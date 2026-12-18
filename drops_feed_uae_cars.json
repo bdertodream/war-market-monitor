@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26795,
-  "total_drops": 500,
-  "total_new": 26795,
-  "last_updated": "2026-12-18T04:08:10Z",
+  "total_tracked": 26798,
+  "total_drops": 501,
+  "total_new": 26798,
+  "last_updated": "2026-12-18T14:43:36Z",
   "drops": [
-    {
-      "id": "16410196",
-      "title": "From 1369 Pm. Massive Price Drop. Manufacturer Warranty",
-      "old_price": 89900,
-      "new_price": 69900,
-      "drop_pct": 22.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/peugeot/e-2008/2025/05/15/from-1369-pm-massive-price-drop-manufactur-2-928---d3c1dd1fd490452db99098e2ef84831c/",
-      "category": "Used Cars",
-      "make": "Peugeot",
-      "model": "e-2008",
-      "year": "2023",
-      "mileage": "12181",
-      "date": "2026-10-02T20:24:04Z"
-    },
     {
       "id": "16971965",
       "title": "FROM 1219 PM. MANUFACTURER WARRANTY",
@@ -7003,9 +6989,59 @@
       "year": "2015",
       "mileage": "309754",
       "date": "2026-12-17T04:49:36Z"
+    },
+    {
+      "id": "16968722",
+      "title": "SPOFEC BY NOVITEC | 24-INCH SP3 WHEELS | PETROL BLUE INTERIOR",
+      "old_price": 2500000,
+      "new_price": 1999999,
+      "drop_pct": 20.0,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/09/07/spofec-by-novitec-24-inch-sp3-wheels-petro-2-723---fba2412b43dd499dbe7e65a202b4e8d7/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2024",
+      "mileage": "25600",
+      "date": "2026-12-18T14:43:36Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101290782",
+      "title": "1986 GMC C15 Classic | American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/c1500/2026/12/14/1986-gmc-c15-classic-american-specs-2-883---9b2149de5eda4a0ab7ae9f137984fe70/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "C1500",
+      "year": "1986",
+      "mileage": "100000",
+      "price": 35000,
+      "first_seen": "2026-12-18T14:43:36Z"
+    },
+    {
+      "id": "101333878",
+      "title": "Savana | Automatic | 11-Seater | GCC Specs | Ref#G22981",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/savana-3500/2026/12/18/savana-automatic-11-seater-gcc-specs-refg2-2-991---575ce71d8aae4d998e4b21431d0701cc/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Savana 3500",
+      "year": "2019",
+      "mileage": "46519",
+      "price": 67000,
+      "first_seen": "2026-12-18T14:43:36Z"
+    },
+    {
+      "id": "101315826",
+      "title": "2020 GMC Sierra AT4 - GCC - Low Mileage",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/16/2020-gmc-sierra-at4-gcc-low-mileage-2-751---07cad3a940b74ffd83592286a0c7b190/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2020",
+      "mileage": "76000",
+      "price": 110000,
+      "first_seen": "2026-12-18T14:43:36Z"
+    },
     {
       "id": "101324110",
       "title": "2027 Spectre Series II, BRAND NEW, Bespoke Audio, Stralight, Illuminated Fascia, Dealer Warr + Serv!",
@@ -7051,7 +7087,7 @@
       "model": "Cullinan Series II",
       "year": "2025",
       "mileage": "35400",
-      "price": 1769000,
+      "price": 1899000,
       "first_seen": "2026-12-17T14:54:29Z"
     },
     {
@@ -8053,13 +8089,13 @@
     {
       "id": "101245757",
       "title": "2025 GMC Sierra 1500 V8 in Great condition",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/10/2025-gmc-sierra-1500-v8-in-great-condition-2-485---cfa74817845f4a638ac7b25c356ac914/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/10/2025-gmc-sierra-1500-elevation-canadian-sp-2-385---cfa74817845f4a638ac7b25c356ac914/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Sierra 1500",
       "year": "2025",
       "mileage": "23678",
-      "price": 159000,
+      "price": 155000,
       "first_seen": "2026-12-10T19:16:53Z"
     },
     {
@@ -8425,13 +8461,13 @@
     {
       "id": "101144254",
       "title": "2019 Rolls-Royce Ghost Extended Wheelbase (EWB), Warranty, Full Agency Service History, GCC Specs.",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-362---6473fbd01cb04e7397c5a90cb75572f4/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/12/01/2019-rolls-royce-ghost-extended-wheelbase--2-644---6473fbd01cb04e7397c5a90cb75572f4/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Ghost Extended",
       "year": "2019",
       "mileage": "51400",
-      "price": 629000,
+      "price": 619000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -8809,13 +8845,13 @@
     {
       "id": "16968722",
       "title": "SPOFEC BY NOVITEC | 24-INCH SP3 WHEELS | PETROL BLUE INTERIOR",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/09/07/spofec-by-novitec-24-inch-sp3-wheels-petro-2-059---fba2412b43dd499dbe7e65a202b4e8d7/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/09/07/spofec-by-novitec-24-inch-sp3-wheels-petro-2-723---fba2412b43dd499dbe7e65a202b4e8d7/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Extended",
       "year": "2024",
       "mileage": "25600",
-      "price": 2500000,
+      "price": 1999999,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -9391,7 +9427,7 @@
       "model": "Yukon XL",
       "year": "2015",
       "mileage": "207000",
-      "price": 67000,
+      "price": 69000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12969,42 +13005,6 @@
       "mileage": "0",
       "price": 192000,
       "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100770204",
-      "title": "FERRARI ROMA 2021 | 1650KM | FULL CARBON FIBER | UNDER WARRANTY",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/roma/2026/10/29/ferrari-roma-2021-1650km-full-carbon-fiber-2-054---b752b8f2c02c413580824d7ff1e617bd/",
-      "category": "Used Cars",
-      "make": "Ferrari",
-      "model": "Roma",
-      "year": "2021",
-      "mileage": "1650",
-      "price": 665000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100769553",
-      "title": "Toyota Prado TXL 2019 GCC Specs V4 2.7L  Interior and Exterior Excellent Condition",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/toyota/prado/2026/10/29/toyota-prado-txl-2019-gcc-specs-v4-27l-int-2-007---3e2e35d161954c44a86b9984238b1bb6/",
-      "category": "Used Cars",
-      "make": "Toyota",
-      "model": "Prado",
-      "year": "2019",
-      "mileage": "53000",
-      "price": 113000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100770655",
-      "title": "2025 Land Rover Range Rover Sport - Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover-sport/2026/10/29/2025-land-rover-range-rover-sport-chinese--2-341---9ec46ee4f9d94aac89f7ef57580c988d/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover Sport",
-      "year": "2025",
-      "mileage": "26000",
-      "price": 288000,
-      "first_seen": "2026-10-29T14:59:01Z"
     }
   ]
 }
