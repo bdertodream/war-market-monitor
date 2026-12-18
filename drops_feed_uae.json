@@ -1,25 +1,11 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 34432,
+  "total_tracked": 34441,
   "total_drops": 500,
-  "total_new": 34432,
+  "total_new": 34441,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
-    {
-      "id": "9809439",
-      "title": "Rented Office | Investor Deal | Prime Location",
-      "old_price": 800000,
-      "new_price": 700000,
-      "drop_pct": 12.5,
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/3/30/burj-khalifa-view-office-tamani-arts-sh-2-105335/",
-      "area": "Business Bay",
-      "category": "Office",
-      "size": "314",
-      "bedrooms": "",
-      "date": "2026-07-06",
-      "first_seen": "2026-03-30"
-    },
     {
       "id": "17346489",
       "title": "Corner Layout | Sea view | Handover Soon",
@@ -7005,6 +6991,20 @@
       "bedrooms": "",
       "date": "2026-12-18",
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "9824321",
+      "title": "SINGLE ROW | RENTED | BRANDED CLUSTER",
+      "old_price": 36000000,
+      "new_price": 2999999,
+      "drop_pct": 91.7,
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/18/single-row-rented-branded-cluster-2-141509/",
+      "area": "DAMAC Hills",
+      "category": "Land",
+      "size": "1513",
+      "bedrooms": "",
+      "date": "2026-12-18",
+      "first_seen": "2026-07-03"
     }
   ],
   "new_listings": [
@@ -7468,6 +7468,105 @@
       "size": "28047",
       "bedrooms": "",
       "price": 75000000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18316498",
+      "title": "Furnished Studio Hotel Apartment | Hotel Amenities | The Community JVT",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/hotel-apartment/2026/11/17/furnished-studio-hotel-apartment-hotel--2-149033/",
+      "area": "Jumeirah Village Triangle (JVT)",
+      "category": "Hotel Apartment",
+      "size": "310",
+      "bedrooms": "1",
+      "price": 550000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18344049",
+      "title": "Fully Renovated | Stunning Golf Course Views | Expansive Plot",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/fully-renovated-stunning-golf-course-vi-2-244816/",
+      "area": "Arabian Ranches",
+      "category": "Villa",
+      "size": "6664",
+      "bedrooms": "6",
+      "price": 22500000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18358940",
+      "title": "Vacant | Large Plot | Great Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/26/vacant-large-plot-great-location-2-398904/",
+      "area": "The Meadows",
+      "category": "Villa",
+      "size": "6728",
+      "bedrooms": "4",
+      "price": 9100000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18416417",
+      "title": "Open Plan Living | Brand New | Large BUA",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/10/open-plan-living-brand-new-large-bua-2-169482/",
+      "area": "Al Furjan",
+      "category": "Villa",
+      "size": "3012",
+      "bedrooms": "4",
+      "price": 4500000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18411129",
+      "title": "Extended | Vacant on transfer | Private Lift",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/9/extended-vacant-on-transfer-private-lif-2-210225/",
+      "area": "The Meadows",
+      "category": "Villa",
+      "size": "6238",
+      "bedrooms": "6",
+      "price": 18000000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18384466",
+      "title": "Golf Course View | Fully Upgraded | Furnished",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/2/golf-course-view-fully-upgraded-furnish-2-324706/",
+      "area": "Emirates Hills",
+      "category": "Villa",
+      "size": "3158",
+      "bedrooms": "3",
+      "price": 18000000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18269235",
+      "title": "5BR Villa | Private Pool | Maids Room",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/6/5br-villa-private-pool-maids-room-2-626235/",
+      "area": "The Villa",
+      "category": "Villa",
+      "size": "4397",
+      "bedrooms": "5",
+      "price": 7500000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18411286",
+      "title": "Exclusive | Keys With Me | Vastu | Vacant Now",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/9/exclusive-keys-with-me-vastu-vacant-now-2-306146/",
+      "area": "Dubai Hills Estate",
+      "category": "Townhouse",
+      "size": "2462",
+      "bedrooms": "4",
+      "price": 5400000,
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18344051",
+      "title": "Extended & Upgraded 4BR Type A | Expansive Plot | Prime Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/11/23/extended-upgraded-4br-type-a-expansive--2-155739/",
+      "area": "Arabian Ranches",
+      "category": "Townhouse",
+      "size": "3240",
+      "bedrooms": "4",
+      "price": 6750000,
       "first_seen": "2026-12-18"
     },
     {
@@ -10596,7 +10695,7 @@
     },
     {
       "id": "18425715",
-      "title": "Keys in hand | High Floor | Upgraded | Furnished",
+      "title": "Make an Offer | High Floor | Upgraded | Furnished",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/12/keys-in-hand-high-floor-upgraded-furnis-2-147771/",
       "area": "Jumeirah Beach Residence (JBR)",
       "category": "Apartment",
@@ -12407,105 +12506,6 @@
       "size": "2799",
       "bedrooms": "4",
       "price": 3500000,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18333331",
-      "title": "Pre-Launch Offer | 40:60 Payment Plan | 4%+10% Discount Offer | Only 158 Units",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/20/prelaunch-offer-4060-payment-plan-410-d-2-323824/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "785",
-      "bedrooms": "1",
-      "price": 905000,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18328830",
-      "title": "Fully Renovated Villa | Private Pool | Sauna",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/19/fully-renovated-villa-private-pool-saun-2-948212/",
-      "area": "Jumeirah Islands",
-      "category": "Villa",
-      "size": "5478",
-      "bedrooms": "4",
-      "price": 31900000,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18328805",
-      "title": "Turnkey | Premium Finishes | Superb Amenities",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/19/stylish-one-bed-premium-finishes-car-as-2-330891/",
-      "area": "Dubai Islands",
-      "category": "Apartment",
-      "size": "781",
-      "bedrooms": "1",
-      "price": 1998000,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "17627395",
-      "title": "Book Now! | Prime Location | Zero Commission",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/6/24/book-now-prime-location-zero-commission-2-176834/",
-      "area": "Business Bay",
-      "category": "Apartment",
-      "size": "790",
-      "bedrooms": "1",
-      "price": 2704888,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18269108",
-      "title": "80/20 Payment Plan|Elite Amenities |Prime Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/6/8020-payment-planelite-amenities-prime--2-326101/",
-      "area": "Dubai Hills Estate",
-      "category": "Apartment",
-      "size": "821",
-      "bedrooms": "1",
-      "price": 1756888,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18222892",
-      "title": "Book Now! | High-end Amenities | 10% Downpayment",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/27/book-now-high-end-amenities-10-downpaym-2-117961/",
-      "area": "Dubai Hills Estate",
-      "category": "Apartment",
-      "size": "710",
-      "bedrooms": "1",
-      "price": 1867888,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18161465",
-      "title": "Call Now! | HIGH ROI | Zero Commission",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/15/call-now-high-roi-zero-commission-2-337680/",
-      "area": "Dubai Hills Estate",
-      "category": "Apartment",
-      "size": "727",
-      "bedrooms": "1",
-      "price": 1899888,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18161463",
-      "title": "Flexible Payment | Lowest Price | Prime Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/15/flexible-payment-lowest-price-prime-loc-2-967996/",
-      "area": "Dubai Hills Estate",
-      "category": "Apartment",
-      "size": "726",
-      "bedrooms": "1",
-      "price": 1889888,
-      "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18427162",
-      "title": "Furnished Studio | FH Residency JVT | Balcony City View",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/12/furnished-studio-fh-residency-jvt-balco-2-308878/",
-      "area": "Jumeirah Village Triangle (JVT)",
-      "category": "Apartment",
-      "size": "381",
-      "bedrooms": "0",
-      "price": 680000,
       "first_seen": "2026-12-13"
     }
   ],

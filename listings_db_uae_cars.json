@@ -634764,7 +634764,7 @@
   "16867898": {
     "id": "16867898",
     "title": "2024 Rolls-Royce EWB, Rear Entertainment, Illuminated Grille, Starlight, Dealer Warr + Serv!!",
-    "price": 1275000,
+    "price": 1249000,
     "make": "Rolls-Royce",
     "model": "Ghost Extended",
     "year": "2024",
@@ -634773,7 +634773,7 @@
     "fuel_type": "Petrol",
     "area": "Ibri House",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/10/2024-rolls-royce-ewb-rear-entertainment-il-2-073---71f332e1e34140ec978b4880fa1bea2f/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-extended/2026/06/10/2024-rolls-royce-ewb-rear-entertainment-il-2-140---71f332e1e34140ec978b4880fa1bea2f/",
     "first_seen": "2026-11-24T19:22:33Z",
     "prices": [
       {
@@ -634783,6 +634783,10 @@
       {
         "price": 1275000,
         "date": "2026-12-04T07:34:04Z"
+      },
+      {
+        "price": 1249000,
+        "date": "2026-12-18T20:21:00Z"
       }
     ],
     "date": "2026-11-18"
@@ -636640,7 +636644,7 @@
   "101101756": {
     "id": "101101756",
     "title": "2027 Cullinan Series II Black Badge, BRAND NEW, Rear Screens, Bespoke Audio, Dealer Warr + Serv!!",
-    "price": 2499000,
+    "price": 2465000,
     "make": "Rolls-Royce",
     "model": "Cullinan Series II",
     "year": "2027",
@@ -636649,12 +636653,16 @@
     "fuel_type": "Petrol",
     "area": "Ibri House",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/11/27/2027-cullinan-series-ii-black-badge-brand--2-460---0066fb8c9f204b70a0b2de1a71bd51a1/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/11/27/2027-cullinan-series-ii-black-badge-brand--2-137---0066fb8c9f204b70a0b2de1a71bd51a1/",
     "first_seen": "2026-11-27T17:52:59Z",
     "prices": [
       {
         "price": 2499000,
         "date": "2026-11-27T17:52:59Z"
+      },
+      {
+        "price": 2465000,
+        "date": "2026-12-18T20:21:00Z"
       }
     ],
     "date": "2026-11-27"
@@ -637098,7 +637106,7 @@
   "101144209": {
     "id": "101144209",
     "title": "1984 Pontiac Fiero Classic Mid-Engine",
-    "price": 15000,
+    "price": 13500,
     "make": "Pontiac",
     "model": "Fiero",
     "year": "1984",
@@ -637107,7 +637115,7 @@
     "fuel_type": "Petrol",
     "area": "Al Wasl Building R453 Block 1",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-2-592---0c1d36d4b1444a619c4736579966938c/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-coup-2-644---0c1d36d4b1444a619c4736579966938c/",
     "first_seen": "2026-12-02T05:26:45Z",
     "prices": [
       {
@@ -637117,6 +637125,10 @@
       {
         "price": 15000,
         "date": "2026-12-09T09:56:17Z"
+      },
+      {
+        "price": 13500,
+        "date": "2026-12-18T20:21:00Z"
       }
     ],
     "date": "2026-12-01"
@@ -638332,7 +638344,7 @@
   "101291302": {
     "id": "101291302",
     "title": "2026 Cullinan Series II, BRAND NEW, Rear Screens, Starlight, Bespoke Audio, Dealer Warr + Serv!!",
-    "price": 2299000,
+    "price": 2245000,
     "make": "Rolls-Royce",
     "model": "Cullinan Series II",
     "year": "2026",
@@ -638341,12 +638353,16 @@
     "fuel_type": "Petrol",
     "area": "Ibri House",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/14/2026-cullinan-series-ii-brand-new-rear-scr-2-935---a6a445e5dea740c38e460cac19794b58/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/14/2026-cullinan-series-ii-brand-new-rear-scr-2-236---a6a445e5dea740c38e460cac19794b58/",
     "first_seen": "2026-12-14T20:28:10Z",
     "prices": [
       {
         "price": 2299000,
         "date": "2026-12-14T20:28:10Z"
+      },
+      {
+        "price": 2245000,
+        "date": "2026-12-18T20:21:00Z"
       }
     ],
     "date": "2026-12-14"
@@ -639895,6 +639911,50 @@
       {
         "price": 110000,
         "date": "2026-12-18T14:43:36Z"
+      }
+    ],
+    "date": "2026-12-18"
+  },
+  "101335736": {
+    "id": "101335736",
+    "title": "2009 Rolls-Royce Phantom Drophead | Two-Tone Exterior | Wood Veneer Trim | GCC Specs |",
+    "price": 775000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Drophead Coupe",
+    "year": "2009",
+    "kilometers": "46000",
+    "body_type": "Hard Top Convertible",
+    "fuel_type": "Petrol",
+    "area": "Ibri House",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/18/2009-rolls-royce-phantom-drophead-two-tone-2-227---def9bbdf7bfb424ca56bab2ce953188f/",
+    "first_seen": "2026-12-18T20:21:00Z",
+    "prices": [
+      {
+        "price": 775000,
+        "date": "2026-12-18T20:21:00Z"
+      }
+    ],
+    "date": "2026-12-18"
+  },
+  "101334623": {
+    "id": "101334623",
+    "title": "2023 GMC Yukon XL SLT - Canadian Specs Excellent Condition",
+    "price": 125000,
+    "make": "GMC",
+    "model": "Yukon XL",
+    "year": "2023",
+    "kilometers": "91305",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/12/18/2023-gmc-yukon-xl-slt-canadian-specs-excel-2-638---ec340f95b30640aeaa5b17ecd5500393/",
+    "first_seen": "2026-12-18T20:21:00Z",
+    "prices": [
+      {
+        "price": 125000,
+        "date": "2026-12-18T20:21:00Z"
       }
     ],
     "date": "2026-12-18"
