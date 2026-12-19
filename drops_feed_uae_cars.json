@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26800,
-  "total_drops": 501,
-  "total_new": 26800,
-  "last_updated": "2026-12-18T20:21:00Z",
+  "total_tracked": 26801,
+  "total_drops": 500,
+  "total_new": 26801,
+  "last_updated": "2026-12-19T04:01:52Z",
   "drops": [
     {
       "id": "16957408",
@@ -7007,6 +7007,18 @@
   ],
   "new_listings": [
     {
+      "id": "101337238",
+      "title": "ROLLS ROYCE | PHANTOM EXTENDED WHEELS BASE | MINT CONDITION",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/18/rolls-royce-phantom-extended-wheels-base-m-2-365---2faf82e82a8f4d4894b055fe7d0f4e04/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2019",
+      "mileage": "43000",
+      "price": 1245000,
+      "first_seen": "2026-12-19T04:01:52Z"
+    },
+    {
       "id": "101335736",
       "title": "2009 Rolls-Royce Phantom Drophead | Two-Tone Exterior | Wood Veneer Trim | GCC Specs |",
       "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/18/2009-rolls-royce-phantom-drophead-two-tone-2-227---def9bbdf7bfb424ca56bab2ce953188f/",
@@ -10104,14 +10116,14 @@
     },
     {
       "id": "100989848",
-      "title": "FERRARI AMALF, 2027, FULL OPTIONS, ZERO KM",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-533---f1d143e690df4fb49da10d42bf1a3b5a/",
+      "title": "FERRARI AMALFI, 2027, FULL OPTIONS, ZERO KM",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-188---f1d143e690df4fb49da10d42bf1a3b5a/",
       "category": "Used Cars",
       "make": "Ferrari",
       "model": "Amalfi",
       "year": "2027",
       "mileage": "55",
-      "price": 1199000,
+      "price": 1149000,
       "first_seen": "2026-11-17T02:48:16Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2019",
       "mileage": "14300",
       "price": 2450000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100769826",
-      "title": "Top of the range 2.3 Turbo...20\" alloy wheels...Serviced by Lincoln...adaptive cruise control",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lincoln/mkc/2026/10/29/top-of-the-range-23-turbo20-alloy-wheelsse-2-772---198ceeb8859f472caee210e337e319f4/",
-      "category": "Used Cars",
-      "make": "Lincoln",
-      "model": "MKC",
-      "year": "2015",
-      "mileage": "132000",
-      "price": 30000,
       "first_seen": "2026-10-29T20:54:25Z"
     }
   ]

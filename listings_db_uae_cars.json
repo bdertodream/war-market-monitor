@@ -633959,8 +633959,8 @@
   },
   "100989848": {
     "id": "100989848",
-    "title": "FERRARI AMALF, 2027, FULL OPTIONS, ZERO KM",
-    "price": 1199000,
+    "title": "FERRARI AMALFI, 2027, FULL OPTIONS, ZERO KM",
+    "price": 1149000,
     "make": "Ferrari",
     "model": "Amalfi",
     "year": "2027",
@@ -633969,7 +633969,7 @@
     "fuel_type": "Petrol",
     "area": "Sheikh Zayed Road",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-533---f1d143e690df4fb49da10d42bf1a3b5a/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/11/17/ferrari-amalf-2027-full-options-zero-km-2-188---f1d143e690df4fb49da10d42bf1a3b5a/",
     "first_seen": "2026-11-17T02:48:16Z",
     "prices": [
       {
@@ -633979,6 +633979,10 @@
       {
         "price": 1199000,
         "date": "2026-12-04T07:34:04Z"
+      },
+      {
+        "price": 1149000,
+        "date": "2026-12-19T04:01:52Z"
       }
     ],
     "date": "2026-11-17"
@@ -639955,6 +639959,28 @@
       {
         "price": 125000,
         "date": "2026-12-18T20:21:00Z"
+      }
+    ],
+    "date": "2026-12-18"
+  },
+  "101337238": {
+    "id": "101337238",
+    "title": "ROLLS ROYCE | PHANTOM EXTENDED WHEELS BASE | MINT CONDITION",
+    "price": 1245000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Extended",
+    "year": "2019",
+    "kilometers": "43000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/18/rolls-royce-phantom-extended-wheels-base-m-2-365---2faf82e82a8f4d4894b055fe7d0f4e04/",
+    "first_seen": "2026-12-19T04:01:52Z",
+    "prices": [
+      {
+        "price": 1245000,
+        "date": "2026-12-19T04:01:52Z"
       }
     ],
     "date": "2026-12-18"

@@ -1,25 +1,11 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 34441,
+  "total_tracked": 34442,
   "total_drops": 500,
-  "total_new": 34441,
+  "total_new": 34442,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
-    {
-      "id": "17346489",
-      "title": "Corner Layout | Sea view | Handover Soon",
-      "old_price": 12950000,
-      "new_price": 12000000,
-      "drop_pct": 7.3,
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/4/20/corner-layout-sea-view-handover-soon-2-256120/",
-      "area": "Palm Jumeirah",
-      "category": "Apartment",
-      "size": "2455",
-      "bedrooms": "2",
-      "date": "2026-07-06",
-      "first_seen": "2026-04-22"
-    },
     {
       "id": "17425687",
       "title": "Waterfront Villa | Genuine Resale | Prime Location",
@@ -7005,9 +6991,34 @@
       "bedrooms": "",
       "date": "2026-12-18",
       "first_seen": "2026-07-03"
+    },
+    {
+      "id": "18232644",
+      "title": "Prime Location | High Floor | Rented",
+      "old_price": 1950000,
+      "new_price": 1850000,
+      "drop_pct": 5.1,
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/29/prime-location-high-floor-rented-2-193209/",
+      "area": "Dubai Marina",
+      "category": "Apartment",
+      "size": "833",
+      "bedrooms": "1",
+      "date": "2026-12-19",
+      "first_seen": "2026-11-27"
     }
   ],
   "new_listings": [
+    {
+      "id": "18457601",
+      "title": "DISTRESS DEAL | ICONIC WATERFRONT TOWER | HOTEL-STYLE AMENITIES | FULLY FURNISHED | LUXURY LIVING | BEST MARKET PRICE!",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/distress-deal-iconic-waterfront-tower-h-2-145807/",
+      "area": "Dubai Islands",
+      "category": "Apartment",
+      "size": "1104",
+      "bedrooms": "1",
+      "price": 1949000,
+      "first_seen": "2026-12-19"
+    },
     {
       "id": "17984475",
       "title": "Ready Investment 1-Bedroom | Brand-New Kitchen | DEC Tower 1, Dubai Marina",
@@ -12496,19 +12507,8 @@
       "bedrooms": "3",
       "price": 3739888,
       "first_seen": "2026-12-13"
-    },
-    {
-      "id": "18412932",
-      "title": "Investors Deal Available Single Row & Back To Back",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/9/investors-deal-available-single-row-bac-2-298844/",
-      "area": "Mohammed Bin Rashid City (MBR City)",
-      "category": "Villa",
-      "size": "2799",
-      "bedrooms": "4",
-      "price": 3500000,
-      "first_seen": "2026-12-13"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-19"
 }
