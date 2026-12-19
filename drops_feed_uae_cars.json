@@ -1,8 +1,8 @@
 {
   "total_tracked": 26804,
-  "total_drops": 501,
+  "total_drops": 500,
   "total_new": 26804,
-  "last_updated": "2026-12-19T13:53:28Z",
+  "last_updated": "2026-12-19T19:32:27Z",
   "drops": [
     {
       "id": "16842305",
@@ -7039,7 +7039,7 @@
       "model": "Sierra 1500",
       "year": "2025",
       "mileage": "47500",
-      "price": 152000,
+      "price": 147500,
       "first_seen": "2026-12-19T13:53:28Z"
     },
     {
