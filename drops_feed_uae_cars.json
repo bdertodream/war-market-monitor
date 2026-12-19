@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26801,
-  "total_drops": 500,
-  "total_new": 26801,
-  "last_updated": "2026-12-19T04:01:52Z",
+  "total_tracked": 26804,
+  "total_drops": 501,
+  "total_new": 26804,
+  "last_updated": "2026-12-19T13:53:28Z",
   "drops": [
-    {
-      "id": "16957408",
-      "title": "Nissan Pathfinder SV 2013 GCC Specifications ( Single Owner - Accident Free )",
-      "old_price": 17500,
-      "new_price": 16000,
-      "drop_pct": 8.6,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/pathfinder/2026/08/28/nissan-pathfinder-sv-2013-gcc-specificatio-2-947---6b952b2a8052462fa1358cae7007633b/",
-      "category": "Used Cars",
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "year": "2013",
-      "mileage": "203000",
-      "date": "2026-10-02T20:24:04Z"
-    },
     {
       "id": "16842305",
       "title": "DURANGO GT / GCC / FULL OPTION / 5 YEARS WARRANTY",
@@ -7003,9 +6989,59 @@
       "year": "1984",
       "mileage": "70000",
       "date": "2026-12-18T20:21:00Z"
+    },
+    {
+      "id": "101264606",
+      "title": "2015 Nissan Versa Note SV American Specs for Sale",
+      "old_price": 8500,
+      "new_price": 8000,
+      "drop_pct": 5.9,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-14-933---10c0602bb1fb427992a00d77daf37842/",
+      "category": "Used Cars",
+      "make": "Nissan",
+      "model": "Versa Note",
+      "year": "2015",
+      "mileage": "309754",
+      "date": "2026-12-19T13:53:28Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101341118",
+      "title": "1982 Cadillac DeVille DHS American Specs - Classic Luxury Sedan",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/deville/2026/12/19/1982-cadillac-deville-dhs-american-specs-c-2-528---99dab009cad14102b29212e17e4c9a0a/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "DeVille",
+      "year": "1982",
+      "mileage": "70000",
+      "price": 65000,
+      "first_seen": "2026-12-19T13:53:28Z"
+    },
+    {
+      "id": "101342330",
+      "title": "2026 Changan Nevo Hunter Knight Flagship",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/changan/nevo-hunter/2026/12/19/2026-changan-nevo-hunter-knight-flagship-2-383---f6c0f44c8f3742ea9e60c8214ee477e9/",
+      "category": "Used Cars",
+      "make": "Changan",
+      "model": "Nevo Hunter",
+      "year": "2026",
+      "mileage": "0",
+      "price": 132000,
+      "first_seen": "2026-12-19T13:53:28Z"
+    },
+    {
+      "id": "101280628",
+      "title": "2025 GMC Sierra 1500 | GCC Specs | Brand New",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/13/2025-gmc-sierra-1500-gcc-specs-brand-new-39-906---1174c8e0f3404f049ba748b6c0c4516c/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2025",
+      "mileage": "47500",
+      "price": 152000,
+      "first_seen": "2026-12-19T13:53:28Z"
+    },
     {
       "id": "101337238",
       "title": "ROLLS ROYCE | PHANTOM EXTENDED WHEELS BASE | MINT CONDITION",
@@ -7273,25 +7309,25 @@
     {
       "id": "16933126",
       "title": "Gmc Sierra Elevation GCC Specs Single Owner 100% Original Paint Very Well Maintained",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/05/gmc-sierra-elevation-gcc-specs-single-owne-2-477---6dad0764ceb9434985e63cf1c03668c2/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/05/gmc-sierra-elevation-gcc-specs-single-owne-2-543---6dad0764ceb9434985e63cf1c03668c2/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "96000",
-      "price": 143000,
+      "price": 142000,
       "first_seen": "2026-12-16T09:08:05Z"
     },
     {
       "id": "16932031",
       "title": "GMC Sierra Elevation GCC Specs Single Owner All Service History From Company Very Well Maintenaned",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/04/gmc-sierra-elevation-gcc-specs-single-owne-2-114---6226ab625f604efe82de2f840dc02af1/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/08/04/gmc-sierra-elevation-2-417---6226ab625f604efe82de2f840dc02af1/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "75000",
-      "price": 133000,
+      "price": 131000,
       "first_seen": "2026-12-16T09:08:05Z"
     },
     {
@@ -7921,13 +7957,13 @@
     {
       "id": "101264606",
       "title": "2015 Nissan Versa Note SV American Specs for Sale",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-2-160---10c0602bb1fb427992a00d77daf37842/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/nissan/versa-note/2026/12/12/2015-nissan-versa-note-sv-american-specs-f-14-933---10c0602bb1fb427992a00d77daf37842/",
       "category": "Used Cars",
       "make": "Nissan",
       "model": "Versa Note",
       "year": "2015",
       "mileage": "309754",
-      "price": 8500,
+      "price": 8000,
       "first_seen": "2026-12-12T23:44:00Z"
     },
     {
@@ -8629,13 +8665,13 @@
     {
       "id": "101112143",
       "title": "GCC | Low Mileage | Al Ghandi Warranty 01/2027 | Al Ghandi Full Service History",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/28/gcc-low-mileage-al-ghandi-warranty-012027--2-212---02ffbad38bde433fba1849dfc5b51678/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/28/gcc-low-mileage-al-ghandi-warranty-012029--2-860---02ffbad38bde433fba1849dfc5b51678/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "47500",
-      "price": 155000,
+      "price": 150000,
       "first_seen": "2026-11-28T12:44:35Z"
     },
     {
@@ -9457,13 +9493,13 @@
     {
       "id": "100963039",
       "title": "2015 GMC Yukon XL Denali GCC Specs Single Owner Used 100% Original Paint Well Maintained",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-single--2-599---d2eefa9b583542e4bc518a8532ed8072/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/14/2015-gmc-yukon-xl-denali-gcc-specs-2-811---d2eefa9b583542e4bc518a8532ed8072/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Yukon XL",
       "year": "2015",
       "mileage": "207000",
-      "price": 69000,
+      "price": 67000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12968,42 +13004,6 @@
       "year": "2023",
       "mileage": "50000",
       "price": 57000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100771816",
-      "title": "Mercedes-Benz BRABUS V300 EXTRA-LONG | GCC SPECS | DEALER WARRANTY",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/v-class/2026/10/29/mercedes-benz-brabus-v300-extra-long-gcc-s-2-492---df72781c19e741c58740575bf8f943f4/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "V-Class",
-      "year": "2026",
-      "mileage": "0",
-      "price": 625000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100771531",
-      "title": "Land Rover Range Rover Sport HSE 2014 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover-sport/2026/10/29/land-rover-range-rover-sport-hse-2014-gcc--2-060---1b94eb0b01fc483e8a352ce7eac00dbe/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover Sport",
-      "year": "2014",
-      "mileage": "137000",
-      "price": 37000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100771499",
-      "title": "Lamborghini Aventador SVJ 2019",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lamborghini/aventador/2026/10/29/lamborghini-aventador-svj-2019-2-150---6abf39ea0c9c4f198a9ea84eec23c184/",
-      "category": "Used Cars",
-      "make": "Lamborghini",
-      "model": "Aventador",
-      "year": "2019",
-      "mileage": "14300",
-      "price": 2450000,
       "first_seen": "2026-10-29T20:54:25Z"
     }
   ]
