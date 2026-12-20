@@ -633789,8 +633789,8 @@
   },
   "100984345": {
     "id": "100984345",
-    "title": "3,428 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
-    "price": 174999,
+    "title": "3,330 P.M | Cadillac Warranty + S/Contract | 0% Downpayment",
+    "price": 169999,
     "make": "Cadillac",
     "model": "Optiq",
     "year": "2025",
@@ -633799,7 +633799,7 @@
     "fuel_type": "Electric",
     "area": "Al Quoz",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3428-pm-cadillac-warranty-scontract-0-down-2-336---32f12c8883274ea98a79c2b6493ed64c/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/optiq/2026/11/16/3721-pm-cadillac-optiq-450-e4-0-downpaymen-2-897---32f12c8883274ea98a79c2b6493ed64c/",
     "first_seen": "2026-11-16T17:59:52Z",
     "prices": [
       {
@@ -633817,6 +633817,10 @@
       {
         "price": 174999,
         "date": "2026-12-05T12:58:59Z"
+      },
+      {
+        "price": 169999,
+        "date": "2026-12-20T09:57:00Z"
       }
     ],
     "date": "2026-11-16"
@@ -640100,5 +640104,49 @@
       }
     ],
     "date": "2026-12-19"
+  },
+  "101349791": {
+    "id": "101349791",
+    "title": "2017 Foton Mars 7 GCC Specs for Sale",
+    "price": 77000,
+    "make": "Foton",
+    "model": "Mars 7",
+    "year": "2017",
+    "kilometers": "171000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "International City Phase 2 (Warsan 4)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/20/2017-foton-mars-7-gcc-specs-for-sale-3-761---1eb2c485e8d54b9385b3528af1d3b075/",
+    "first_seen": "2026-12-20T09:57:00Z",
+    "prices": [
+      {
+        "price": 77000,
+        "date": "2026-12-20T09:57:00Z"
+      }
+    ],
+    "date": "2026-12-20"
+  },
+  "101352645": {
+    "id": "101352645",
+    "title": "Rolls-Royce Phantom EWB 2019 GCC specs",
+    "price": 1030000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Extended",
+    "year": "2019",
+    "kilometers": "89000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/20/rolls-royce-phantom-ewb-2019-gcc-specs-2-891---55ef5b0e63664a32907009776c2af461/",
+    "first_seen": "2026-12-20T09:57:00Z",
+    "prices": [
+      {
+        "price": 1030000,
+        "date": "2026-12-20T09:57:00Z"
+      }
+    ],
+    "date": "2026-12-20"
   }
 }
