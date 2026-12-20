@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 34852,
+  "total_tracked": 34853,
   "total_drops": 500,
-  "total_new": 34852,
+  "total_new": 34853,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -8747,6 +8747,17 @@
       "first_seen": "2026-12-20"
     },
     {
+      "id": "18348841",
+      "title": "Stylish Studio Apartment | Waterfront Community | Great Investment",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/24/stylish-studio-apartment-waterfront-com-2-171939/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "378",
+      "bedrooms": "0",
+      "price": 710000,
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "18457601",
       "title": "DISTRESS DEAL | ICONIC WATERFRONT TOWER | HOTEL-STYLE AMENITIES | FULLY FURNISHED | LUXURY LIVING | BEST MARKET PRICE!",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/distress-deal-iconic-waterfront-tower-h-2-145807/",
@@ -12495,17 +12506,6 @@
       "size": "12779",
       "bedrooms": "6",
       "price": 27988888,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18424376",
-      "title": "3BR Full Creek Tower View | 35th Floor | Next to Mall | 37K to Book",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/11/3br-full-creek-tower-view-35th-floor-ne-2-277896/",
-      "area": "Dubai Creek Harbour",
-      "category": "Apartment",
-      "size": "1672",
-      "bedrooms": "3",
-      "price": 3790000,
       "first_seen": "2026-12-17"
     }
   ],

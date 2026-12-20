@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26807,
+  "total_tracked": 26809,
   "total_drops": 500,
-  "total_new": 26807,
-  "last_updated": "2026-12-20T16:55:38Z",
+  "total_new": 26809,
+  "last_updated": "2026-12-20T23:07:01Z",
   "drops": [
     {
       "id": "16851920",
@@ -7007,6 +7007,30 @@
   ],
   "new_listings": [
     {
+      "id": "101357957",
+      "title": "2023 Cadillac Escalade-V Standard | GCC Specs | Supercharged Luxury SUV",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2026/12/20/2023-cadillac-escalade-v-standard-gcc-spec-2-853---3425c4be15bd4fa49552c086e08b8616/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade-V",
+      "year": "2023",
+      "mileage": "63000",
+      "price": 359000,
+      "first_seen": "2026-12-20T23:07:01Z"
+    },
+    {
+      "id": "101358929",
+      "title": "2021 GMC Sierra 1500 AT4 GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/20/2021-gmc-sierra-1500-at4-gcc-specs-2-445---b28209b69c0947ef844f023ea15b307f/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "165000",
+      "price": 90000,
+      "first_seen": "2026-12-20T23:07:01Z"
+    },
+    {
       "id": "101349791",
       "title": "2017 Foton Mars 7 GCC Specs for Sale",
       "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/20/2017-foton-mars-7-gcc-specs-for-sale-3-761---1eb2c485e8d54b9385b3528af1d3b075/",
@@ -12980,30 +13004,6 @@
       "year": "2016",
       "mileage": "157800",
       "price": 33000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100503146",
-      "title": "Land Rover Defender P500 V8 2025 American Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/defender/2026/10/06/land-rover-defender-p500-v8-2025-american--2-593---24de8cd1be754c9cb3328bfc03ea59a4/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Defender",
-      "year": "2025",
-      "mileage": "14000",
-      "price": 319000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100772773",
-      "title": "450HP Cayenne S 2019 GCC not negotiable \u0628\u0642\u0648\u0629 \u0664\u0664\u0660 \u062d\u0635\u0627\u0646 \u0627\u0644\u0633\u0639\u0631 \u0646\u0647\u0627\u0626\u064a",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/porsche/cayenne/2026/10/29/450hp-cayenne-s-2019-gcc-not-negotiable-2-487---9cbf426df7704f74aa4b44a10d410ecd/",
-      "category": "Used Cars",
-      "make": "Porsche",
-      "model": "Cayenne",
-      "year": "2019",
-      "mileage": "90000",
-      "price": 149000,
       "first_seen": "2026-10-29T20:54:25Z"
     }
   ]

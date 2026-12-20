@@ -640148,5 +640148,49 @@
       }
     ],
     "date": "2026-12-20"
+  },
+  "101357957": {
+    "id": "101357957",
+    "title": "2023 Cadillac Escalade-V Standard | GCC Specs | Supercharged Luxury SUV",
+    "price": 359000,
+    "make": "Cadillac",
+    "model": "Escalade-V",
+    "year": "2023",
+    "kilometers": "63000",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "International City Phase 2 (Warsan 4)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2026/12/20/2023-cadillac-escalade-v-standard-gcc-spec-2-853---3425c4be15bd4fa49552c086e08b8616/",
+    "first_seen": "2026-12-20T23:07:01Z",
+    "prices": [
+      {
+        "price": 359000,
+        "date": "2026-12-20T23:07:01Z"
+      }
+    ],
+    "date": "2026-12-20"
+  },
+  "101358929": {
+    "id": "101358929",
+    "title": "2021 GMC Sierra 1500 AT4 GCC Specs",
+    "price": 90000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "165000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Awir",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/20/2021-gmc-sierra-1500-at4-gcc-specs-2-445---b28209b69c0947ef844f023ea15b307f/",
+    "first_seen": "2026-12-20T23:07:01Z",
+    "prices": [
+      {
+        "price": 90000,
+        "date": "2026-12-20T23:07:01Z"
+      }
+    ],
+    "date": "2026-12-20"
   }
 }
