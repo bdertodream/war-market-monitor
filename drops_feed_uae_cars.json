@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26804,
-  "total_drops": 500,
-  "total_new": 26804,
-  "last_updated": "2026-12-19T22:48:56Z",
+  "total_tracked": 26805,
+  "total_drops": 501,
+  "total_new": 26805,
+  "last_updated": "2026-12-20T03:50:50Z",
   "drops": [
-    {
-      "id": "16842305",
-      "title": "DURANGO GT / GCC / FULL OPTION / 5 YEARS WARRANTY",
-      "old_price": 158000,
-      "new_price": 147000,
-      "drop_pct": 7.0,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/dodge/durango/2026/05/17/durango-gt-gcc-full-option-5-years-warrant-2-900---319bdc4c67ae4a33964a0ada942040bc/",
-      "category": "Used Cars",
-      "make": "Dodge",
-      "model": "Durango",
-      "year": "2025",
-      "mileage": "0",
-      "date": "2026-10-03T13:05:19Z"
-    },
     {
       "id": "16851920",
       "title": "SUPERCHARGED SVR KIT RANGE ROVER SPORT \u2014  GCC \u2014  FULL SERVICE HISTORY \u2014 VERY NEAT \u2014 PANORAMIC ROOF",
@@ -7003,9 +6989,35 @@
       "year": "2015",
       "mileage": "309754",
       "date": "2026-12-19T13:53:28Z"
+    },
+    {
+      "id": "101144209",
+      "title": "1984 Pontiac Fiero Classic Mid-Engine",
+      "old_price": 13500,
+      "new_price": 12000,
+      "drop_pct": 11.1,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-coup-2-644---0c1d36d4b1444a619c4736579966938c/",
+      "category": "Used Cars",
+      "make": "Pontiac",
+      "model": "Fiero",
+      "year": "1984",
+      "mileage": "70000",
+      "date": "2026-12-20T03:50:50Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101343996",
+      "title": "2026 FERRARI AMALFI / V8 TWIN TURBO / 640 HP / LUXURY GRAND TOURER",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/12/19/2026-ferrari-amalfi-v8-twin-turbo-640-hp-l-2-847---d5af034279ab4cb1aa08af90f4d0313b/",
+      "category": "Used Cars",
+      "make": "Ferrari",
+      "model": "Amalfi",
+      "year": "2026",
+      "mileage": "250",
+      "price": 1199000,
+      "first_seen": "2026-12-20T03:50:50Z"
+    },
     {
       "id": "101341118",
       "title": "1982 Cadillac DeVille DHS American Specs - Classic Luxury Sedan",
@@ -8527,7 +8539,7 @@
       "model": "Fiero",
       "year": "1984",
       "mileage": "70000",
-      "price": 13500,
+      "price": 12000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2012",
       "mileage": "182000",
       "price": 14000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100735609",
-      "title": "Seltos GT-Line GCC not negotiable \u0627\u0644\u0633\u0639\u0631 \u0646\u0647\u0627\u0626\u064a \u0644\u0644\u062c\u0627\u062f\u064a\u0646",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/kia/seltos/2026/10/26/seltos-gt-line-gcc-not-negotiable-2-781---de6ff71486a348ec8465c90431b43540/",
-      "category": "Used Cars",
-      "make": "Kia",
-      "model": "Seltos",
-      "year": "2023",
-      "mileage": "50000",
-      "price": 57000,
       "first_seen": "2026-10-29T20:54:25Z"
     }
   ]

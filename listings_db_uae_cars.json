@@ -637118,7 +637118,7 @@
   "101144209": {
     "id": "101144209",
     "title": "1984 Pontiac Fiero Classic Mid-Engine",
-    "price": 13500,
+    "price": 12000,
     "make": "Pontiac",
     "model": "Fiero",
     "year": "1984",
@@ -637141,6 +637141,10 @@
       {
         "price": 13500,
         "date": "2026-12-18T20:21:00Z"
+      },
+      {
+        "price": 12000,
+        "date": "2026-12-20T03:50:50Z"
       }
     ],
     "date": "2026-12-01"
@@ -640074,5 +640078,27 @@
       }
     ],
     "date": "2026-12-13"
+  },
+  "101343996": {
+    "id": "101343996",
+    "title": "2026 FERRARI AMALFI / V8 TWIN TURBO / 640 HP / LUXURY GRAND TOURER",
+    "price": 1199000,
+    "make": "Ferrari",
+    "model": "Amalfi",
+    "year": "2026",
+    "kilometers": "250",
+    "body_type": "Coupe",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/amalfi/2026/12/19/2026-ferrari-amalfi-v8-twin-turbo-640-hp-l-2-847---d5af034279ab4cb1aa08af90f4d0313b/",
+    "first_seen": "2026-12-20T03:50:50Z",
+    "prices": [
+      {
+        "price": 1199000,
+        "date": "2026-12-20T03:50:50Z"
+      }
+    ],
+    "date": "2026-12-19"
   }
 }

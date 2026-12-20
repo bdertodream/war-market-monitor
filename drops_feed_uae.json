@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 34694,
+  "total_tracked": 34695,
   "total_drops": 500,
-  "total_new": 34694,
+  "total_new": 34695,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,17 @@
   ],
   "new_listings": [
     {
+      "id": "18414867",
+      "title": "Fully Upgraded | Vacant On Transfer | Maid's Room",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/9/fully-upgraded-vacant-on-transfer-maids-2-326857/",
+      "area": "Dubai Science Park",
+      "category": "Apartment",
+      "size": "1130",
+      "bedrooms": "2",
+      "price": 1399000,
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "18457601",
       "title": "DISTRESS DEAL | ICONIC WATERFRONT TOWER | HOTEL-STYLE AMENITIES | FULLY FURNISHED | LUXURY LIVING | BEST MARKET PRICE!",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/distress-deal-iconic-waterfront-tower-h-2-145807/",
@@ -12496,19 +12507,8 @@
       "bedrooms": "1",
       "price": 1990000,
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "18432878",
-      "title": "Hot Deal | Vacant | Specious Layout | Elegant Apt",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/14/hot-deal-vacant-specious-layout-elegant-2-143743/",
-      "area": "Al Furjan",
-      "category": "Apartment",
-      "size": "1027",
-      "bedrooms": "2",
-      "price": 1200000,
-      "first_seen": "2026-12-16"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-19"
+  "last_updated": "2026-12-20"
 }
