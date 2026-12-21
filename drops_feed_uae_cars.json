@@ -1,37 +1,9 @@
 {
-  "total_tracked": 26809,
-  "total_drops": 500,
-  "total_new": 26809,
-  "last_updated": "2026-12-21T04:13:24Z",
+  "total_tracked": 26813,
+  "total_drops": 502,
+  "total_new": 26813,
+  "last_updated": "2026-12-21T17:37:46Z",
   "drops": [
-    {
-      "id": "16851920",
-      "title": "SUPERCHARGED SVR KIT RANGE ROVER SPORT \u2014  GCC \u2014  FULL SERVICE HISTORY \u2014 VERY NEAT \u2014 PANORAMIC ROOF",
-      "old_price": 109000,
-      "new_price": 99000,
-      "drop_pct": 9.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover-sport/2026/05/26/supercharged-svr-kit-range-rover-sport-gcc-2-929---2eac9f9a84774126bca1d71873e317df/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover Sport",
-      "year": "2017",
-      "mileage": "97000",
-      "date": "2026-10-03T13:05:19Z"
-    },
-    {
-      "id": "16966250",
-      "title": "Mercedes-Benz GLE Coupe 53 AMG 2026 | GCC Specs | Brand New",
-      "old_price": 479000,
-      "new_price": 455000,
-      "drop_pct": 5.0,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/gle-coupe/2026/09/05/mercedes-benz-gle-coupe-53-amg-2026-gcc-sp-2-276---d61bd84f3ee14789808a63b1d1bba9ca/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "GLE Coupe",
-      "year": "2026",
-      "mileage": "0",
-      "date": "2026-10-03T13:05:19Z"
-    },
     {
       "id": "16735953",
       "title": "Range Rover Vogue HSE P400 | 2026 GCC 0km",
@@ -7003,9 +6975,85 @@
       "year": "1984",
       "mileage": "70000",
       "date": "2026-12-20T03:50:50Z"
+    },
+    {
+      "id": "101144209",
+      "title": "1984 Pontiac Fiero Classic Mid-Engine",
+      "old_price": 12000,
+      "new_price": 11000,
+      "drop_pct": 8.3,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-coup-2-644---0c1d36d4b1444a619c4736579966938c/",
+      "category": "Used Cars",
+      "make": "Pontiac",
+      "model": "Fiero",
+      "year": "1984",
+      "mileage": "70000",
+      "date": "2026-12-21T17:37:46Z"
+    },
+    {
+      "id": "101322599",
+      "title": "Rolls-Royce Cullinan Series II Black Badge | GCC | Warranty & Service | Mint Condition",
+      "old_price": 1899000,
+      "new_price": 1769000,
+      "drop_pct": 6.8,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/17/rolls-royce-cullinan-series-ii-black-badge-2-521---6ea4a04bcc2843adaea24f1db40d235b/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2025",
+      "mileage": "35400",
+      "date": "2026-12-21T17:37:46Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101361876",
+      "title": "Rolls-Royce Cullinan Black Badge 2026 | Certified Pre-Owned | Warranty and Service",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/21/rolls-royce-cullinan-black-badge-2026-cert-2-141---d818a42eef23445e8f774f7570ef4b1c/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2025",
+      "mileage": "1478",
+      "price": 2250000,
+      "first_seen": "2026-12-21T17:37:46Z"
+    },
+    {
+      "id": "101367156",
+      "title": "ROLLS ROYCE PHANTOM EWB, 2026, GCC SPECS, DEALER WARRANTY, ZERO KM",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/21/rolls-royce-phantom-ewb-2026-gcc-specs-dea-2-754---491f5d890d2047b8ae07effe97214ef0/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Extended",
+      "year": "2026",
+      "mileage": "55",
+      "price": 3149000,
+      "first_seen": "2026-12-21T17:37:46Z"
+    },
+    {
+      "id": "101367745",
+      "title": "2021 GMC Sierra 1500 AT4, Warranty, Full Agency Service History, GCC Specs.",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/21/2021-gmc-sierra-1500-at4-warranty-full-age-2-639---717a32e51fb1468ca72076973a82ff39/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "44782",
+      "price": 119000,
+      "first_seen": "2026-12-21T17:37:46Z"
+    },
+    {
+      "id": "101367002",
+      "title": "2015 GMC Sierra 1500 SLT GCC Specs With Methood Rims, Suspensions",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/21/2015-gmc-sierra-1500-slt-gcc-specs-with-me-2-208---486c163442e3438aa80f5459f8d46e38/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2015",
+      "mileage": "195000",
+      "price": 45000,
+      "first_seen": "2026-12-21T17:37:46Z"
+    },
     {
       "id": "101357957",
       "title": "2023 Cadillac Escalade-V Standard | GCC Specs | Supercharged Luxury SUV",
@@ -7219,7 +7267,7 @@
       "model": "Cullinan Series II",
       "year": "2025",
       "mileage": "35400",
-      "price": 1899000,
+      "price": 1769000,
       "first_seen": "2026-12-17T14:54:29Z"
     },
     {
@@ -8587,7 +8635,7 @@
       "model": "Fiero",
       "year": "1984",
       "mileage": "70000",
-      "price": 12000,
+      "price": 11000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -12957,54 +13005,6 @@
       "mileage": "120000",
       "price": 15000,
       "first_seen": "2026-10-30T04:37:13Z"
-    },
-    {
-      "id": "100768808",
-      "title": "Mercedes EQS 580 4MATIC 2022 | GCC Specs | Mercedes Warranty & Service Pack",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mercedes-benz/eqs/2026/10/29/mercedes-eqs-580-4matic-2022-gcc-specs-mer-2-653---24e45ed2d6294ea6b8083d25ea215c01/",
-      "category": "Used Cars",
-      "make": "Mercedes-Benz",
-      "model": "EQS",
-      "year": "2022",
-      "mileage": "17000",
-      "price": 224900,
-      "first_seen": "2026-10-30T04:37:13Z"
-    },
-    {
-      "id": "100773898",
-      "title": "2022 Hyundai Elantra GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/hyundai/elantra/2026/10/29/2022-hyundai-elantra-gcc-specs-2-317---2d278e0c531a4c5fb96cafc0b62c9e29/",
-      "category": "Used Cars",
-      "make": "Hyundai",
-      "model": "Elantra",
-      "year": "2022",
-      "mileage": "87000",
-      "price": 38000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100773819",
-      "title": "BMW 8-Series M850i Gran Coupe 2022 Korean Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/8-series/2026/10/29/bmw-8-series-m850i-gran-coupe-2022-korean--2-827---275e1fdde0f047a481bf54d4fa851c4b/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "8-Series",
-      "year": "2022",
-      "mileage": "73000",
-      "price": 199000,
-      "first_seen": "2026-10-29T20:54:25Z"
-    },
-    {
-      "id": "100773414",
-      "title": "Honda Pilot 2016 LX GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/honda/pilot/2026/10/29/honda-pilot-2016-lx-gcc-specs-2-007---134ed0ddf52448d2b05daf8d0bfc3ab1/",
-      "category": "Used Cars",
-      "make": "Honda",
-      "model": "Pilot",
-      "year": "2016",
-      "mileage": "157800",
-      "price": 33000,
-      "first_seen": "2026-10-29T20:54:25Z"
     }
   ]
 }

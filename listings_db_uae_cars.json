@@ -637122,7 +637122,7 @@
   "101144209": {
     "id": "101144209",
     "title": "1984 Pontiac Fiero Classic Mid-Engine",
-    "price": 12000,
+    "price": 11000,
     "make": "Pontiac",
     "model": "Fiero",
     "year": "1984",
@@ -637149,6 +637149,10 @@
       {
         "price": 12000,
         "date": "2026-12-20T03:50:50Z"
+      },
+      {
+        "price": 11000,
+        "date": "2026-12-21T17:37:46Z"
       }
     ],
     "date": "2026-12-01"
@@ -639770,7 +639774,7 @@
   "101322599": {
     "id": "101322599",
     "title": "Rolls-Royce Cullinan Series II Black Badge | GCC | Warranty & Service | Mint Condition",
-    "price": 1899000,
+    "price": 1769000,
     "make": "Rolls-Royce",
     "model": "Cullinan Series II",
     "year": "2025",
@@ -639789,6 +639793,10 @@
       {
         "price": 1899000,
         "date": "2026-12-18T14:43:36Z"
+      },
+      {
+        "price": 1769000,
+        "date": "2026-12-21T17:37:46Z"
       }
     ],
     "date": "2026-12-17"
@@ -640192,5 +640200,93 @@
       }
     ],
     "date": "2026-12-20"
+  },
+  "101361876": {
+    "id": "101361876",
+    "title": "Rolls-Royce Cullinan Black Badge 2026 | Certified Pre-Owned | Warranty and Service",
+    "price": 2250000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2025",
+    "kilometers": "1478",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Jumeirah Village Circle (JVC)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/21/rolls-royce-cullinan-black-badge-2026-cert-2-141---d818a42eef23445e8f774f7570ef4b1c/",
+    "first_seen": "2026-12-21T17:37:46Z",
+    "prices": [
+      {
+        "price": 2250000,
+        "date": "2026-12-21T17:37:46Z"
+      }
+    ],
+    "date": "2026-12-21"
+  },
+  "101367156": {
+    "id": "101367156",
+    "title": "ROLLS ROYCE PHANTOM EWB, 2026, GCC SPECS, DEALER WARRANTY, ZERO KM",
+    "price": 3149000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Extended",
+    "year": "2026",
+    "kilometers": "55",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Sheikh Zayed Road",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-extended/2026/12/21/rolls-royce-phantom-ewb-2026-gcc-specs-dea-2-754---491f5d890d2047b8ae07effe97214ef0/",
+    "first_seen": "2026-12-21T17:37:46Z",
+    "prices": [
+      {
+        "price": 3149000,
+        "date": "2026-12-21T17:37:46Z"
+      }
+    ],
+    "date": "2026-12-21"
+  },
+  "101367745": {
+    "id": "101367745",
+    "title": "2021 GMC Sierra 1500 AT4, Warranty, Full Agency Service History, GCC Specs.",
+    "price": 119000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "44782",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/21/2021-gmc-sierra-1500-at4-warranty-full-age-2-639---717a32e51fb1468ca72076973a82ff39/",
+    "first_seen": "2026-12-21T17:37:46Z",
+    "prices": [
+      {
+        "price": 119000,
+        "date": "2026-12-21T17:37:46Z"
+      }
+    ],
+    "date": "2026-12-21"
+  },
+  "101367002": {
+    "id": "101367002",
+    "title": "2015 GMC Sierra 1500 SLT GCC Specs With Methood Rims, Suspensions",
+    "price": 45000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2015",
+    "kilometers": "195000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/21/2015-gmc-sierra-1500-slt-gcc-specs-with-me-2-208---486c163442e3438aa80f5459f8d46e38/",
+    "first_seen": "2026-12-21T17:37:46Z",
+    "prices": [
+      {
+        "price": 45000,
+        "date": "2026-12-21T17:37:46Z"
+      }
+    ],
+    "date": "2026-12-21"
   }
 }
