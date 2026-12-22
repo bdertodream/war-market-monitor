@@ -640314,5 +640314,93 @@
       }
     ],
     "date": "2026-12-21"
+  },
+  "101343037": {
+    "id": "101343037",
+    "title": "( For Export / ESV ) 2026 Cadillac Escalade 600 Sport ESV V8 6.2L 4X4 GCC BRAND NEW",
+    "price": 484999,
+    "make": "Cadillac",
+    "model": "Escalade ESV",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/19/for-export-esv-2026-cadillac-escalade-600--2-359---8e172b26aefb4f5283a6f55156a2756b/",
+    "first_seen": "2026-12-22T11:01:50Z",
+    "prices": [
+      {
+        "price": 484999,
+        "date": "2026-12-22T11:01:50Z"
+      }
+    ],
+    "date": "2026-12-19"
+  },
+  "101337375": {
+    "id": "101337375",
+    "title": "2027 Rolls-Royce Cullinan Black Badge - European Specs",
+    "price": 2399000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/18/rolls-royce-cullinan-black-badge-2027my-br-2-501---d806fb1a81d942dbb011c3a2e442cbf0/",
+    "first_seen": "2026-12-22T11:01:50Z",
+    "prices": [
+      {
+        "price": 2399000,
+        "date": "2026-12-22T11:01:50Z"
+      }
+    ],
+    "date": "2026-12-18"
+  },
+  "101373301": {
+    "id": "101373301",
+    "title": "GMC Sierra 1500 AT4 2020 GCC Specs",
+    "price": 98000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2020",
+    "kilometers": "155000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Qusais Residential Area",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/22/gmc-sierra-1500-at4-2020-gcc-specs-2-037---15d956653fd94b18b341a5b393a64cbe/",
+    "first_seen": "2026-12-22T11:01:50Z",
+    "prices": [
+      {
+        "price": 98000,
+        "date": "2026-12-22T11:01:50Z"
+      }
+    ],
+    "date": "2026-12-22"
+  },
+  "101362414": {
+    "id": "101362414",
+    "title": "Full Award Winning Restoration 1980 FJ45 Patina RARE",
+    "price": 220000,
+    "make": "Toyota",
+    "model": "Land Cruiser 40 Series",
+    "year": "1980",
+    "kilometers": "35000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/toyota/land-cruiser-40-series/2026/12/21/full-award-winning-restoration-1980-fj45-p-2-387---e47450ceb7b144e9a5d58986a92cd7c4/",
+    "first_seen": "2026-12-22T11:01:50Z",
+    "prices": [
+      {
+        "price": 220000,
+        "date": "2026-12-22T11:01:50Z"
+      }
+    ],
+    "date": "2026-12-21"
   }
 }
