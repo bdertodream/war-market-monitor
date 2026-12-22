@@ -635196,7 +635196,7 @@
   "16968722": {
     "id": "16968722",
     "title": "SPOFEC BY NOVITEC | 24-INCH SP3 WHEELS | PETROL BLUE INTERIOR",
-    "price": 1999999,
+    "price": 1900000,
     "make": "Rolls-Royce",
     "model": "Phantom Extended",
     "year": "2024",
@@ -635215,6 +635215,10 @@
       {
         "price": 1999999,
         "date": "2026-12-18T14:43:36Z"
+      },
+      {
+        "price": 1900000,
+        "date": "2026-12-22T18:49:17Z"
       }
     ],
     "date": "2026-11-17"
@@ -640402,5 +640406,71 @@
       }
     ],
     "date": "2026-12-21"
+  },
+  "101377258": {
+    "id": "101377258",
+    "title": "2016 Cadillac ATS-V Standard GCC Specs",
+    "price": 39900,
+    "make": "Cadillac",
+    "model": "ATS-V",
+    "year": "2016",
+    "kilometers": "135000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 4",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ats-v/2026/12/22/2016-cadillac-ats-v-standard-gcc-specs-2-002---4236fb22260840498a9eb4af8d2bf34b/",
+    "first_seen": "2026-12-22T18:49:17Z",
+    "prices": [
+      {
+        "price": 39900,
+        "date": "2026-12-22T18:49:17Z"
+      }
+    ],
+    "date": "2026-12-22"
+  },
+  "101367669": {
+    "id": "101367669",
+    "title": "SUPER DEAL //2025 Cadillac Escalade like Brand new",
+    "price": 365000,
+    "make": "Cadillac",
+    "model": "Escalade ESV",
+    "year": "2025",
+    "kilometers": "3400",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/21/2025-cadillac-escalade-esv-premium-luxury-2-215---fae60322c2834de08018b641f4964068/",
+    "first_seen": "2026-12-22T18:49:17Z",
+    "prices": [
+      {
+        "price": 365000,
+        "date": "2026-12-22T18:49:17Z"
+      }
+    ],
+    "date": "2026-12-21"
+  },
+  "101378999": {
+    "id": "101378999",
+    "title": "2021 GMC Sierra Denali, Warranty, Full GMC Service History, Fully Loaded, Excellent Condition, GCC",
+    "price": 155000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "88000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/22/2021-gmc-sierra-denali-warranty-full-gmc-s-2-764---cfe6c6ee034446cf90c35f49a41e1a1e/",
+    "first_seen": "2026-12-22T18:49:17Z",
+    "prices": [
+      {
+        "price": 155000,
+        "date": "2026-12-22T18:49:17Z"
+      }
+    ],
+    "date": "2026-12-22"
   }
 }

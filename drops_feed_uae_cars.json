@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26818,
+  "total_tracked": 26821,
   "total_drops": 500,
-  "total_new": 26818,
-  "last_updated": "2026-12-22T11:01:50Z",
+  "total_new": 26821,
+  "last_updated": "2026-12-22T18:49:17Z",
   "drops": [
     {
       "id": "16735953",
@@ -7007,6 +7007,42 @@
   ],
   "new_listings": [
     {
+      "id": "101377258",
+      "title": "2016 Cadillac ATS-V Standard GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ats-v/2026/12/22/2016-cadillac-ats-v-standard-gcc-specs-2-002---4236fb22260840498a9eb4af8d2bf34b/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "ATS-V",
+      "year": "2016",
+      "mileage": "135000",
+      "price": 39900,
+      "first_seen": "2026-12-22T18:49:17Z"
+    },
+    {
+      "id": "101367669",
+      "title": "SUPER DEAL //2025 Cadillac Escalade like Brand new",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/21/2025-cadillac-escalade-esv-premium-luxury-2-215---fae60322c2834de08018b641f4964068/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "year": "2025",
+      "mileage": "3400",
+      "price": 365000,
+      "first_seen": "2026-12-22T18:49:17Z"
+    },
+    {
+      "id": "101378999",
+      "title": "2021 GMC Sierra Denali, Warranty, Full GMC Service History, Fully Loaded, Excellent Condition, GCC",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/22/2021-gmc-sierra-denali-warranty-full-gmc-s-2-764---cfe6c6ee034446cf90c35f49a41e1a1e/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "88000",
+      "price": 155000,
+      "first_seen": "2026-12-22T18:49:17Z"
+    },
+    {
       "id": "101343037",
       "title": "( For Export / ESV ) 2026 Cadillac Escalade 600 Sport ESV V8 6.2L 4X4 GCC BRAND NEW",
       "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/19/for-export-esv-2026-cadillac-escalade-600--2-359---8e172b26aefb4f5283a6f55156a2756b/",
@@ -9091,7 +9127,7 @@
       "model": "Phantom Extended",
       "year": "2024",
       "mileage": "25600",
-      "price": 1999999,
+      "price": 1900000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12968,42 +13004,6 @@
       "year": "2018",
       "mileage": "130000",
       "price": 56000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100760537",
-      "title": "2016 Volkswagen Golf GTI Sport GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/volkswagen/golf-gti/2026/10/28/2016-volkswagen-golf-gti-sport-gcc-specs-2-370---112e3311fa254929aee47025dca2814f/",
-      "category": "Used Cars",
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "year": "2016",
-      "mileage": "240000",
-      "price": 24000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100758715",
-      "title": "Volkswagen Golf GTI 2022 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/volkswagen/golf-gti/2026/10/28/volkswagen-golf-gti-2022-gcc-specs-2-620---9c087f11ec314363a5a4df45b41da4c7/",
-      "category": "Used Cars",
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "year": "2022",
-      "mileage": "98000",
-      "price": 79000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100754004",
-      "title": "2015 Volkswagen Golf GTI GCC Spec Full service 2 Keys No accidents",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/volkswagen/golf-gti/2026/10/28/2015-volkswagen-golf-gti-gcc-spec-full-ser-2-759---292286327b4d4ac987fe85238064727d/",
-      "category": "Used Cars",
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "year": "2015",
-      "mileage": "141000",
-      "price": 29999,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
