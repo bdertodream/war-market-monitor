@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26813,
-  "total_drops": 502,
-  "total_new": 26813,
-  "last_updated": "2026-12-21T17:37:46Z",
+  "total_tracked": 26814,
+  "total_drops": 500,
+  "total_new": 26814,
+  "last_updated": "2026-12-22T01:59:03Z",
   "drops": [
     {
       "id": "16735953",
@@ -7007,6 +7007,18 @@
   ],
   "new_listings": [
     {
+      "id": "101368865",
+      "title": "2012 GMC Yukon XL Denali GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/12/21/2012-gmc-yukon-xl-denali-gcc-specs-2-801---4981fd8aee734b70964e4d9f1003b61d/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Yukon XL",
+      "year": "2012",
+      "mileage": "125000",
+      "price": 33000,
+      "first_seen": "2026-12-22T01:59:03Z"
+    },
+    {
       "id": "101361876",
       "title": "Rolls-Royce Cullinan Black Badge 2026 | Certified Pre-Owned | Warranty and Service",
       "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/21/rolls-royce-cullinan-black-badge-2026-cert-2-141---d818a42eef23445e8f774f7570ef4b1c/",
@@ -7333,13 +7345,13 @@
     {
       "id": "101265084",
       "title": "2024 GMC Sierra 1500 Elevation - Canadian Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/12/2024-gmc-sierra-1500-elevation-canadian-sp-2-876---0b796a6049544d7ca586b678f4b201fa/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/12/2024-gmc-sierra-1500-elevation-canadian-sp-2-499---0b796a6049544d7ca586b678f4b201fa/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "45663",
-      "price": 137000,
+      "price": 135000,
       "first_seen": "2026-12-16T20:50:02Z"
     },
     {
@@ -12993,18 +13005,6 @@
       "mileage": "77000",
       "price": 49500,
       "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100774025",
-      "title": "2013 Volkswagen Passat Highline GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/volkswagen/passat/2026/10/29/2013-volkswagen-passat-highline-gcc-specs-2-497---dea32af1d5ab4cb599255a47c71ced8d/",
-      "category": "Used Cars",
-      "make": "Volkswagen",
-      "model": "Passat",
-      "year": "2013",
-      "mileage": "120000",
-      "price": 15000,
-      "first_seen": "2026-10-30T04:37:13Z"
     }
   ]
 }

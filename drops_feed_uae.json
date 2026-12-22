@@ -1,25 +1,11 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 34881,
+  "total_tracked": 34888,
   "total_drops": 500,
-  "total_new": 34881,
+  "total_new": 34888,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
-    {
-      "id": "17631390",
-      "title": "HANDOVER SOON | LUXURY | ELLINGTON",
-      "old_price": 900000,
-      "new_price": 850000,
-      "drop_pct": 5.6,
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/6/24/handover-soon-luxury-ellington-2-610247/",
-      "area": "Jumeirah Village Triangle (JVT)",
-      "category": "Apartment",
-      "size": "415",
-      "bedrooms": "0",
-      "date": "2026-07-07",
-      "first_seen": "2026-07-05"
-    },
     {
       "id": "17565414",
       "title": "Exclusive| Main Lake Master View with Skyline View",
@@ -7005,9 +6991,100 @@
       "bedrooms": "",
       "date": "2026-12-20",
       "first_seen": "2026-09-25"
+    },
+    {
+      "id": "18399665",
+      "title": "Vacant | Furnished | High Floor",
+      "old_price": 3350000,
+      "new_price": 3000000,
+      "drop_pct": 10.4,
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/7/vacant-furnished-high-floor-2-264426/",
+      "area": "Dubai Harbour",
+      "category": "Apartment",
+      "size": "870",
+      "bedrooms": "1",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-19"
     }
   ],
   "new_listings": [
+    {
+      "id": "17771725",
+      "title": "High Floor | Premium Unit | High ROI",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/7/24/high-floor-premium-unit-high-roi-2-332561/",
+      "area": "Dubai Science Park",
+      "category": "Apartment",
+      "size": "855",
+      "bedrooms": "1",
+      "price": 1150000,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "18279876",
+      "title": "Exclusive Prices & Units | Cash Buyers Only | High-ROI Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/9/exclusive-prices-units-cash-buyers-only-2-895542/",
+      "area": "Downtown Jebel Ali",
+      "category": "Apartment",
+      "size": "650",
+      "bedrooms": "1",
+      "price": 903000,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "18436778",
+      "title": "DISTRESS DEAL! ICONIC TOWER | HIGH-ROI | EXCLUSIVE PRICE! ASK FOR THE P.P!",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/14/distress-deal-iconic-tower-high-roi-exc-2-318783/",
+      "area": "Downtown Jebel Ali",
+      "category": "Apartment",
+      "size": "386",
+      "bedrooms": "0",
+      "price": 572000,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "18436910",
+      "title": "DISTRESS DEAL! ICOICONIC TOWER | HIGH-ROI EXCLUSIVE PRICE! ASK NOW FOR THE P.P!",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/14/distress-deal-icoiconic-tower-high-roi--2-680567/",
+      "area": "Downtown Jebel Ali",
+      "category": "Apartment",
+      "size": "584",
+      "bedrooms": "1",
+      "price": 830000,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "9850444",
+      "title": "DISTRESS DEAL | 40% POST-HANDOVER | JUST 1 MIN WALK TO METRO | ASK FOR CASH OFFER",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/21/distress-deal-40-post-handover-just-1-m-2-308108/",
+      "area": "Downtown Jebel Ali",
+      "category": "Shop",
+      "size": "1247",
+      "bedrooms": "",
+      "price": 3564000,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "9850449",
+      "title": "Premium Office & Retail | Flexible Payment Plan | Exclusive Opportunity",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/21/premium-office-retail-flexible-payment--2-109703/",
+      "area": "Majan",
+      "category": "Office",
+      "size": "738",
+      "bedrooms": "",
+      "price": 1455436,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "9824860",
+      "title": "Prime Residential Land| Sale| Saih Shuhaib 1| G+1",
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/21/prime-residential-land-sale-saih-shuhai-2-304783/",
+      "area": "Jebel Ali",
+      "category": "Land",
+      "size": "9999",
+      "bedrooms": "",
+      "price": 4000000,
+      "first_seen": "2026-12-22"
+    },
     {
       "id": "18410664",
       "title": "Single Row | Corner Unit | Landscaped",
@@ -10448,7 +10525,7 @@
       "category": "Apartment",
       "size": "870",
       "bedrooms": "1",
-      "price": 3350000,
+      "price": 3000000,
       "first_seen": "2026-12-19"
     },
     {
@@ -12430,85 +12507,8 @@
       "bedrooms": "5",
       "price": 15635888,
       "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18312976",
-      "title": "Bespoke Furnishings | Priced to Sell | VOT",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/16/bespoke-furnishings-priced-to-sell-vot-2-294307/",
-      "area": "Dubai Harbour",
-      "category": "Apartment",
-      "size": "1255",
-      "bedrooms": "2",
-      "price": 3860000,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18404746",
-      "title": "Motivated Seller | Vacant | Sea View",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/8/motivated-seller-viewings-available-sea-2-269468/",
-      "area": "Dubai Harbour",
-      "category": "Apartment",
-      "size": "780",
-      "bedrooms": "1",
-      "price": 3000000,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18440581",
-      "title": "SPRINGS 2 | FULLY EXTENDED | UNIQUE UPGRADES",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/15/springs-2-extended-17-unique-upgrades-2-235067/",
-      "area": "The Springs",
-      "category": "Villa",
-      "size": "2456",
-      "bedrooms": "3",
-      "price": 7275000,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "16124785",
-      "title": "Renovated | Vacant | Exclusive | Marina View",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2025/7/25/negotiable-turnkey-renovation-vacant-2-208652/",
-      "area": "Jumeirah Beach Residence (JBR)",
-      "category": "Apartment",
-      "size": "2707",
-      "bedrooms": "4",
-      "price": 3675000,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18191837",
-      "title": "Full Burj View | Balcony | Prime Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/21/full-burj-view-balcony-prime-location-2-928530/",
-      "area": "Downtown Dubai",
-      "category": "Apartment",
-      "size": "708",
-      "bedrooms": "1",
-      "price": 1699999,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18130132",
-      "title": "Open Beach Front | Near Handover | Investor Deal",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/9/open-beach-front-near-handover-investor-2-270310/",
-      "area": "Palm Jebel Ali",
-      "category": "Villa",
-      "size": "7601",
-      "bedrooms": "6",
-      "price": 24600000,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "18404750",
-      "title": "Type 6 | Internally Located | Next to Park",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/8/type-6-internally-located-next-to-park-2-534436/",
-      "area": "Arabian Ranches 2",
-      "category": "Villa",
-      "size": "3488",
-      "bedrooms": "5",
-      "price": 7299999,
-      "first_seen": "2026-12-17"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }
