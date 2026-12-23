@@ -636826,7 +636826,7 @@
   "101112143": {
     "id": "101112143",
     "title": "GCC | Low Mileage | Al Ghandi Warranty 01/2027 | Al Ghandi Full Service History",
-    "price": 150000,
+    "price": 145000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2024",
@@ -636853,6 +636853,10 @@
       {
         "price": 150000,
         "date": "2026-12-19T13:53:28Z"
+      },
+      {
+        "price": 145000,
+        "date": "2026-12-23T11:12:43Z"
       }
     ],
     "date": "2026-11-28"
@@ -637126,7 +637130,7 @@
   "101144209": {
     "id": "101144209",
     "title": "1984 Pontiac Fiero Classic Mid-Engine",
-    "price": 11000,
+    "price": 10000,
     "make": "Pontiac",
     "model": "Fiero",
     "year": "1984",
@@ -637157,6 +637161,10 @@
       {
         "price": 11000,
         "date": "2026-12-21T17:37:46Z"
+      },
+      {
+        "price": 10000,
+        "date": "2026-12-23T11:12:43Z"
       }
     ],
     "date": "2026-12-01"
@@ -638710,7 +638718,7 @@
   "100556002": {
     "id": "100556002",
     "title": "AED 2583/month | 2023 GMC Sierra 1500 AT4 | GCC Specs | Ref#535173",
-    "price": 170000,
+    "price": 162000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2023",
@@ -638719,12 +638727,16 @@
     "fuel_type": "Petrol",
     "area": "Motor City",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/11/aed-2583month-2023-gmc-sierra-1500-at4-gcc-2-889---d75d99c015aa433bb151f1c2adab8746/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/11/aed-2629month-2023-gmc-sierra-1500-at4-oth-2-240---d75d99c015aa433bb151f1c2adab8746/",
     "first_seen": "2026-12-15T18:33:27Z",
     "prices": [
       {
         "price": 170000,
         "date": "2026-12-15T18:33:27Z"
+      },
+      {
+        "price": 162000,
+        "date": "2026-12-23T11:12:43Z"
       }
     ],
     "date": "2026-12-12"
@@ -639223,8 +639235,8 @@
   },
   "100992099": {
     "id": "100992099",
-    "title": "GMC Pickup AT4 GCC from Al Ghandi Auto Showroom",
-    "price": 107000,
+    "title": "GMC AT4 one door model 2021 GSS",
+    "price": 105000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2021",
@@ -639233,12 +639245,16 @@
     "fuel_type": "Petrol",
     "area": "Jumeirah Apartments",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/17/gmc-pickup-at4-gcc-from-al-ghandi-auto-sho-2-348---b5862f8c831c48b6bbf643ca459e1724/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/11/17/2021-gmc-pickup-gcc-specs-2-120---b5862f8c831c48b6bbf643ca459e1724/",
     "first_seen": "2026-12-16T09:08:05Z",
     "prices": [
       {
         "price": 107000,
         "date": "2026-12-16T09:08:05Z"
+      },
+      {
+        "price": 105000,
+        "date": "2026-12-23T11:12:43Z"
       }
     ],
     "date": "2026-12-15"
@@ -640472,5 +640488,291 @@
       }
     ],
     "date": "2026-12-22"
+  },
+  "16767336": {
+    "id": "16767336",
+    "title": "CT4 BLACKWING V6 3.6 TWIN TURBO 472 HP 2022 GCC FULL SERVICE +  WARRANTY AL GHANDI + ORGINAL PAINT",
+    "price": 167000,
+    "make": "Cadillac",
+    "model": "CT4-V",
+    "year": "2022",
+    "kilometers": "45000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct4-v/2026/03/07/ct4-blackwing-v6-36-twin-turbo-472-hp-2022-2-957---11227b938c9444888d20eb390a641a6b/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 167000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-22"
+  },
+  "100980963": {
+    "id": "100980963",
+    "title": "AED 1108/month | 2021 Cadillac CT4  | GCC Specs | Ref#553634",
+    "price": 72900,
+    "make": "Cadillac",
+    "model": "CT4-V",
+    "year": "2021",
+    "kilometers": "103313",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Nahda (Dubai)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct4-v/2026/11/16/aed-1292month-2021-cadillac-ct4-gcc-specs--2-018---f5999713af324577b87dd061e7a32a40/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 72900,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-20"
+  },
+  "100814422": {
+    "id": "100814422",
+    "title": "Cadillac CT4 V-Series Blackwing 2022 GCC Specs",
+    "price": 189000,
+    "make": "Cadillac",
+    "model": "CT4-V",
+    "year": "2022",
+    "kilometers": "55656",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct4-v/2026/11/02/cadillac-ct4-v-series-blackwing-2022-gcc-s-2-864---d4b9cf619fb24962b6f706c849bc0998/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 189000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "16897223": {
+    "id": "16897223",
+    "title": "CT5 BLACKWING V8 6.2 L SUPERCHARED 2022 GCC FREE SERVICE 100000 KM + WARRANTY 30-8-28 AL GHANDI",
+    "price": 239000,
+    "make": "Cadillac",
+    "model": "CT5-V",
+    "year": "2022",
+    "kilometers": "79000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct5-v/2026/07/04/ct5-blackwing-v8-62-l-superchared-2022-gcc-2-634---dd8ed9a15f964d7a93b5eb559287feaf/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 239000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "101378723": {
+    "id": "101378723",
+    "title": "Cadillac CT5 2024",
+    "price": 225900,
+    "make": "Cadillac",
+    "model": "CT5-V",
+    "year": "2024",
+    "kilometers": "22916",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct5-v/2026/12/22/cadillac-ct5-2024-2-682---7a02a5e0bf6140bcbaea48b9545ce086/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 225900,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-22"
+  },
+  "101201246": {
+    "id": "101201246",
+    "title": "GCC | Low Mileage | AL Ghandi Warranty & Service Package 08/2028 | Al Ghandi Full Service History",
+    "price": 289999,
+    "make": "Cadillac",
+    "model": "CT5-V",
+    "year": "2022",
+    "kilometers": "26000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct5-v/2026/12/06/gcc-low-mileage-al-ghandi-warranty-service-2-031---606c644d227e4a88be67643eaed4d575/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 289999,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "101185031": {
+    "id": "101185031",
+    "title": "2024 Cadillac CT5 V, Full Service History, 1 Year Warranty, Excellent Condition, GCC",
+    "price": 229000,
+    "make": "Cadillac",
+    "model": "CT5-V",
+    "year": "2024",
+    "kilometers": "22916",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct5-v/2026/12/05/2024-cadillac-ct5-v-full-service-history-1-2-360---975561d8773249cc952f56589e904b1f/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 229000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-05"
+  },
+  "100435111": {
+    "id": "100435111",
+    "title": "2022 Cadillac CT5-V Blackwing | GCC Specs | Performance Pack | Carbon Ceramic Brakes | Full Opt",
+    "price": 329000,
+    "make": "Cadillac",
+    "model": "CT5-V",
+    "year": "2022",
+    "kilometers": "46000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/ct5-v/2026/09/30/2022-cadillac-escalade-v-blackwing-gcc-spe-2-132---4b1e54aaba9a4b449c5626cdd1d14d0c/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 329000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-05"
+  },
+  "16821198": {
+    "id": "16821198",
+    "title": "1960 Cadillac Coupe DeVille Air Suspension Excellent Condition",
+    "price": 320000,
+    "make": "Cadillac",
+    "model": "DeVille",
+    "year": "1960",
+    "kilometers": "75000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Port Saeed",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/deville/2026/04/29/1960-cadillac-coupe-deville-air-suspension-2-944---ade433b3a294409ba61260df39c767b4/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 320000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-11-30"
+  },
+  "101251171": {
+    "id": "101251171",
+    "title": "1959 Cadillac Sedan De Ville 6 Window",
+    "price": 145000,
+    "make": "Cadillac",
+    "model": "DeVille",
+    "year": "1959",
+    "kilometers": "57844",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Jumeirah Park",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/deville/2026/12/11/1959-cadillac-sedan-de-ville-6-window-2-602---788573c8a68c4784a7922496f3b45766/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 145000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "101058361": {
+    "id": "101058361",
+    "title": "1975 Cadillac Coupe Deville Classic American Specs",
+    "price": 500000,
+    "make": "Cadillac",
+    "model": "DeVille",
+    "year": "1975",
+    "kilometers": "5000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/deville/2026/11/23/1975-cadillac-coupe-deville-classic-americ-2-457---3b73abe167304484a7e3e1a433f86ae5/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 500000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-23"
+  },
+  "16605788": {
+    "id": "16605788",
+    "title": "1999 - CADILLAC SEVILLE SLS - JAPANES SPECES - ONLY 8,000 KM",
+    "price": 15500,
+    "make": "Cadillac",
+    "model": "Seville",
+    "year": "1999",
+    "kilometers": "8000",
+    "body_type": "Sedan",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/seville/2025/10/21/1999-cadillac-seville-sls-japanes-speces-o-2-858---ec4ccbfee6224d45925bdf6f61a015a0/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 15500,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "101384153": {
+    "id": "101384153",
+    "title": "2025 ROLLS ROYCE CULLINAN BLACK BADGE SERIES II / V12 / AWD / ULTRA LUXURY SUV / WARRANTY",
+    "price": 2159000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2025",
+    "kilometers": "1173",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/23/2025-rolls-royce-cullinan-black-badge-seri-2-907---0d2d08f322ea4bf8b99d13f6f901ae51/",
+    "first_seen": "2026-12-23T11:12:43Z",
+    "prices": [
+      {
+        "price": 2159000,
+        "date": "2026-12-23T11:12:43Z"
+      }
+    ],
+    "date": "2026-12-23"
   }
 }
