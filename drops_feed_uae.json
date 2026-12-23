@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35092,
+  "total_tracked": 35098,
   "total_drops": 500,
-  "total_new": 35092,
+  "total_new": 35098,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7384,7 +7384,7 @@
     },
     {
       "id": "9849983",
-      "title": "1% Monthly Plan | Exclusive offices | Community View",
+      "title": "Exclusive Discount | Affordable price | 1% Monthly Plan | Exclusive offices | Community View",
       "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/18/1-monthly-plan-exclusive-offices-commun-2-338440/",
       "area": "Dubai Land Residence Complex (DLRC)",
       "category": "Office",
@@ -7446,6 +7446,72 @@
       "size": "1550",
       "bedrooms": "",
       "price": 2799999,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "18453546",
+      "title": "Vacant | High Floor | Private Pool",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/vacant-high-floor-private-pool-2-111999/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Apartment",
+      "size": "1590",
+      "bedrooms": "2",
+      "price": 1900000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9850784",
+      "title": "Grade A Office | Burj Khalifa & Sea Views | Berkeley Tower by Ellington | 50/50 Plan I Lowest PSF Available",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/23/grade-a-office-burj-khalifa-sea-views-b-2-243087/",
+      "area": "Business Bay",
+      "category": "Office",
+      "size": "2504",
+      "bedrooms": "",
+      "price": 11000000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9850760",
+      "title": "Below Market Price I Multiple Options I Flexible Payment Plan I Prime Location I Completion in One Year",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/23/below-market-price-i-multiple-options-i-2-179005/",
+      "area": "Majan",
+      "category": "Shop",
+      "size": "589",
+      "bedrooms": "",
+      "price": 1765000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9850785",
+      "title": "Grade A Office | Canal & Urban Park Views | Exclusive 20/80 Plan I Mortgage I",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/23/grade-a-office-canal-urban-park-views-e-2-297958/",
+      "area": "Business Bay",
+      "category": "Office",
+      "size": "841",
+      "bedrooms": "",
+      "price": 1700000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9823062",
+      "title": "Below Original Price 10% | Investor Deal",
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/14/below-original-price-10-investor-deal-2-298553/",
+      "area": "Palm Jebel Ali",
+      "category": "Land",
+      "size": "25781",
+      "bedrooms": "",
+      "price": 56800000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9470164",
+      "title": "EXCLUSIVE WHOLE-BUILDING INVESTMENT OPPORTUNITY | AED 132 MILLION",
+      "url": "https://dubai.dubizzle.com/property-for-sale/multiple-units/2026/12/23/exclusive-whole-building-investment-opp-2-122257/",
+      "area": "Meydan",
+      "category": "Multiple Units",
+      "size": "77898",
+      "bedrooms": "",
+      "price": 132000000,
       "first_seen": "2026-12-23"
     },
     {
@@ -9348,7 +9414,7 @@
       "category": "Villa",
       "size": "10627",
       "bedrooms": "4",
-      "price": 20500000,
+      "price": 20000000,
       "first_seen": "2026-12-21"
     },
     {
@@ -12440,72 +12506,6 @@
       "size": "2227",
       "bedrooms": "4",
       "price": 3000000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18431038",
-      "title": "FULLY UPGRADED |SINGLE ROW | FUSED| EXTENDED BUA",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/13/fully-upgraded-single-row-fused-extende-2-592263/",
-      "area": "Tilal Al Ghaf",
-      "category": "Villa",
-      "size": "6243",
-      "bedrooms": "5",
-      "price": 14100000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18408184",
-      "title": "Fully Furnished | Exceptional Price Per SQ FT | 35/65 Plan",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/8/fully-furnished-exceptional-price-per-s-2-336845/",
-      "area": "Downtown Jebel Ali",
-      "category": "Apartment",
-      "size": "701",
-      "bedrooms": "1",
-      "price": 835000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18408325",
-      "title": "Fully Furnished | Best Entry Value | 100M to Metro",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/8/fully-furnished-best-entry-value-100m-t-2-313986/",
-      "area": "Downtown Jebel Ali",
-      "category": "Apartment",
-      "size": "374",
-      "bedrooms": "0",
-      "price": 560000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18279937",
-      "title": "Well-Designed 1 Bedroom Apartment | Modern Layout",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/9/well-designed-1-bedroom-apartment-moder-2-186179/",
-      "area": "Dubai Islands",
-      "category": "Apartment",
-      "size": "963",
-      "bedrooms": "1",
-      "price": 2510000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18278836",
-      "title": "Upgraded | Emaar Community | Vacant Now",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/9/upgraded-emaar-partial-marina-views-2-228247/",
-      "area": "Dubai Marina",
-      "category": "Apartment",
-      "size": "1254",
-      "bedrooms": "2",
-      "price": 3100000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18070974",
-      "title": "Luxury Residence | Vacant &amp; Ready to Move In",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/9/28/fully-furnished-ready-to-move-in-premiu-2-248022/",
-      "area": "DIFC",
-      "category": "Apartment",
-      "size": "1784",
-      "bedrooms": "2",
-      "price": 4900000,
       "first_seen": "2026-12-19"
     }
   ],
