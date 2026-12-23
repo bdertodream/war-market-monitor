@@ -641588,5 +641588,27 @@
       }
     ],
     "date": "2026-12-23"
+  },
+  "101392768": {
+    "id": "101392768",
+    "title": "2016 GMC Sierra 1500 Base | American Specs | Clean Condition rear wheel drive",
+    "price": 35000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2016",
+    "kilometers": "112000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai Marina",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/23/2016-gmc-sierra-1500-base-american-specs-c-2-960---d23cfeb92d1e4fd9bf696cb9dd12b2da/",
+    "first_seen": "2026-12-23T23:58:21Z",
+    "prices": [
+      {
+        "price": 35000,
+        "date": "2026-12-23T23:58:21Z"
+      }
+    ],
+    "date": "2026-12-23"
   }
 }
