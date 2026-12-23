@@ -1,25 +1,11 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35052,
+  "total_tracked": 35057,
   "total_drops": 500,
-  "total_new": 35052,
+  "total_new": 35057,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
-    {
-      "id": "9798758",
-      "title": "Luxurious | Prime Location | Close to metro",
-      "old_price": 2950000,
-      "new_price": 2600000,
-      "drop_pct": 11.9,
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/1/12/high-returns-luxurious-prime-location-2-306730/",
-      "area": "Business Bay",
-      "category": "Office",
-      "size": "1157",
-      "bedrooms": "",
-      "date": "2026-07-09",
-      "first_seen": "2026-03-16"
-    },
     {
       "id": "17340258",
       "title": "Motivated Seller| Facing Garden | Expert In Nasg",
@@ -7005,9 +6991,78 @@
       "bedrooms": "",
       "date": "2026-12-22",
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "9847007",
+      "title": "Corporate Luxury | Modern Workspace | Racetrack Views",
+      "old_price": 3600000,
+      "new_price": 3400000,
+      "drop_pct": 5.6,
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/11/27/corporate-luxury-modern-workspace-racet-2-163995/",
+      "area": "Motor City",
+      "category": "Office",
+      "size": "1515",
+      "bedrooms": "",
+      "date": "2026-12-23",
+      "first_seen": "2026-11-30"
     }
   ],
   "new_listings": [
+    {
+      "id": "18160099",
+      "title": "FULL BURJ VIEWS | LARGE LAYOUT | VACANT",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/15/full-burj-views-large-layout-vacant-2-289215/",
+      "area": "Dubai Creek Harbour",
+      "category": "Apartment",
+      "size": "3020",
+      "bedrooms": "4",
+      "price": 8700000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "16414076",
+      "title": "Upgraded | VACANT SOON 1 BEDROOM NICE VIEW | MOSELA VIEWS",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2025/9/25/nice-huge-upgraded-vacant-1-bedroom-mos-2-317162/",
+      "area": "The Views",
+      "category": "Apartment",
+      "size": "748",
+      "bedrooms": "1",
+      "price": 1525000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "18473084",
+      "title": "Waterfront Studio | Azizi Venice | Pool View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/22/waterfront-studio-azizi-venice-pool-vie-2-244992/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "356",
+      "bedrooms": "0",
+      "price": 710000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "18228038",
+      "title": "Elegant I Spacious I Prime Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/28/elegant-i-spacious-i-prime-location-2-299329/",
+      "area": "Downtown Dubai",
+      "category": "Apartment",
+      "size": "767",
+      "bedrooms": "1",
+      "price": 2700000,
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9825283",
+      "title": "PRIME WATERFRONT PLOT | BUILD YOUR OWN VILLA | B+G+2",
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/22/prime-waterfront-plot-build-your-own-vi-2-208860/",
+      "area": "Dubai Islands",
+      "category": "Land",
+      "size": "7820",
+      "bedrooms": "",
+      "price": 17863000,
+      "first_seen": "2026-12-23"
+    },
     {
       "id": "17771725",
       "title": "High Floor | Premium Unit | High ROI",
@@ -12452,63 +12507,8 @@
       "bedrooms": "5",
       "price": 55000000,
       "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18425201",
-      "title": "Marina View | High Floor | Brand New",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/12/marina-view-high-floor-brand-new-2-126415/",
-      "area": "Dubai Marina",
-      "category": "Apartment",
-      "size": "925",
-      "bedrooms": "1",
-      "price": 2950000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18425212",
-      "title": "Vacant on Transfer | Furnished | Private Beach",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/12/vacant-on-transfer-furnished-private-be-2-110410/",
-      "area": "Jumeirah Beach Residence (JBR)",
-      "category": "Apartment",
-      "size": "1636",
-      "bedrooms": "2",
-      "price": 3200000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18445334",
-      "title": "Vacant | Full Marina View | Furnished",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/16/vacant-full-marina-view-furnished-2-562396/",
-      "area": "Dubai Marina",
-      "category": "Apartment",
-      "size": "1371",
-      "bedrooms": "2",
-      "price": 2700000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18455199",
-      "title": "High Floor | Furnished | Marina View",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/high-floor-furnished-marina-view-2-209585/",
-      "area": "Dubai Marina",
-      "category": "Apartment",
-      "size": "1764",
-      "bedrooms": "3",
-      "price": 4490000,
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "18455198",
-      "title": "Furnished | Marina View | High Floor",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/furnished-marina-view-high-floor-2-330423/",
-      "area": "Dubai Marina",
-      "category": "Apartment",
-      "size": "1764",
-      "bedrooms": "3",
-      "price": 4750000,
-      "first_seen": "2026-12-19"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-22"
+  "last_updated": "2026-12-23"
 }
