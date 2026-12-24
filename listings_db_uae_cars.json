@@ -539959,8 +539959,8 @@
   },
   "16972244": {
     "id": "16972244",
-    "title": "3,075 P.M | Denali Crew Cab GMC Service History | 0% Downpayment | Low Kilometers",
-    "price": 156999,
+    "title": "3,036 P.M | Denali Crew Cab GMC Service History | 0% Downpayment | Low Kilometers",
+    "price": 154999,
     "make": "GMC",
     "model": "Sierra",
     "year": "2021",
@@ -539995,6 +539995,10 @@
       {
         "price": 156999,
         "date": "2026-12-18T14:43:36Z"
+      },
+      {
+        "price": 154999,
+        "date": "2026-12-24T15:28:03Z"
       }
     ],
     "date": "2026-09-14"
@@ -637172,7 +637176,7 @@
   "101144254": {
     "id": "101144254",
     "title": "2019 Rolls-Royce Ghost Extended Wheelbase (EWB), Warranty, Full Agency Service History, GCC Specs.",
-    "price": 619000,
+    "price": 609000,
     "make": "Rolls-Royce",
     "model": "Ghost Extended",
     "year": "2019",
@@ -637195,6 +637199,10 @@
       {
         "price": 619000,
         "date": "2026-12-18T14:43:36Z"
+      },
+      {
+        "price": 609000,
+        "date": "2026-12-24T15:28:03Z"
       }
     ],
     "date": "2026-12-01"
@@ -639640,7 +639648,7 @@
   "101265084": {
     "id": "101265084",
     "title": "2024 GMC Sierra 1500 Elevation - Canadian Specs",
-    "price": 135000,
+    "price": 133000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2024",
@@ -639659,6 +639667,10 @@
       {
         "price": 135000,
         "date": "2026-12-22T01:59:03Z"
+      },
+      {
+        "price": 133000,
+        "date": "2026-12-24T15:28:03Z"
       }
     ],
     "date": "2026-12-12"
@@ -639754,7 +639766,7 @@
   "101320769": {
     "id": "101320769",
     "title": "BRAND NEW 2027 iCAUR V25",
-    "price": 146900,
+    "price": 115400,
     "make": "iCaur",
     "model": "V25",
     "year": "2027",
@@ -639763,12 +639775,16 @@
     "fuel_type": "Hybrid",
     "area": "Oasis Mall",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-032---1f73617a282b4714bf350baa8eec5ead/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-326---1f73617a282b4714bf350baa8eec5ead/",
     "first_seen": "2026-12-17T14:54:29Z",
     "prices": [
       {
         "price": 146900,
         "date": "2026-12-17T14:54:29Z"
+      },
+      {
+        "price": 115400,
+        "date": "2026-12-24T15:28:03Z"
       }
     ],
     "date": "2026-12-17"
@@ -641610,5 +641626,71 @@
       }
     ],
     "date": "2026-12-23"
+  },
+  "101397117": {
+    "id": "101397117",
+    "title": "2017 Dodge Grand Caravan SXT (Canadian Specs)",
+    "price": 12000,
+    "make": "Dodge",
+    "model": "Grand Caravan",
+    "year": "2017",
+    "kilometers": "239000",
+    "body_type": "Van",
+    "fuel_type": "Petrol",
+    "area": "Lakeside Tower A",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/dodge/grand-caravan/2026/12/24/2017-dodge-grand-caravan-sxt-canadian-spec-2-864---85aac0a7d23f4b0aa3fb05136d53bc4c/",
+    "first_seen": "2026-12-24T15:28:03Z",
+    "prices": [
+      {
+        "price": 12000,
+        "date": "2026-12-24T15:28:03Z"
+      }
+    ],
+    "date": "2026-12-24"
+  },
+  "101398163": {
+    "id": "101398163",
+    "title": "ORIGINAL NOVITEC KIT | FULL OPTIONS | DELIVERY MILEAGE | FINANCE AVAILABLE",
+    "price": 2699000,
+    "make": "Rolls-Royce",
+    "model": "Cullinan Series II",
+    "year": "2025",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Sheikh Zayed Road",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/24/original-novitec-kit-full-options-delivery-2-515---b2eb0d3f5c514d80a437f982ea0b075e/",
+    "first_seen": "2026-12-24T15:28:03Z",
+    "prices": [
+      {
+        "price": 2699000,
+        "date": "2026-12-24T15:28:03Z"
+      }
+    ],
+    "date": "2026-12-24"
+  },
+  "101397855": {
+    "id": "101397855",
+    "title": "2017 | Rolls-Royce | Phantom | Drophead | Coupe | GCC Spec | Immaculate",
+    "price": 2499000,
+    "make": "Rolls-Royce",
+    "model": "Phantom Drophead Coupe",
+    "year": "2017",
+    "kilometers": "23080",
+    "body_type": "Soft Top Convertible",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 1",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/24/2017-rolls-royce-phantom-drophead-coupe-gc-2-872---00988bc657204cd28c5b5676809cc813/",
+    "first_seen": "2026-12-24T15:28:03Z",
+    "prices": [
+      {
+        "price": 2499000,
+        "date": "2026-12-24T15:28:03Z"
+      }
+    ],
+    "date": "2026-12-24"
   }
 }

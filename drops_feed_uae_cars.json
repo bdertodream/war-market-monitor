@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26872,
-  "total_drops": 500,
-  "total_new": 26872,
-  "last_updated": "2026-12-24T05:36:35Z",
+  "total_tracked": 26875,
+  "total_drops": 501,
+  "total_new": 26875,
+  "last_updated": "2026-12-24T15:28:03Z",
   "drops": [
-    {
-      "id": "100280952",
-      "title": "Changan X5 Plus Pioneer 2025 Chinese Specs",
-      "old_price": 46500,
-      "new_price": 43000,
-      "drop_pct": 7.5,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/changan/x5-plus/2026/09/18/changan-x5-plus-pioneer-2025-chinese-specs-2-394---22e044b0af9a499ea9744c0013e1f41d/",
-      "category": "Used Cars",
-      "make": "Changan",
-      "model": "X5 Plus",
-      "year": "2025",
-      "mileage": "0",
-      "date": "2026-10-03T13:05:19Z"
-    },
     {
       "id": "16890959",
       "title": "GLX MEDIUM LINE TRIM, 1.2L, GCC, ACCIDENT FREE, (340/-MONTHLY)",
@@ -7003,9 +6989,59 @@
       "year": "1984",
       "mileage": "70000",
       "date": "2026-12-23T11:12:43Z"
+    },
+    {
+      "id": "101320769",
+      "title": "BRAND NEW 2027 iCAUR V25",
+      "old_price": 146900,
+      "new_price": 115400,
+      "drop_pct": 21.4,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-326---1f73617a282b4714bf350baa8eec5ead/",
+      "category": "Used Cars",
+      "make": "iCAUR",
+      "model": "V25",
+      "year": "2027",
+      "mileage": "0",
+      "date": "2026-12-24T15:28:03Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101397117",
+      "title": "2017 Dodge Grand Caravan SXT (Canadian Specs)",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/dodge/grand-caravan/2026/12/24/2017-dodge-grand-caravan-sxt-canadian-spec-2-864---85aac0a7d23f4b0aa3fb05136d53bc4c/",
+      "category": "Used Cars",
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "year": "2017",
+      "mileage": "239000",
+      "price": 12000,
+      "first_seen": "2026-12-24T15:28:03Z"
+    },
+    {
+      "id": "101398163",
+      "title": "ORIGINAL NOVITEC KIT | FULL OPTIONS | DELIVERY MILEAGE | FINANCE AVAILABLE",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/cullinan-series-ii/2026/12/24/original-novitec-kit-full-options-delivery-2-515---b2eb0d3f5c514d80a437f982ea0b075e/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Cullinan Series II",
+      "year": "2025",
+      "mileage": "0",
+      "price": 2699000,
+      "first_seen": "2026-12-24T15:28:03Z"
+    },
+    {
+      "id": "101397855",
+      "title": "2017 | Rolls-Royce | Phantom | Drophead | Coupe | GCC Spec | Immaculate",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/24/2017-rolls-royce-phantom-drophead-coupe-gc-2-872---00988bc657204cd28c5b5676809cc813/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Phantom Drophead Coupe",
+      "year": "2017",
+      "mileage": "23080",
+      "price": 2499000,
+      "first_seen": "2026-12-24T15:28:03Z"
+    },
     {
       "id": "101392768",
       "title": "2016 GMC Sierra 1500 Base | American Specs | Clean Condition rear wheel drive",
@@ -7945,13 +7981,13 @@
     {
       "id": "101320769",
       "title": "BRAND NEW 2027 iCAUR V25",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-032---1f73617a282b4714bf350baa8eec5ead/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/17/brand-new-2027-icaur-v25-2-326---1f73617a282b4714bf350baa8eec5ead/",
       "category": "Used Cars",
       "make": "iCaur",
       "model": "V25",
       "year": "2027",
       "mileage": "0",
-      "price": 146900,
+      "price": 115400,
       "first_seen": "2026-12-17T14:54:29Z"
     },
     {
@@ -8047,7 +8083,7 @@
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "45663",
-      "price": 135000,
+      "price": 133000,
       "first_seen": "2026-12-16T20:50:02Z"
     },
     {
@@ -9355,7 +9391,7 @@
       "model": "Ghost Extended",
       "year": "2019",
       "mileage": "51400",
-      "price": 619000,
+      "price": 609000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
@@ -12968,42 +13004,6 @@
       "year": "2025",
       "mileage": "4690",
       "price": 995000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100698271",
-      "title": "Mercedes-AMG G 63 \u2013 Full Brabus Modified | Rocket Edition | Carbon Fiber Inside & Out",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-mercedes-amg-g-63/2026/10/23/mercedes-amg-g-63-full-brabus-modified-roc-2-723---c0027cfae548451683c6a02ba79a1a5e/",
-      "category": "Used Cars",
-      "make": "BRABUS",
-      "model": "900 - Mercedes-AMG G 63",
-      "year": "2023",
-      "mileage": "29855",
-      "price": 714999,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100650899",
-      "title": "2024 | Mercedes Benz | G63 Brabus | P900 Rocket Edition (1 of 10)",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-mercedes-amg-g-63/2026/10/19/2024-mercedes-benz-g63-brabus-p900-rocket--2-010---f0300d2992d942318a5db5a17869da99/",
-      "category": "Used Cars",
-      "make": "BRABUS",
-      "model": "900 - Mercedes-AMG G 63",
-      "year": "2024",
-      "mileage": "3315",
-      "price": 3299000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100529150",
-      "title": "2024 BRABUS 900 Mercedes-AMG G 63 Japanese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-mercedes-amg-g-63/2026/10/08/2024-brabus-900-mercedes-amg-g-63-japanese-2-491---8ff2f737a06e4cd1aec9db9b12b1f9c4/",
-      "category": "Used Cars",
-      "make": "BRABUS",
-      "model": "900 - Mercedes-AMG G 63",
-      "year": "2024",
-      "mileage": "1500",
-      "price": 900000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
