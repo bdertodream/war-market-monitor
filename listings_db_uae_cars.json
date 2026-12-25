@@ -639652,7 +639652,7 @@
   "101265084": {
     "id": "101265084",
     "title": "2024 GMC Sierra 1500 Elevation - Canadian Specs",
-    "price": 133000,
+    "price": 131000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2024",
@@ -639675,6 +639675,10 @@
       {
         "price": 133000,
         "date": "2026-12-24T15:28:03Z"
+      },
+      {
+        "price": 131000,
+        "date": "2026-12-25T15:30:12Z"
       }
     ],
     "date": "2026-12-12"
@@ -640160,7 +640164,7 @@
   "101349791": {
     "id": "101349791",
     "title": "2017 Foton Mars 7 GCC Specs for Sale",
-    "price": 77000,
+    "price": 65000,
     "make": "Foton",
     "model": "Mars 7",
     "year": "2017",
@@ -640175,6 +640179,10 @@
       {
         "price": 77000,
         "date": "2026-12-20T09:57:00Z"
+      },
+      {
+        "price": 65000,
+        "date": "2026-12-25T15:30:12Z"
       }
     ],
     "date": "2026-12-20"
@@ -641700,5 +641708,27 @@
       }
     ],
     "date": "2026-12-24"
+  },
+  "101407944": {
+    "id": "101407944",
+    "title": "2019 GMC Sierra 6.2L V8 GCC Full Service History from Agency - No Accidents",
+    "price": 114500,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2019",
+    "kilometers": "112200",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai Silicon Oasis (DSO)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/25/2019-gmc-sierra-62l-v8-gcc-2-907---e2727e3c57cc4c7a9970bbea269d252b/",
+    "first_seen": "2026-12-25T15:30:12Z",
+    "prices": [
+      {
+        "price": 114500,
+        "date": "2026-12-25T15:30:12Z"
+      }
+    ],
+    "date": "2026-12-25"
   }
 }

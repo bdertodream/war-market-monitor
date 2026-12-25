@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26875,
+  "total_tracked": 26876,
   "total_drops": 501,
-  "total_new": 26875,
-  "last_updated": "2026-12-25T04:50:40Z",
+  "total_new": 26876,
+  "last_updated": "2026-12-25T15:30:12Z",
   "drops": [
-    {
-      "id": "16741476",
-      "title": "Peugeot 2008 1.2L Turbo GCC 2025 Brand New",
-      "old_price": 54500,
-      "new_price": 49900,
-      "drop_pct": 8.4,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/peugeot/2008/2026/02/12/peugeot-2008-12l-turbo-gcc-2025-brand-new-2-189---7268120143cb497dba5ed153d917b4c0/",
-      "category": "Used Cars",
-      "make": "Peugeot",
-      "model": "2008",
-      "year": "2025",
-      "mileage": "0",
-      "date": "2026-10-03T19:02:07Z"
-    },
     {
       "id": "16895619",
       "title": "2025 Audi Q2",
@@ -7003,9 +6989,35 @@
       "year": "2016",
       "mileage": "160000",
       "date": "2026-12-25T04:50:40Z"
+    },
+    {
+      "id": "101349791",
+      "title": "2017 Foton Mars 7 GCC Specs for Sale",
+      "old_price": 77000,
+      "new_price": 65000,
+      "drop_pct": 15.6,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/foton/mars-7/2026/12/20/2017-foton-mars-7-gcc-specs-for-sale-3-761---1eb2c485e8d54b9385b3528af1d3b075/",
+      "category": "Used Cars",
+      "make": "Foton",
+      "model": "Mars 7",
+      "year": "2017",
+      "mileage": "171000",
+      "date": "2026-12-25T15:30:12Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101407944",
+      "title": "2019 GMC Sierra 6.2L V8 GCC Full Service History from Agency - No Accidents",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/25/2019-gmc-sierra-62l-v8-gcc-2-907---e2727e3c57cc4c7a9970bbea269d252b/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2019",
+      "mileage": "112200",
+      "price": 114500,
+      "first_seen": "2026-12-25T15:30:12Z"
+    },
     {
       "id": "101397117",
       "title": "2017 Dodge Grand Caravan SXT (Canadian Specs)",
@@ -7831,7 +7843,7 @@
       "model": "Mars 7",
       "year": "2017",
       "mileage": "171000",
-      "price": 77000,
+      "price": 65000,
       "first_seen": "2026-12-20T09:57:00Z"
     },
     {
@@ -8083,7 +8095,7 @@
       "model": "Sierra 1500",
       "year": "2024",
       "mileage": "45663",
-      "price": 133000,
+      "price": 131000,
       "first_seen": "2026-12-16T20:50:02Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2019",
       "mileage": "117000",
       "price": 590000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100730272",
-      "title": "Mercedes-Benz 900 Rocket Edition | BRABUS Kit | 2025 | 900 HP | Full Carbon Fiber",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-mercedes-amg-g-63/2026/10/26/mercedes-benz-900-rocket-edition-brabus-ki-2-006---c597573a4c974a38971ce2c4fb6b2a11/",
-      "category": "Used Cars",
-      "make": "BRABUS",
-      "model": "900 - Mercedes-AMG G 63",
-      "year": "2025",
-      "mileage": "4690",
-      "price": 995000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
