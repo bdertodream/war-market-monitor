@@ -1,23 +1,9 @@
 {
   "total_tracked": 26875,
-  "total_drops": 500,
+  "total_drops": 501,
   "total_new": 26875,
-  "last_updated": "2026-12-24T21:03:57Z",
+  "last_updated": "2026-12-25T04:50:40Z",
   "drops": [
-    {
-      "id": "16890959",
-      "title": "GLX MEDIUM LINE TRIM, 1.2L, GCC, ACCIDENT FREE, (340/-MONTHLY)",
-      "old_price": 24500,
-      "new_price": 21999,
-      "drop_pct": 10.2,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/attrage/2026/06/29/glx-medium-line-trim-12l-gcc-accident-free-2-828---8256ca2e9d54420ab0cc18f3b49cb17b/",
-      "category": "Used Cars",
-      "make": "Mitsubishi",
-      "model": "Attrage",
-      "year": "2022",
-      "mileage": "68000",
-      "date": "2026-10-03T13:05:19Z"
-    },
     {
       "id": "16741476",
       "title": "Peugeot 2008 1.2L Turbo GCC 2025 Brand New",
@@ -7003,6 +6989,20 @@
       "year": "2027",
       "mileage": "0",
       "date": "2026-12-24T15:28:03Z"
+    },
+    {
+      "id": "101281994",
+      "title": "GCC Cadillac Escalade ESV Premium Luxury 2016",
+      "old_price": 74500,
+      "new_price": 70000,
+      "drop_pct": 6.0,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/13/cadillac-escalade-esv-premium-luxury-gcc-2-2-518---c125aa65e8544000b1e631c1bbc4e121/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "year": "2016",
+      "mileage": "160000",
+      "date": "2026-12-25T04:50:40Z"
     }
   ],
   "new_listings": [
@@ -7099,7 +7099,7 @@
       "model": "Escalade ESV",
       "year": "2016",
       "mileage": "160000",
-      "price": 74500,
+      "price": 70000,
       "first_seen": "2026-12-23T18:44:01Z"
     },
     {

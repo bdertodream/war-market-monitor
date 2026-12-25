@@ -593923,8 +593923,8 @@
   },
   "100570991": {
     "id": "100570991",
-    "title": "SIERRA AT4 | METAL FRONT BUMPER | ELECTRIC SIDE STEPS | GCC SPEC | AAA WARRANTY",
-    "price": 134990,
+    "title": "2022 GMC SIERRA 1500 AT4 | AED 2,115/MO | GCC | WARRANTY | FULL DEALER SERVICE HISTORY | THE DECEMBE",
+    "price": 129990,
     "make": "GMC",
     "model": "Sierra",
     "year": "2022",
@@ -593933,12 +593933,16 @@
     "fuel_type": "Petrol",
     "area": "Green Community",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra/2026/10/12/sierra-at4-metal-front-bumper-electric-sid-2-945---73708ab2b6794f7d857523dbc2caf122/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/10/12/sierra-at4-metal-front-bumper-electric-sid-2-552---73708ab2b6794f7d857523dbc2caf122/",
     "first_seen": "2026-10-12T17:26:40Z",
     "prices": [
       {
         "price": 134990,
         "date": "2026-10-12T17:26:40Z"
+      },
+      {
+        "price": 129990,
+        "date": "2026-12-25T04:50:40Z"
       }
     ],
     "date": "2026-10-12"
@@ -640860,7 +640864,7 @@
   "101281994": {
     "id": "101281994",
     "title": "GCC Cadillac Escalade ESV Premium Luxury 2016",
-    "price": 74500,
+    "price": 70000,
     "make": "Cadillac",
     "model": "Escalade ESV",
     "year": "2016",
@@ -640875,6 +640879,10 @@
       {
         "price": 74500,
         "date": "2026-12-23T18:44:01Z"
+      },
+      {
+        "price": 70000,
+        "date": "2026-12-25T04:50:40Z"
       }
     ],
     "date": "2026-12-13"
