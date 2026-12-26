@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35240,
+  "total_tracked": 35241,
   "total_drops": 500,
-  "total_new": 35240,
+  "total_new": 35241,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7141,6 +7141,17 @@
       "first_seen": "2026-12-26"
     },
     {
+      "id": "18236241",
+      "title": "full golf course view | priced to sell | high floor",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/30/full-golf-course-view-priced-to-sell-hi-2-315625/",
+      "area": "The Views",
+      "category": "Apartment",
+      "size": "1913",
+      "bedrooms": "3",
+      "price": 5200000,
+      "first_seen": "2026-12-26"
+    },
+    {
       "id": "18347453",
       "title": "Brand New | 6 Bed | Corner Plot",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/24/brand-new-6-bed-corner-plot-2-104224/",
@@ -12495,17 +12506,6 @@
       "size": "1356",
       "bedrooms": "3",
       "price": 2699999,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "17993270",
-      "title": "Burj View | Lowest Price | Investor Deal",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/9/11/burj-view-lowest-price-investor-deal-2-563007/",
-      "area": "Business Bay",
-      "category": "Apartment",
-      "size": "465",
-      "bedrooms": "0",
-      "price": 1019000,
       "first_seen": "2026-12-20"
     }
   ],
