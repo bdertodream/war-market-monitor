@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35228,
+  "total_tracked": 35230,
   "total_drops": 500,
-  "total_new": 35228,
+  "total_new": 35230,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,28 @@
   ],
   "new_listings": [
     {
+      "id": "18350774",
+      "title": "Great Value l Prime location l Standalone",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/24/great-value-l-prime-location-l-standalo-2-232147/",
+      "area": "Dubai South",
+      "category": "Villa",
+      "size": "3030",
+      "bedrooms": "3",
+      "price": 4000000,
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "18149067",
+      "title": "Immaculate | Huge Layout | Vacant on Transfer",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/13/immaculate-huge-layout-vacant-on-transf-2-113183/",
+      "area": "Downtown Dubai",
+      "category": "Apartment",
+      "size": "1092",
+      "bedrooms": "1",
+      "price": 2425000,
+      "first_seen": "2026-12-26"
+    },
+    {
       "id": "18347453",
       "title": "Brand New | 6 Bed | Corner Plot",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/24/brand-new-6-bed-corner-plot-2-104224/",
@@ -12485,30 +12507,8 @@
       "bedrooms": "3",
       "price": 3800000,
       "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18419083",
-      "title": "PREMIUM | SEAFRONT | EXCLUSIVE",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/10/premium-seafront-exclusive-2-225171/",
-      "area": "Palm Jebel Ali",
-      "category": "Villa",
-      "size": "7570",
-      "bedrooms": "5",
-      "price": 18900000,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18311692",
-      "title": "Meticulously Renovated | Extended | Greenbelt Views",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/16/meticulously-renovated-extended-greenbe-2-235263/",
-      "area": "Arabian Ranches 3",
-      "category": "Villa",
-      "size": "4400",
-      "bedrooms": "4",
-      "price": 10500000,
-      "first_seen": "2026-12-20"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-25"
+  "last_updated": "2026-12-26"
 }
