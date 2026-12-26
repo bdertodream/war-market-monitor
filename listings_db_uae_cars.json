@@ -639874,7 +639874,7 @@
   "101323714": {
     "id": "101323714",
     "title": "GMC Yukon XL SLE YEAR 2017  GCC SPECS  FAMILY USED  CAR IS IN GOOD CONDITION",
-    "price": 46500,
+    "price": 42500,
     "make": "GMC",
     "model": "Yukon XL",
     "year": "2017",
@@ -639889,6 +639889,10 @@
       {
         "price": 46500,
         "date": "2026-12-17T14:54:29Z"
+      },
+      {
+        "price": 42500,
+        "date": "2026-12-26T14:43:05Z"
       }
     ],
     "date": "2026-12-17"
@@ -641730,5 +641734,49 @@
       }
     ],
     "date": "2026-12-25"
+  },
+  "101420214": {
+    "id": "101420214",
+    "title": "2023 Cadillac Escalade ESV Platinum | American Specs | Luxury Full-Size SUV",
+    "price": 149995,
+    "make": "Cadillac",
+    "model": "Escalade ESV",
+    "year": "2023",
+    "kilometers": "90000",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Culture Village (Jaddaf Waterfront)",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/26/2023-cadillac-escalade-esv-platinum-americ-2-908---d7ad98b98c8d45df87faed1e972273ba/",
+    "first_seen": "2026-12-26T14:43:05Z",
+    "prices": [
+      {
+        "price": 149995,
+        "date": "2026-12-26T14:43:05Z"
+      }
+    ],
+    "date": "2026-12-26"
+  },
+  "101417649": {
+    "id": "101417649",
+    "title": "2013 GMC Sierra 1500 Denali | GCC Specs",
+    "price": 29000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2013",
+    "kilometers": "170000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Mamzar",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/26/2013-gmc-sierra-1500-denali-gcc-specs-2-142---c32aba8bfda646b980d7f686adeec3de/",
+    "first_seen": "2026-12-26T14:43:05Z",
+    "prices": [
+      {
+        "price": 29000,
+        "date": "2026-12-26T14:43:05Z"
+      }
+    ],
+    "date": "2026-12-26"
   }
 }

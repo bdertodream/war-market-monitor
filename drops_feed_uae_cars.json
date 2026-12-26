@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26876,
-  "total_drops": 500,
-  "total_new": 26876,
-  "last_updated": "2026-12-26T04:47:13Z",
+  "total_tracked": 26878,
+  "total_drops": 501,
+  "total_new": 26878,
+  "last_updated": "2026-12-26T14:43:05Z",
   "drops": [
-    {
-      "id": "16895619",
-      "title": "2025 Audi Q2",
-      "old_price": 122999,
-      "new_price": 112999,
-      "drop_pct": 8.1,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/q2/2026/07/02/2025-audi-q2-2-180---c1fb6257eedf4d239f5a31e6fc475121/",
-      "category": "Used Cars",
-      "make": "Audi",
-      "model": "Q2",
-      "year": "2025",
-      "mileage": "23850",
-      "date": "2026-10-04T04:34:51Z"
-    },
     {
       "id": "100439933",
       "title": "Range Rover Velar R Dynamic in excellent condition, used by a lady.",
@@ -7003,9 +6989,47 @@
       "year": "2017",
       "mileage": "171000",
       "date": "2026-12-25T15:30:12Z"
+    },
+    {
+      "id": "101323714",
+      "title": "GMC Yukon XL SLE YEAR 2017  GCC SPECS  FAMILY USED  CAR IS IN GOOD CONDITION",
+      "old_price": 46500,
+      "new_price": 42500,
+      "drop_pct": 8.6,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/12/17/gmc-yukon-xl-sle-year-2017-gcc-specs-famil-2-344---b1d1a13e20d74f569d28e6c3d137613d/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Yukon XL",
+      "year": "2017",
+      "mileage": "183000",
+      "date": "2026-12-26T14:43:05Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101420214",
+      "title": "2023 Cadillac Escalade ESV Platinum | American Specs | Luxury Full-Size SUV",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/26/2023-cadillac-escalade-esv-platinum-americ-2-908---d7ad98b98c8d45df87faed1e972273ba/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "year": "2023",
+      "mileage": "90000",
+      "price": 149995,
+      "first_seen": "2026-12-26T14:43:05Z"
+    },
+    {
+      "id": "101417649",
+      "title": "2013 GMC Sierra 1500 Denali | GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/26/2013-gmc-sierra-1500-denali-gcc-specs-2-142---c32aba8bfda646b980d7f686adeec3de/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2013",
+      "mileage": "170000",
+      "price": 29000,
+      "first_seen": "2026-12-26T14:43:05Z"
+    },
     {
       "id": "101407944",
       "title": "2019 GMC Sierra 6.2L V8 GCC Full Service History from Agency - No Accidents",
@@ -8047,7 +8071,7 @@
       "model": "Yukon XL",
       "year": "2017",
       "mileage": "183000",
-      "price": 46500,
+      "price": 42500,
       "first_seen": "2026-12-17T14:54:29Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "1967",
       "mileage": "100000",
       "price": 55000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "16968917",
-      "title": "BRABUS 900 Rocket Edition - Mercedes-AMG G 63 | 2026 | Brand New | Japanese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-mercedes-amg-g-63/2026/09/07/brabus-900-rocket-edition-mercedes-amg-g-6-2-219---9f0eef68f24141f8bf535e36aef0d7a5/",
-      "category": "Used Cars",
-      "make": "BRABUS",
-      "model": "900 - Mercedes-AMG G 63",
-      "year": "2026",
-      "mileage": "1000",
-      "price": 1300000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100779085",
-      "title": "2019 BRABUS 900 Mercedes-AMG G 63 Rocket Edition GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/brabus/900-mercedes-amg-g-63/2026/10/30/2019-brabus-900-mercedes-amg-g-63-rocket-e-2-598---1f25f1c8b3084b7ca4ae5526e1287315/",
-      "category": "Used Cars",
-      "make": "BRABUS",
-      "model": "900 - Mercedes-AMG G 63",
-      "year": "2019",
-      "mileage": "117000",
-      "price": 590000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
