@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35241,
+  "total_tracked": 35247,
   "total_drops": 500,
-  "total_new": 35241,
+  "total_new": 35247,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,72 @@
   ],
   "new_listings": [
     {
+      "id": "18488142",
+      "title": "LUXURIOUS 2BEDROOM FLAT FOR SALE|HIGH ROI|READY TO MOVE IN|INVESTORS DEAL|IN DUBAI SOUTH",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/26/luxurious-2bedroom-flat-for-salehigh-ro-2-141703/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "1155",
+      "bedrooms": "2",
+      "price": 1199998,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "17912879",
+      "title": "Pool View |\u00a0Fully Fitted |\u00a0Investor Deal",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/8/25/pool-view-fully-fitted-investor-deal-2-288551/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Apartment",
+      "size": "771",
+      "bedrooms": "1",
+      "price": 1100000,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "18471934",
+      "title": "Hot Deal | Handover Next Month | High ROI",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/22/pool-view-studio-furnished-samana-waves-2-740945/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Apartment",
+      "size": "377",
+      "bedrooms": "0",
+      "price": 580000,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "18367657",
+      "title": "Genuine Resale | Burj Khalifa & Waterfront Views",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/28/genuine-resale-i-waterfront-living-luxu-2-171204/",
+      "area": "Dubai Design District (D3)",
+      "category": "Apartment",
+      "size": "823",
+      "bedrooms": "1",
+      "price": 1890000,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "9851063",
+      "title": "Grade A Office | Sheikh Zayed Road | Near DIFC | Direct Metro Access I Handover Q1 2027",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/26/grade-a-office-sheikh-zayed-road-near-d-2-210716/",
+      "area": "Sheikh Zayed Road",
+      "category": "Office",
+      "size": "2308",
+      "bedrooms": "",
+      "price": 4600000,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "9851059",
+      "title": "Sky-High Trophy Office | 360\u00b0 Sea & Skyline Views | Mins From DIFC I Direct Metro Access I HNI",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/26/sky-high-trophy-office-360-sea-skyline--2-103651/",
+      "area": "Sheikh Zayed Road",
+      "category": "Office",
+      "size": "3414",
+      "bedrooms": "",
+      "price": 34000000,
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "18350774",
       "title": "Great Value l Prime location l Standalone",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/24/great-value-l-prime-location-l-standalo-2-232147/",
@@ -12440,72 +12506,6 @@
       "size": "679",
       "bedrooms": "1",
       "price": 1099990,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18191226",
-      "title": "High Floor / Corner Unit / Skyline View / Tower 2",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/21/high-floor-corner-unit-downtown-skyline-2-118278/",
-      "area": "Za'abeel",
-      "category": "Apartment",
-      "size": "1425",
-      "bedrooms": "2",
-      "price": 4486888,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18166912",
-      "title": "High Floor | Iconic Views | Prime Tower",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/16/luxury-residence-iconic-views-exception-2-224958/",
-      "area": "Za'abeel",
-      "category": "Apartment",
-      "size": "762",
-      "bedrooms": "1",
-      "price": 2419963,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18213295",
-      "title": "Fully Upgraded with pool | Spacious | Corner Villa",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/26/fully-upgraded-with-pool-spacious-corne-2-260081/",
-      "area": "The Villa",
-      "category": "Villa",
-      "size": "6126",
-      "bedrooms": "6",
-      "price": 7800000,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18404737",
-      "title": "High Floor | Corner Unit | Prime Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/8/high-floor-corner-unit-prime-location-2-313026/",
-      "area": "Jumeirah Village Triangle (JVT)",
-      "category": "Apartment",
-      "size": "575",
-      "bedrooms": "1",
-      "price": 900000,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18399099",
-      "title": "Spacious 1br + Office | 1% Monthly Payment Plan",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/7/spacious-1br-office-1-monthly-payment-p-2-243597/",
-      "area": "Jumeirah Village Circle (JVC)",
-      "category": "Apartment",
-      "size": "763",
-      "bedrooms": "1",
-      "price": 1100000,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18147268",
-      "title": "Best Deal | Resale | Below Op | Payment Plan",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/10/13/best-deal-resale-below-op-payment-plan-2-118182/",
-      "area": "DAMAC Hills",
-      "category": "Townhouse",
-      "size": "1356",
-      "bedrooms": "3",
-      "price": 2699999,
       "first_seen": "2026-12-20"
     }
   ],

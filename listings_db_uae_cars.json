@@ -587050,7 +587050,7 @@
   "100530393": {
     "id": "100530393",
     "title": "Suzuki APV Van 2017 GCC Specs",
-    "price": 23500,
+    "price": 22500,
     "make": "Suzuki",
     "model": "APV Van",
     "year": "2017",
@@ -587059,12 +587059,16 @@
     "fuel_type": "Petrol",
     "area": "Al Qusais Industrial 5",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/suzuki/apvvan/2026/10/08/suzuki-apv-van-2017-gcc-specs-2-830---0c007a49d3f14eae893ac3431ee610f4/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/suzuki/apv/2026/10/08/suzuki-apv-van-2017-gcc-specs-2-470---0c007a49d3f14eae893ac3431ee610f4/",
     "first_seen": "2026-10-08T21:04:17Z",
     "prices": [
       {
         "price": 23500,
         "date": "2026-10-08T21:04:17Z"
+      },
+      {
+        "price": 22500,
+        "date": "2026-12-27T15:06:34Z"
       }
     ],
     "date": "2026-10-08"
@@ -637946,7 +637950,7 @@
   "101245757": {
     "id": "101245757",
     "title": "2025 GMC Sierra 1500 V8 in Great condition",
-    "price": 155000,
+    "price": 154000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2025",
@@ -637973,6 +637977,10 @@
       {
         "price": 155000,
         "date": "2026-12-18T14:43:36Z"
+      },
+      {
+        "price": 154000,
+        "date": "2026-12-27T15:06:34Z"
       }
     ],
     "date": "2026-12-10"
@@ -639248,7 +639256,7 @@
   "100992099": {
     "id": "100992099",
     "title": "GMC AT4 one door model 2021 GSS",
-    "price": 105000,
+    "price": 104000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2021",
@@ -639267,6 +639275,10 @@
       {
         "price": 105000,
         "date": "2026-12-23T11:12:43Z"
+      },
+      {
+        "price": 104000,
+        "date": "2026-12-27T15:06:34Z"
       }
     ],
     "date": "2026-12-15"
@@ -641775,6 +641787,50 @@
       {
         "price": 29000,
         "date": "2026-12-26T14:43:05Z"
+      }
+    ],
+    "date": "2026-12-26"
+  },
+  "101427121": {
+    "id": "101427121",
+    "title": "2013 Infiniti JX35 Base GCC Specs",
+    "price": 18000,
+    "make": "Infiniti",
+    "model": "JX35",
+    "year": "2013",
+    "kilometers": "300000",
+    "body_type": "Crossover",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz 4",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jx35/2026/12/27/2013-infiniti-jx35-base-gcc-specs-2-947---6b661add8bc748729d6b81682366b792/",
+    "first_seen": "2026-12-27T15:06:34Z",
+    "prices": [
+      {
+        "price": 18000,
+        "date": "2026-12-27T15:06:34Z"
+      }
+    ],
+    "date": "2026-12-27"
+  },
+  "101420043": {
+    "id": "101420043",
+    "title": "2006 GMC Sierra 2500 HD SLE - American Specs",
+    "price": 22000,
+    "make": "GMC",
+    "model": "Sierra 2500 HD",
+    "year": "2006",
+    "kilometers": "180000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-2500-hd/2026/12/26/2006-gmc-sierra-2500-hd-sle-american-specs-2-632---6a300aa35995428380ff1d28f39ee605/",
+    "first_seen": "2026-12-27T15:06:34Z",
+    "prices": [
+      {
+        "price": 22000,
+        "date": "2026-12-27T15:06:34Z"
       }
     ],
     "date": "2026-12-26"

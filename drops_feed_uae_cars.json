@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26878,
+  "total_tracked": 26880,
   "total_drops": 500,
-  "total_new": 26878,
-  "last_updated": "2026-12-27T04:34:29Z",
+  "total_new": 26880,
+  "last_updated": "2026-12-27T15:06:34Z",
   "drops": [
     {
       "id": "100439933",
@@ -7007,6 +7007,30 @@
   ],
   "new_listings": [
     {
+      "id": "101427121",
+      "title": "2013 Infiniti JX35 Base GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jx35/2026/12/27/2013-infiniti-jx35-base-gcc-specs-2-947---6b661add8bc748729d6b81682366b792/",
+      "category": "Used Cars",
+      "make": "Infiniti",
+      "model": "JX35",
+      "year": "2013",
+      "mileage": "300000",
+      "price": 18000,
+      "first_seen": "2026-12-27T15:06:34Z"
+    },
+    {
+      "id": "101420043",
+      "title": "2006 GMC Sierra 2500 HD SLE - American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-2500-hd/2026/12/26/2006-gmc-sierra-2500-hd-sle-american-specs-2-632---6a300aa35995428380ff1d28f39ee605/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 2500 HD",
+      "year": "2006",
+      "mileage": "180000",
+      "price": 22000,
+      "first_seen": "2026-12-27T15:06:34Z"
+    },
+    {
       "id": "101420214",
       "title": "2023 Cadillac Escalade ESV Platinum | American Specs | Luxury Full-Size SUV",
       "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/26/2023-cadillac-escalade-esv-platinum-americ-2-908---d7ad98b98c8d45df87faed1e972273ba/",
@@ -8359,7 +8383,7 @@
       "model": "Sierra 1500",
       "year": "2021",
       "mileage": "64000",
-      "price": 105000,
+      "price": 104000,
       "first_seen": "2026-12-16T09:08:05Z"
     },
     {
@@ -9055,7 +9079,7 @@
       "model": "Sierra 1500",
       "year": "2025",
       "mileage": "23678",
-      "price": 155000,
+      "price": 154000,
       "first_seen": "2026-12-10T19:16:53Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "2026",
       "mileage": "0",
       "price": 82000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100516114",
-      "title": "2026 MODEL KGM-SSANGYONG TORRES 1.5T A/T",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ssangyong/torres/2026/10/07/2026-model-kgm-ssangyong-torres-15t-at-2-904---e8cba7380edf4aac97d19f38064de7d4/",
-      "category": "Used Cars",
-      "make": "SsangYong",
-      "model": "Torres",
-      "year": "2026",
-      "mileage": "0",
-      "price": 77000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100766203",
-      "title": "1967 Pontiac Grand Prix coupe 6.6L",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/grand-prix/2026/10/29/1967-pontiac-grand-prix-coupe-66l-2-990---effd2229439c4757a1f0e3e2c2214f7e/",
-      "category": "Used Cars",
-      "make": "Pontiac",
-      "model": "Grand Prix",
-      "year": "1967",
-      "mileage": "100000",
-      "price": 55000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
