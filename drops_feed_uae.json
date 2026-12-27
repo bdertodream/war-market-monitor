@@ -7,20 +7,6 @@
   "biggest_drop_usd": 0,
   "drops": [
     {
-      "id": "17295835",
-      "title": "Penthouse |Marina Skyline |Pool | Vacant",
-      "old_price": 2490000,
-      "new_price": 2350000,
-      "drop_pct": 5.6,
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/penthouse/2026/4/7/spacious-penthouse-open-view-vacant-2-131209/",
-      "area": "Jumeirah Village Circle (JVC)",
-      "category": "Penthouse",
-      "size": "2041",
-      "bedrooms": "2",
-      "date": "2026-07-10",
-      "first_seen": "2026-06-16"
-    },
-    {
       "id": "9778332",
       "title": "High ROI I Prime Retail I Best Offer",
       "old_price": 4500000,
@@ -7005,6 +6991,20 @@
       "bedrooms": "2",
       "date": "2026-12-26",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "9822510",
+      "title": "Exclusive G+1 Residential Plot | GCC Buyers",
+      "old_price": 2000000,
+      "new_price": 1500000,
+      "drop_pct": 25.0,
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/11/exclusive-g1-residential-plot-gcc-buyer-2-117796/",
+      "area": "Deira",
+      "category": "Land",
+      "size": "1614",
+      "bedrooms": "",
+      "date": "2026-12-27",
+      "first_seen": "2026-06-23"
     }
   ],
   "new_listings": [
