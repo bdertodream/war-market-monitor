@@ -636266,7 +636266,7 @@
   "101039834": {
     "id": "101039834",
     "title": "2016 GMC Yukon XL Denali | GCC | Expat-Owned | 7 Seats | Well Maintained",
-    "price": 76000,
+    "price": 69000,
     "make": "GMC",
     "model": "Yukon XL",
     "year": "2016",
@@ -636275,7 +636275,7 @@
     "fuel_type": "Petrol",
     "area": "Umm Suqeim 2",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-denali-gcc-expat-owned-7-2-335---ba599749c317481cabaa73c5fbb9dd1d/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-gcc-specs-2-780---ba599749c317481cabaa73c5fbb9dd1d/",
     "first_seen": "2026-11-25T13:55:59Z",
     "prices": [
       {
@@ -636285,6 +636285,10 @@
       {
         "price": 76000,
         "date": "2026-11-30T14:57:01Z"
+      },
+      {
+        "price": 69000,
+        "date": "2026-12-28T04:58:41Z"
       }
     ],
     "date": "2026-11-21"
@@ -641834,5 +641838,27 @@
       }
     ],
     "date": "2026-12-26"
+  },
+  "101434341": {
+    "id": "101434341",
+    "title": "2024 GMC Sierra Denali GCC Specs - Excellent Condition",
+    "price": 261000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "60000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai Hills Estate",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/27/2024-gmc-sierra-denali-gcc-specs-excellent-2-111---0e77f853c8874a6eb61bb7537afbaee8/",
+    "first_seen": "2026-12-28T04:58:41Z",
+    "prices": [
+      {
+        "price": 261000,
+        "date": "2026-12-28T04:58:41Z"
+      }
+    ],
+    "date": "2026-12-27"
   }
 }

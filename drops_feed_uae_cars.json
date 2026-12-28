@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26880,
-  "total_drops": 500,
-  "total_new": 26880,
-  "last_updated": "2026-12-27T20:24:51Z",
+  "total_tracked": 26881,
+  "total_drops": 501,
+  "total_new": 26881,
+  "last_updated": "2026-12-28T04:58:41Z",
   "drops": [
-    {
-      "id": "100439933",
-      "title": "Range Rover Velar R Dynamic in excellent condition, used by a lady.",
-      "old_price": 78000,
-      "new_price": 72000,
-      "drop_pct": 7.7,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/land-rover/range-rover-velar/2026/10/01/range-rover-velar-r-dynamic-in-excellent-c-2-327---f0ec04a60f664a508131a42aef04a0cd/",
-      "category": "Used Cars",
-      "make": "Land Rover",
-      "model": "Range Rover Velar",
-      "year": "2018",
-      "mileage": "137000",
-      "date": "2026-10-04T13:44:21Z"
-    },
     {
       "id": "100404768",
       "title": "2019 Audi A5 40 TFSI S line GCC Specs",
@@ -7003,9 +6989,35 @@
       "year": "2017",
       "mileage": "183000",
       "date": "2026-12-26T14:43:05Z"
+    },
+    {
+      "id": "101039834",
+      "title": "2016 GMC Yukon XL Denali | GCC | Expat-Owned | 7 Seats | Well Maintained",
+      "old_price": 76000,
+      "new_price": 69000,
+      "drop_pct": 9.2,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-gcc-specs-2-780---ba599749c317481cabaa73c5fbb9dd1d/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Yukon XL",
+      "year": "2016",
+      "mileage": "130000",
+      "date": "2026-12-28T04:58:41Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101434341",
+      "title": "2024 GMC Sierra Denali GCC Specs - Excellent Condition",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/27/2024-gmc-sierra-denali-gcc-specs-excellent-2-111---0e77f853c8874a6eb61bb7537afbaee8/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2024",
+      "mileage": "60000",
+      "price": 261000,
+      "first_seen": "2026-12-28T04:58:41Z"
+    },
     {
       "id": "101427121",
       "title": "2013 Infiniti JX35 Base GCC Specs",
@@ -10369,13 +10381,13 @@
     {
       "id": "101039834",
       "title": "2016 GMC Yukon XL Denali | GCC | Expat-Owned | 7 Seats | Well Maintained",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-denali-gcc-expat-owned-7-2-335---ba599749c317481cabaa73c5fbb9dd1d/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/21/2016-gmc-yukon-xl-gcc-specs-2-780---ba599749c317481cabaa73c5fbb9dd1d/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Yukon XL",
       "year": "2016",
       "mileage": "130000",
-      "price": 76000,
+      "price": 69000,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12992,18 +13004,6 @@
       "year": "2026",
       "mileage": "0",
       "price": 92000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "16901699",
-      "title": "2026 MODEL KGM-SSANGYONG TORRES 1.5T",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ssangyong/torres/2026/07/08/2026-model-kgm-ssangyong-torres-15t-2-725---c4546a182a35472d9d3c49b502746f90/",
-      "category": "Used Cars",
-      "make": "SsangYong",
-      "model": "Torres",
-      "year": "2026",
-      "mileage": "0",
-      "price": 82000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]

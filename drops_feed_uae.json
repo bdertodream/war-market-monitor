@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35247,
+  "total_tracked": 35251,
   "total_drops": 500,
-  "total_new": 35247,
+  "total_new": 35251,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,50 @@
   ],
   "new_listings": [
     {
+      "id": "18335819",
+      "title": "Vastu l single row l best price l next to park",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/11/21/vastu-l-vot-l-single-row-l-next-to-park-2-785359/",
+      "area": "Al Furjan",
+      "category": "Townhouse",
+      "size": "2730",
+      "bedrooms": "3",
+      "price": 3460000,
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "18486784",
+      "title": "4+ maid l corner l modern l upgarded l family room",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/26/4-maid-l-corner-l-modern-l-upgarded-l-f-2-300490/",
+      "area": "Al Furjan",
+      "category": "Townhouse",
+      "size": "2558",
+      "bedrooms": "4",
+      "price": 3800000,
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "18350440",
+      "title": "Genuine Resale | Large Layout | BEST PRICE",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/24/genuine-resale-large-layout-best-price-2-714046/",
+      "area": "Dubai Islands",
+      "category": "Apartment",
+      "size": "1036",
+      "bedrooms": "1",
+      "price": 2250000,
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "9826152",
+      "title": "15,000 SQFT Plot | Villa Included | Prime Nad Shamma",
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/28/15000-sqft-plot-villa-included-prime-na-2-221143/",
+      "area": "Nad Shamma",
+      "category": "Land",
+      "size": "15000",
+      "bedrooms": "",
+      "price": 6000000,
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "18488142",
       "title": "LUXURIOUS 2BEDROOM FLAT FOR SALE|HIGH ROI|READY TO MOVE IN|INVESTORS DEAL|IN DUBAI SOUTH",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/26/luxurious-2bedroom-flat-for-salehigh-ro-2-141703/",
@@ -8116,7 +8160,7 @@
       "category": "Townhouse",
       "size": "3294",
       "bedrooms": "5",
-      "price": 3600000,
+      "price": 3550000,
       "first_seen": "2026-12-24"
     },
     {
@@ -12463,52 +12507,8 @@
       "bedrooms": "1",
       "price": 1990000,
       "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18399101",
-      "title": "Original Price | Corner Townhouse | Modern Living",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/7/corner-unit-op-dld-elegant-townhouse-2-306426/",
-      "area": "Dubai South",
-      "category": "Townhouse",
-      "size": "2708",
-      "bedrooms": "4",
-      "price": 3511888,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18266180",
-      "title": "Exclusive /Golf View/Reduced To Sell",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/5/exclusive-golf-viewreduced-to-sell-2-129201/",
-      "area": "Jumeirah Lakes Towers (JLT)",
-      "category": "Apartment",
-      "size": "395",
-      "bedrooms": "0",
-      "price": 525000,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "17024951",
-      "title": "Private Pool | OP | Handover Soon | High floor",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/2/2/private-pool-op-handover-soon-high-floo-2-139276/",
-      "area": "Jumeirah Village Circle (JVC)",
-      "category": "Apartment",
-      "size": "468",
-      "bedrooms": "0",
-      "price": 700000,
-      "first_seen": "2026-12-20"
-    },
-    {
-      "id": "18374107",
-      "title": "Affordable | Prime Location | Modern FInish",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/30/affordable-prime-location-modern-finish-2-168493/",
-      "area": "Mohammed Bin Rashid City (MBR City)",
-      "category": "Apartment",
-      "size": "679",
-      "bedrooms": "1",
-      "price": 1099990,
-      "first_seen": "2026-12-20"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }
