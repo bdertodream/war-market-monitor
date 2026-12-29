@@ -1,37 +1,9 @@
 {
-  "total_tracked": 26889,
-  "total_drops": 500,
-  "total_new": 26889,
-  "last_updated": "2026-12-29T02:47:10Z",
+  "total_tracked": 26897,
+  "total_drops": 502,
+  "total_new": 26897,
+  "last_updated": "2026-12-29T12:02:31Z",
   "drops": [
-    {
-      "id": "100447217",
-      "title": "Toyota FJ Cruiser GXR 2014 GCC Specs",
-      "old_price": 64000,
-      "new_price": 58000,
-      "drop_pct": 9.4,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/toyota/fj-cruiser/2026/10/01/toyota-fj-cruiser-gxr-2014-gcc-specs-2-717---f753d516a74b414198157d6546dc63f0/",
-      "category": "Used Cars",
-      "make": "Toyota",
-      "model": "FJ Cruiser",
-      "year": "2014",
-      "mileage": "215000",
-      "date": "2026-10-04T13:44:21Z"
-    },
-    {
-      "id": "100308366",
-      "title": "2022 Mitsubishi Attrage GLX GCC Specs for Sale",
-      "old_price": 22500,
-      "new_price": 20500,
-      "drop_pct": 8.9,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/attrage/2026/09/20/2022-mitsubishi-attrage-glx-gcc-specs-for--2-510---a1c0a10571ac4e3e8b924d0ff09b0303/",
-      "category": "Used Cars",
-      "make": "Mitsubishi",
-      "model": "Attrage",
-      "year": "2022",
-      "mileage": "80000",
-      "date": "2026-10-04T13:44:21Z"
-    },
     {
       "id": "16257824",
       "title": "BEST BMW X6 || TOP RANGE || WELL MAINTAINED I| FREE ACCIDENTS |I GCC",
@@ -7003,9 +6975,133 @@
       "year": "2023",
       "mileage": "81761",
       "date": "2026-12-28T18:38:18Z"
+    },
+    {
+      "id": "100764078",
+      "title": "JX35  full options GCC not negotiable \u0641\u0644 \u0627\u0648\u0628\u0634\u0646 \u0627\u0644\u0633\u0639\u0631 \u0646\u0647\u0627\u0626\u064a \u0644\u0644\u062c\u0627\u062f\u064a\u0646",
+      "old_price": 24000,
+      "new_price": 22000,
+      "drop_pct": 8.3,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jx35/2026/10/29/jx35-full-options-gcc-not-negotiable-2-266---51d036a2fa954db98328bf2e52882620/",
+      "category": "Used Cars",
+      "make": "Infiniti",
+      "model": "JX35",
+      "year": "2013",
+      "mileage": "200000",
+      "date": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "16821198",
+      "title": "1960 Cadillac Coupe DeVille Air Suspension Excellent Condition",
+      "old_price": 320000,
+      "new_price": 250000,
+      "drop_pct": 21.9,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/deville/2026/04/29/1960-cadillac-coupe-deville-air-suspension-2-944---ade433b3a294409ba61260df39c767b4/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "DeVille",
+      "year": "1960",
+      "mileage": "75000",
+      "date": "2026-12-29T12:02:31Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101350197",
+      "title": "2013 Infiniti JX-Series Luxury - American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jx35/2026/12/20/2013-infiniti-jx-series-luxury-american-sp-2-247---d6f7157dd9c74fb3bb7cf7962fa3fff1/",
+      "category": "Used Cars",
+      "make": "Infiniti",
+      "model": "JX35",
+      "year": "2013",
+      "mileage": "198000",
+      "price": 16500,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101114112",
+      "title": "2013 Infiniti JX-Series Luxury GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jx35/2026/11/28/2013-infiniti-jx-series-luxury-gcc-specs-2-290---27796bec3dcf4ea0b84db0a9092fe383/",
+      "category": "Used Cars",
+      "make": "Infiniti",
+      "model": "JX35",
+      "year": "2013",
+      "mileage": "190000",
+      "price": 27500,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "100972084",
+      "title": "2013 Infiniti JX-Series Luxury GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/jx35/2026/11/15/2013-infiniti-jx-series-luxury-gcc-specs-2-737---2ee494b0301e45559d2d6a94bbbe18da/",
+      "category": "Used Cars",
+      "make": "Infiniti",
+      "model": "JX35",
+      "year": "2013",
+      "mileage": "239000",
+      "price": 16000,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101449800",
+      "title": "BUY NOW, PAY IN 90 DAYS | THE BLACKLINE STANDARD | 2030 Agency Warranty + Service Contract, GCC",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/12/29/buy-now-pay-in-90-days-the-blackline-stand-2-892---ea3bb220ce4941da9e7c1370a49ca4a2/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "year": "2024",
+      "mileage": "8750",
+      "price": 359000,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101449243",
+      "title": "Brand New 2027 iCAUR V25",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v25/2026/12/29/brand-new-2027-icaur-v25-2-171---0115c8a56e504b71a3c679a5f17f9378/",
+      "category": "Used Cars",
+      "make": "iCAUR",
+      "model": "V25",
+      "year": "2027",
+      "mileage": "0",
+      "price": 115400,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101447584",
+      "title": "FERRARI | 296 SPECIALE | 2026MY | HIGHER SPECS CARBON FIBER INSIDE OUTSIDE",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/ferrari/296-speciale/2026/12/29/ferrari-296-speciale-2026my-higher-specs-c-2-717---01cc4e5cb2854881a7f9eacd7ff89106/",
+      "category": "Used Cars",
+      "make": "Ferrari",
+      "model": "296 Speciale",
+      "year": "2026",
+      "mileage": "0",
+      "price": 2235000,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101449392",
+      "title": "Rolls-Royce Ghost 2026 | Certified Pre-Owned",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/ghost-series-ii/2026/12/29/rolls-royce-ghost-2026-certified-pre-owned-2-724---4466ed015cd04853b5446e3bbae1f213/",
+      "category": "Used Cars",
+      "make": "Rolls-Royce",
+      "model": "Ghost Series II",
+      "year": "2026",
+      "mileage": "3770",
+      "price": 1550000,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101450861",
+      "title": "AED 2,498/month | Sierra AT4 Single Cabin | Full GMC Service History | GCC Specs | REF#G84810",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/29/aed-2498month-sierra-at4-single-cabin-full-2-721---582a023401d94749b7bb6b90947e967d/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2023",
+      "mileage": "18809",
+      "price": 159500,
+      "first_seen": "2026-12-29T12:02:31Z"
+    },
     {
       "id": "101419329",
       "title": "2010 Infiniti FX35 Standard - American Specs",
@@ -7771,7 +7867,7 @@
       "model": "DeVille",
       "year": "1960",
       "mileage": "75000",
-      "price": 320000,
+      "price": 250000,
       "first_seen": "2026-12-23T11:12:43Z"
     },
     {
@@ -9169,13 +9265,13 @@
     {
       "id": "101248393",
       "title": "2009 Rolls-Royce Phantom Drophead GCC DONE ONLY 51,000KM",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/10/2009-rolls-royce-phantom-drophead-gcc-done-2-264---b838a6a852cb4b508cdf762964e8670b/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/rolls-royce/phantom-drophead-coupe/2026/12/10/2009-rolls-royce-phantom-drophead-gcc-done-2-333---b838a6a852cb4b508cdf762964e8670b/",
       "category": "Used Cars",
       "make": "Rolls-Royce",
       "model": "Phantom Drophead Coupe",
       "year": "2009",
       "mileage": "51000",
-      "price": 890000,
+      "price": 885000,
       "first_seen": "2026-12-10T19:16:53Z"
     },
     {
@@ -9187,7 +9283,7 @@
       "model": "Sierra 1500",
       "year": "2025",
       "mileage": "23678",
-      "price": 154000,
+      "price": 148000,
       "first_seen": "2026-12-10T19:16:53Z"
     },
     {
@@ -10465,13 +10561,13 @@
     {
       "id": "101059141",
       "title": "AED 2,930 monthly | 0% Down-Payment | Agency Warranty | Service Contract",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/23/aed-2930-monthly-0-down-payment-agency-war-2-540---3282d2310e414abab7bc05b9eee1e667/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/yukon-xl/2026/11/23/aed-2930-monthly-0-down-payment-agency-war-2-353---3282d2310e414abab7bc05b9eee1e667/",
       "category": "Used Cars",
       "make": "GMC",
       "model": "Yukon XL",
       "year": "2022",
       "mileage": "73793",
-      "price": 184750,
+      "price": 179750,
       "first_seen": "2026-11-25T13:55:59Z"
     },
     {
@@ -12908,102 +13004,6 @@
       "year": "2025",
       "mileage": "410",
       "price": 75000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100708441",
-      "title": "Changan Hunter K50 Knight 2025 | used | Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/changan/hunter/2026/10/24/changan-hunter-k50-knight-2025-used-chines-2-502---a58a5ffbf49541319c4d396a1726da7e/",
-      "category": "Used Cars",
-      "make": "Changan",
-      "model": "Hunter",
-      "year": "2025",
-      "mileage": "26000",
-      "price": 68000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100298757",
-      "title": "AION i60 Advanced 2026 Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/aion/i60/2026/09/19/aion-i60-advanced-2026-chinese-specs-2-886---f9161b724f1d4ba7916c204b7b0db453/",
-      "category": "Used Cars",
-      "make": "AION",
-      "model": "i60",
-      "year": "2026",
-      "mileage": "0",
-      "price": 84999,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100298702",
-      "title": "2026 AION i60 Advanced Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/aion/i60/2026/09/19/2026-aion-i60-advanced-chinese-specs-2-728---7bcb895c79504d0e8cfc0f7ab9bf3b57/",
-      "category": "Used Cars",
-      "make": "AION",
-      "model": "i60",
-      "year": "2026",
-      "mileage": "0",
-      "price": 84999,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100539673",
-      "title": "Changan Nevo Q07 2025 Premium Brand New",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/changan/nevo-q07/2026/10/09/changan-nevo-q07-2025-premium-brand-new-2-615---deb83274895841d3b63d34a20820137f/",
-      "category": "Used Cars",
-      "make": "Changan",
-      "model": "Nevo Q07",
-      "year": "2025",
-      "mileage": "0",
-      "price": 99000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100693725",
-      "title": "2025 Ford Bronco Sport Badlands | Canadian Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/10/23/2025-ford-bronco-sport-badlands-canadian-s-2-894---a5db0a8dccc6466b818808b7035e5401/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "year": "2025",
-      "mileage": "11000",
-      "price": 66000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100687824",
-      "title": "Ford Bronco Sport Big Bend 2023 Canadian Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/10/22/ford-bronco-sport-big-bend-2023-canadian-s-2-211---56a21e2c87d6488f90b6b9b347327ec6/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "year": "2023",
-      "mileage": "22800",
-      "price": 78000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100678198",
-      "title": "2024 Ford Bronco Sport Big Bend - American Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/ford/bronco-sport/2026/10/21/2024-ford-bronco-sport-big-bend-american-s-2-508---3dae5aa3b9dc4084909b5c415986c1f3/",
-      "category": "Used Cars",
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "year": "2024",
-      "mileage": "69800",
-      "price": 54000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100707680",
-      "title": "AED 813 EMi at 0% DP | Citroen C5 Aircross ( 2023 Model ) in Blue Color GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c5-aircross/2026/10/24/aed-813-emi-at-0-dp-citroen-c5-aircross-20-2-294---94955bf5d6ba4ea08875f41ea4128f5b/",
-      "category": "Used Cars",
-      "make": "Citroen",
-      "model": "C5 Aircross",
-      "year": "2023",
-      "mileage": "77000",
-      "price": 41000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
