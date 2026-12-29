@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26897,
-  "total_drops": 502,
-  "total_new": 26897,
-  "last_updated": "2026-12-29T12:02:31Z",
+  "total_tracked": 26898,
+  "total_drops": 501,
+  "total_new": 26898,
+  "last_updated": "2026-12-29T22:01:56Z",
   "drops": [
-    {
-      "id": "16257824",
-      "title": "BEST BMW X6 || TOP RANGE || WELL MAINTAINED I| FREE ACCIDENTS |I GCC",
-      "old_price": 99000,
-      "new_price": 89000,
-      "drop_pct": 10.1,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/bmw/x6/2025/01/29/best-bmw-x6-top-range-well-maintained-i-fr-2-252---8bb381981e3b4823a89900989865e476/",
-      "category": "Used Cars",
-      "make": "BMW",
-      "model": "X6",
-      "year": "2018",
-      "mileage": "99000",
-      "date": "2026-10-04T13:44:21Z"
-    },
     {
       "id": "16911082",
       "title": "Infiniti QX50 Luxury 2017 | GCC Specs",
@@ -7003,9 +6989,35 @@
       "year": "1960",
       "mileage": "75000",
       "date": "2026-12-29T12:02:31Z"
+    },
+    {
+      "id": "101358929",
+      "title": "2021 GMC Sierra 1500 AT4 GCC Specs",
+      "old_price": 90000,
+      "new_price": 80000,
+      "drop_pct": 11.1,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/20/2021-gmc-sierra-1500-at4-gcc-specs-2-445---b28209b69c0947ef844f023ea15b307f/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "165000",
+      "date": "2026-12-29T22:01:56Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101452383",
+      "title": "GMC Sierra 1500 Elevation 2021 American Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/29/gmc-sierra-1500-elevation-2021-american-sp-2-240---69c9a9846f9945af82bcbd12847acbdd/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "136000",
+      "price": 75000,
+      "first_seen": "2026-12-29T22:01:56Z"
+    },
     {
       "id": "101350197",
       "title": "2013 Infiniti JX-Series Luxury - American Specs",
@@ -7452,14 +7464,14 @@
     },
     {
       "id": "100994596",
-      "title": "AED 8,282 / 60 months | 0% DP | 2025 Cadillac Escalade ESV 600 / Cadillac Warranty",
+      "title": "AED 8,532 / 60 months | 0% DP | 2025 Cadillac Escalade ESV 600 / Cadillac Warranty",
       "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-esv/2026/11/17/aed-8728-60-months-0-dp-2025-cadillac-esca-2-955---5fae7e78b12e417c81b8db12d4426525/",
       "category": "Used Cars",
       "make": "Cadillac",
       "model": "Escalade ESV",
       "year": "2025",
       "mileage": "55900",
-      "price": 435000,
+      "price": 429000,
       "first_seen": "2026-12-23T18:44:01Z"
     },
     {
@@ -8083,7 +8095,7 @@
       "model": "Sierra 1500",
       "year": "2021",
       "mileage": "165000",
-      "price": 90000,
+      "price": 80000,
       "first_seen": "2026-12-20T23:07:01Z"
     },
     {
@@ -12991,18 +13003,6 @@
       "model": "N65",
       "year": "2025",
       "mileage": "300",
-      "price": 75000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100298105",
-      "title": "2025 JAC N65 N Series Utility Truck",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/jac/n65/2026/09/19/2025-jac-n65-n-series-utility-truck-2-874---6ef1536959a54f9e9cfc29ab57f95359/",
-      "category": "Used Cars",
-      "make": "JAC",
-      "model": "N65",
-      "year": "2025",
-      "mileage": "410",
       "price": 75000,
       "first_seen": "2026-10-30T14:52:27Z"
     }

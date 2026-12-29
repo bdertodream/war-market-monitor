@@ -640298,7 +640298,7 @@
   "101358929": {
     "id": "101358929",
     "title": "2021 GMC Sierra 1500 AT4 GCC Specs",
-    "price": 90000,
+    "price": 80000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2021",
@@ -640313,6 +640313,10 @@
       {
         "price": 90000,
         "date": "2026-12-20T23:07:01Z"
+      },
+      {
+        "price": 80000,
+        "date": "2026-12-29T22:01:56Z"
       }
     ],
     "date": "2026-12-20"
@@ -641119,8 +641123,8 @@
   },
   "100994596": {
     "id": "100994596",
-    "title": "AED 8,282 / 60 months | 0% DP | 2025 Cadillac Escalade ESV 600 / Cadillac Warranty",
-    "price": 435000,
+    "title": "AED 8,532 / 60 months | 0% DP | 2025 Cadillac Escalade ESV 600 / Cadillac Warranty",
+    "price": 429000,
     "make": "Cadillac",
     "model": "Escalade ESV",
     "year": "2025",
@@ -641135,6 +641139,10 @@
       {
         "price": 435000,
         "date": "2026-12-23T18:44:01Z"
+      },
+      {
+        "price": 429000,
+        "date": "2026-12-29T22:01:56Z"
       }
     ],
     "date": "2026-12-17"
@@ -642257,6 +642265,28 @@
       {
         "price": 159500,
         "date": "2026-12-29T12:02:31Z"
+      }
+    ],
+    "date": "2026-12-29"
+  },
+  "101452383": {
+    "id": "101452383",
+    "title": "GMC Sierra 1500 Elevation 2021 American Specs",
+    "price": 75000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "136000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Mirdif Hills",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/29/gmc-sierra-1500-elevation-2021-american-sp-2-240---69c9a9846f9945af82bcbd12847acbdd/",
+    "first_seen": "2026-12-29T22:01:56Z",
+    "prices": [
+      {
+        "price": 75000,
+        "date": "2026-12-29T22:01:56Z"
       }
     ],
     "date": "2026-12-29"
