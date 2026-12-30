@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35537,
+  "total_tracked": 35549,
   "total_drops": 500,
-  "total_new": 35537,
+  "total_new": 35549,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7889,6 +7889,138 @@
       "first_seen": "2026-12-30"
     },
     {
+      "id": "18353450",
+      "title": "80/20 Payment Plan | 10% Booking | No Commission",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/25/8020-payment-plan-10-booking-no-commiss-2-172026/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "1778",
+      "bedrooms": "3",
+      "price": 3434888,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18316100",
+      "title": "Golf Course View| No Commission | Prime Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/17/golf-course-view-no-commission-prime-lo-2-201661/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "1397",
+      "bedrooms": "2",
+      "price": 2595888,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18312413",
+      "title": "Park Facing | Upgraded Mazaya C1 | Pool & Garden",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/16/park-facing-upgraded-mazaya-c1-pool-gar-2-499128/",
+      "area": "The Villa",
+      "category": "Villa",
+      "size": "5980",
+      "bedrooms": "5",
+      "price": 10799999,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18237030",
+      "title": "Handover Soon | Genuine | Community Expert",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/30/handover-soon-motivated-community-exper-2-201219/",
+      "area": "The Oasis by Emaar",
+      "category": "Villa",
+      "size": "6274",
+      "bedrooms": "4",
+      "price": 9950000,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18191618",
+      "title": "Rented | Investor Deal | Prime Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/21/rented-investor-deal-prime-location-2-134593/",
+      "area": "Jumeirah Village Triangle (JVT)",
+      "category": "Apartment",
+      "size": "459",
+      "bedrooms": "0",
+      "price": 520000,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18199744",
+      "title": "Lagoon View | Genuine Resale | Handover Soon",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/23/lagoon-view-genuine-resale-handover-soo-2-101420/",
+      "area": "The Oasis by Emaar",
+      "category": "Villa",
+      "size": "5843",
+      "bedrooms": "4",
+      "price": 11200000,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "17701917",
+      "title": "Modern 3Br | Golf Course Living | Payment Plan",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/7/9/modern-3br-golf-course-living-payment-p-2-260607/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "1739",
+      "bedrooms": "3",
+      "price": 3342888,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "17886316",
+      "title": "More Than 40% Discount | Full Burj Khalifa View | Branded Living | 30/70 PP",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/8/19/more-than-40-discount-full-burj-khalifa-2-131243/",
+      "area": "Downtown Dubai",
+      "category": "Apartment",
+      "size": "1836",
+      "bedrooms": "2",
+      "price": 7199999,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18499244",
+      "title": "Marbella-Style Luxury Villa | Huge Plot | Vacant",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/29/marbella-style-luxury-villa-huge-plot-v-2-139924/",
+      "area": "The Villa",
+      "category": "Villa",
+      "size": "13771",
+      "bedrooms": "5",
+      "price": 14500000,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "17108508",
+      "title": "Stunning Custom-Built | Fully Upgraded with Pool",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/2/20/stunning-custom-built-fully-upgraded-wi-2-223386/",
+      "area": "The Villa",
+      "category": "Villa",
+      "size": "6169",
+      "bedrooms": "5",
+      "price": 12500000,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18471463",
+      "title": "Cordoba | 4 plus study | Good size plot | vacant",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/22/cordoba-4-plus-study-good-size-plot-vac-2-303678/",
+      "area": "The Villa",
+      "category": "Villa",
+      "size": "4700",
+      "bedrooms": "4",
+      "price": 7250000,
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "18505020",
+      "title": "Fully Renovated 6BR Villa| Maid, Pool & Big Garden",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/30/fully-renovated-6br-villa-maid-pool-big-2-104037/",
+      "area": "The Villa",
+      "category": "Villa",
+      "size": "5980",
+      "bedrooms": "6",
+      "price": 16999990,
+      "first_seen": "2026-12-30"
+    },
+    {
       "id": "18331080",
       "title": "Luxury 3BR + Maid | Full Sea View | Spacious",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/19/luxury-3br-maid-full-sea-view-spacious-2-100024/",
@@ -12374,138 +12506,6 @@
       "size": "386",
       "bedrooms": "0",
       "price": 572000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18436910",
-      "title": "DISTRESS DEAL! ICOICONIC TOWER | HIGH-ROI EXCLUSIVE PRICE! ASK NOW FOR THE P.P!",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/14/distress-deal-icoiconic-tower-high-roi--2-680567/",
-      "area": "Downtown Jebel Ali",
-      "category": "Apartment",
-      "size": "584",
-      "bedrooms": "1",
-      "price": 830000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "9850444",
-      "title": "DISTRESS DEAL | 40% POST-HANDOVER | JUST 1 MIN WALK TO METRO | ASK FOR CASH OFFER",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/21/distress-deal-40-post-handover-just-1-m-2-308108/",
-      "area": "Downtown Jebel Ali",
-      "category": "Shop",
-      "size": "1247",
-      "bedrooms": "",
-      "price": 3564000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "9850449",
-      "title": "Premium Office & Retail | Flexible Payment Plan | Exclusive Opportunity",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/21/premium-office-retail-flexible-payment--2-109703/",
-      "area": "Majan",
-      "category": "Office",
-      "size": "738",
-      "bedrooms": "",
-      "price": 1455436,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "9824860",
-      "title": "Prime Residential Land| Sale| Saih Shuhaib 1| G+1",
-      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/21/prime-residential-land-sale-saih-shuhai-2-304783/",
-      "area": "Jebel Ali",
-      "category": "Land",
-      "size": "9999",
-      "bedrooms": "",
-      "price": 4000000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18412704",
-      "title": "Golf View l Fully Upgraded l Exclusive",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/9/golf-view-l-fully-upgraded-l-largest-la-2-326399/",
-      "area": "Dubai Hills Estate",
-      "category": "Villa",
-      "size": "13211",
-      "bedrooms": "7",
-      "price": 54500000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18284201",
-      "title": "Mushrif Park View | Payment Plan | Duplex Type",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/10/mushrif-park-view-payment-plan-duplex-t-2-207737/",
-      "area": "Mirdif",
-      "category": "Apartment",
-      "size": "2816",
-      "bedrooms": "3",
-      "price": 3300000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18381118",
-      "title": "4% DLD Waiver | Ready Soon | Near Sea & Mall | High Capital Appreciation",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/1/4-dld-waiver-ready-soon-near-sea-mall-h-2-160909/",
-      "area": "Dubai Islands",
-      "category": "Apartment",
-      "size": "1602",
-      "bedrooms": "2",
-      "price": 2390000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18447141",
-      "title": "Luxury Beachfront Living | Direct Beach Access | SHIONE by BEYOND",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/16/luxury-beachfront-living-direct-beach-a-2-106419/",
-      "area": "Dubai Islands",
-      "category": "Apartment",
-      "size": "735",
-      "bedrooms": "1",
-      "price": 2499999,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18366665",
-      "title": "Exclusive 3BR | Family Oriented | Stunning Creek & Park Views | Silva",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/27/exclusive-3br-family-oriented-stunning--2-628146/",
-      "area": "Dubai Creek Harbour",
-      "category": "Apartment",
-      "size": "1835",
-      "bedrooms": "3",
-      "price": 3399999,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18434112",
-      "title": "Single Row | Near Golden Beach | Multiple Options",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/14/single-row-multiple-options-park-pool-v-2-241333/",
-      "area": "The Valley by Emaar",
-      "category": "Townhouse",
-      "size": "2124",
-      "bedrooms": "3",
-      "price": 2700000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18412306",
-      "title": "Elegant 2-Bedroom | Urbana 3 | Prime Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/9/elegant-2-bedroom-urbana-3-prime-locati-2-337496/",
-      "area": "Dubai South",
-      "category": "Apartment",
-      "size": "1157",
-      "bedrooms": "2",
-      "price": 1420000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18432157",
-      "title": "Multiple Options | Burj Khalifa View | High ROI",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/14/multiple-options-burj-khalifa-view-high-2-307852/",
-      "area": "Business Bay",
-      "category": "Apartment",
-      "size": "478",
-      "bedrooms": "1",
-      "price": 1225200,
       "first_seen": "2026-12-22"
     }
   ],
