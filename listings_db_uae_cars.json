@@ -637162,7 +637162,7 @@
   "101144209": {
     "id": "101144209",
     "title": "1984 Pontiac Fiero Classic Mid-Engine",
-    "price": 10000,
+    "price": 9000,
     "make": "Pontiac",
     "model": "Fiero",
     "year": "1984",
@@ -637197,6 +637197,10 @@
       {
         "price": 10000,
         "date": "2026-12-23T11:12:43Z"
+      },
+      {
+        "price": 9000,
+        "date": "2026-12-30T05:09:00Z"
       }
     ],
     "date": "2026-12-01"

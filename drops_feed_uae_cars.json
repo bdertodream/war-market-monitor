@@ -2,22 +2,8 @@
   "total_tracked": 26898,
   "total_drops": 501,
   "total_new": 26898,
-  "last_updated": "2026-12-29T22:01:56Z",
+  "last_updated": "2026-12-30T05:09:00Z",
   "drops": [
-    {
-      "id": "16911082",
-      "title": "Infiniti QX50 Luxury 2017 | GCC Specs",
-      "old_price": 25000,
-      "new_price": 20000,
-      "drop_pct": 20.0,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/qx50/2026/07/16/infiniti-qx50-luxury-2017-gcc-specs-2-268---b51989bf3af64549a160f5b883b8f8c8/",
-      "category": "Used Cars",
-      "make": "Infiniti",
-      "model": "QX50",
-      "year": "2017",
-      "mileage": "200000",
-      "date": "2026-10-04T13:44:21Z"
-    },
     {
       "id": "100410437",
       "title": "Audi TT 2.0 TFSI S-Line Quattro GCC Specs - Carplay",
@@ -7003,6 +6989,20 @@
       "year": "2021",
       "mileage": "165000",
       "date": "2026-12-29T22:01:56Z"
+    },
+    {
+      "id": "101144209",
+      "title": "1984 Pontiac Fiero Classic Mid-Engine",
+      "old_price": 10000,
+      "new_price": 9000,
+      "drop_pct": 10.0,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/pontiac/fiero/2026/12/01/1984-pontiac-fiero-classic-mid-engine-coup-2-644---0c1d36d4b1444a619c4736579966938c/",
+      "category": "Used Cars",
+      "make": "Pontiac",
+      "model": "Fiero",
+      "year": "1984",
+      "mileage": "70000",
+      "date": "2026-12-30T05:09:00Z"
     }
   ],
   "new_listings": [
@@ -9655,7 +9655,7 @@
       "model": "Fiero",
       "year": "1984",
       "mileage": "70000",
-      "price": 10000,
+      "price": 9000,
       "first_seen": "2026-12-02T05:26:45Z"
     },
     {
