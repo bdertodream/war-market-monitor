@@ -642294,5 +642294,115 @@
       }
     ],
     "date": "2026-12-29"
+  },
+  "101463784": {
+    "id": "101463784",
+    "title": "2026 XPeng L03 Standard Range (Chinese Specs)",
+    "price": 105000,
+    "make": "XPeng",
+    "model": "L03",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Sedan",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Al Awir",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2026/12/30/2026-xpeng-l03-standard-range-chinese-spec-2-783---d118903012ee45a79ad3fa28d2560337/",
+    "first_seen": "2026-12-30T15:49:04Z",
+    "prices": [
+      {
+        "price": 105000,
+        "date": "2026-12-30T15:49:04Z"
+      }
+    ],
+    "date": "2026-12-30"
+  },
+  "101462837": {
+    "id": "101462837",
+    "title": "AED 1,833/month | Sierra SLE Single Cabin | GCC Specs | REF#G30539",
+    "price": 96500,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2021",
+    "kilometers": "129474",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai Sports City",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/30/aed-1833month-sierra-sle-single-cabin-gcc--2-349---b368e01fa9ea4cddbb041a4a25c0c69a/",
+    "first_seen": "2026-12-30T15:49:04Z",
+    "prices": [
+      {
+        "price": 96500,
+        "date": "2026-12-30T15:49:04Z"
+      }
+    ],
+    "date": "2026-12-30"
+  },
+  "101456883": {
+    "id": "101456883",
+    "title": "GMC Sierra 1500 2020 Elevation Shaheen Edition GCC Specs",
+    "price": 97000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2020",
+    "kilometers": "167000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Dubai",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/29/gmc-sierra-1500-2020-elevation-shaheen-edi-12-876---2cbc99858ab84585956b3c1003da9694/",
+    "first_seen": "2026-12-30T15:49:04Z",
+    "prices": [
+      {
+        "price": 97000,
+        "date": "2026-12-30T15:49:04Z"
+      }
+    ],
+    "date": "2026-12-29"
+  },
+  "101432829": {
+    "id": "101432829",
+    "title": "2018 GMC Sierra Single Cab Z71 \u2013 Full option | Excellent Condition",
+    "price": 68000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2018",
+    "kilometers": "199000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Barsha South 2",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/27/2018-gmc-sierra-single-cab-z71-full-option-2-570---193a3bbf7f2746dcb4d6cac2daabcaaa/",
+    "first_seen": "2026-12-30T15:49:04Z",
+    "prices": [
+      {
+        "price": 68000,
+        "date": "2026-12-30T15:49:04Z"
+      }
+    ],
+    "date": "2026-12-30"
+  },
+  "101403871": {
+    "id": "101403871",
+    "title": "2023 Sierra 6.2 AT4 Excellent Condition",
+    "price": 139000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2023",
+    "kilometers": "104000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Nad Al Sheba 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/24/2023-sierra-62-at4-excellent-condition-2-569---47c4e9d3933f47ce8103423b862675c9/",
+    "first_seen": "2026-12-30T15:49:04Z",
+    "prices": [
+      {
+        "price": 139000,
+        "date": "2026-12-30T15:49:04Z"
+      }
+    ],
+    "date": "2026-12-30"
   }
 }

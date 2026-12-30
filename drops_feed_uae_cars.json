@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26898,
-  "total_drops": 501,
-  "total_new": 26898,
-  "last_updated": "2026-12-30T05:09:00Z",
+  "total_tracked": 26903,
+  "total_drops": 500,
+  "total_new": 26903,
+  "last_updated": "2026-12-30T15:49:04Z",
   "drops": [
     {
       "id": "100410437",
@@ -7007,6 +7007,66 @@
   ],
   "new_listings": [
     {
+      "id": "101463784",
+      "title": "2026 XPeng L03 Standard Range (Chinese Specs)",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2026/12/30/2026-xpeng-l03-standard-range-chinese-spec-2-783---d118903012ee45a79ad3fa28d2560337/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "L03",
+      "year": "2026",
+      "mileage": "0",
+      "price": 105000,
+      "first_seen": "2026-12-30T15:49:04Z"
+    },
+    {
+      "id": "101462837",
+      "title": "AED 1,833/month | Sierra SLE Single Cabin | GCC Specs | REF#G30539",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/30/aed-1833month-sierra-sle-single-cabin-gcc--2-349---b368e01fa9ea4cddbb041a4a25c0c69a/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2021",
+      "mileage": "129474",
+      "price": 96500,
+      "first_seen": "2026-12-30T15:49:04Z"
+    },
+    {
+      "id": "101456883",
+      "title": "GMC Sierra 1500 2020 Elevation Shaheen Edition GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/29/gmc-sierra-1500-2020-elevation-shaheen-edi-12-876---2cbc99858ab84585956b3c1003da9694/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2020",
+      "mileage": "167000",
+      "price": 97000,
+      "first_seen": "2026-12-30T15:49:04Z"
+    },
+    {
+      "id": "101432829",
+      "title": "2018 GMC Sierra Single Cab Z71 \u2013 Full option | Excellent Condition",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/27/2018-gmc-sierra-single-cab-z71-full-option-2-570---193a3bbf7f2746dcb4d6cac2daabcaaa/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2018",
+      "mileage": "199000",
+      "price": 68000,
+      "first_seen": "2026-12-30T15:49:04Z"
+    },
+    {
+      "id": "101403871",
+      "title": "2023 Sierra 6.2 AT4 Excellent Condition",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/24/2023-sierra-62-at4-excellent-condition-2-569---47c4e9d3933f47ce8103423b862675c9/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2023",
+      "mileage": "104000",
+      "price": 139000,
+      "first_seen": "2026-12-30T15:49:04Z"
+    },
+    {
       "id": "101452383",
       "title": "GMC Sierra 1500 Elevation 2021 American Specs",
       "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/29/gmc-sierra-1500-elevation-2021-american-sp-2-240---69c9a9846f9945af82bcbd12847acbdd/",
@@ -12944,66 +13004,6 @@
       "year": "2026",
       "mileage": "7000",
       "price": 109999,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100356880",
-      "title": "2027 212 T01 Adventurer, Dealer Warranty and Service Package, GCC Specifications",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/09/24/2027-212-t01-adventurer-dealer-warranty-an-2-311---f08b5501d1904596a5cfbb29a3a8f362/",
-      "category": "Used Cars",
-      "make": "212",
-      "model": "T01",
-      "year": "2027",
-      "mileage": "3000",
-      "price": 119000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100260791",
-      "title": "212 T01 Officer",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/09/16/212-t01-officer-2-910---f0213ebd40a04038af07bd821e9baec7/",
-      "category": "Used Cars",
-      "make": "212",
-      "model": "T01",
-      "year": "2025",
-      "mileage": "10",
-      "price": 99000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100516376",
-      "title": "2025 Toyota bZ3X Electric Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/toyota/bz3x/2026/10/07/2025-toyota-bz3x-electric-chinese-specs-2-121---b34960b8fec241f8ab5fa9bb42efedd4/",
-      "category": "Used Cars",
-      "make": "Toyota",
-      "model": "bZ3X",
-      "year": "2025",
-      "mileage": "24170",
-      "price": 82500,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "16934586",
-      "title": "For Export - JAC N65 2026 | Euro-V 2.7 turbo Diesel | Heavy-Duty Commercial Truck",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/jac/n65/2026/08/07/for-export-jac-n65-2026-euro-v-27-turbo-di-2-848---59b1bf1ada504f69a57f3b461c54ef45/",
-      "category": "Used Cars",
-      "make": "JAC",
-      "model": "N65",
-      "year": "2026",
-      "mileage": "11",
-      "price": 63800,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100318658",
-      "title": "JAC N65 2025 | long chassis 16ft | Euro-V  Diesel | GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/jac/n65/2026/09/21/jac-n65-2025-long-chassis-16ft-euro-v-dies-2-366---6a322a47a9be438b87d0e286184f96fe/",
-      "category": "Used Cars",
-      "make": "JAC",
-      "model": "N65",
-      "year": "2025",
-      "mileage": "300",
-      "price": 75000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
