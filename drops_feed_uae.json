@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35549,
+  "total_tracked": 35553,
   "total_drops": 500,
-  "total_new": 35549,
+  "total_new": 35553,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,50 @@
   ],
   "new_listings": [
     {
+      "id": "18408891",
+      "title": "Genuine Resale | Mortgageable | Below OP",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/8/genuine-resale-prime-location-below-op-2-670840/",
+      "area": "DAMAC Lagoons",
+      "category": "Townhouse",
+      "size": "2282",
+      "bedrooms": "4",
+      "price": 2350000,
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "17895254",
+      "title": "Sea, Ain Dubai & JBR Views | Corner 3BR+Maids | High Floor",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/8/21/sea-ain-dubai-jbr-views-corner-3brmaids-2-290873/",
+      "area": "Bluewaters Island",
+      "category": "Apartment",
+      "size": "2112",
+      "bedrooms": "3",
+      "price": 18800000,
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "18291727",
+      "title": "5 Bedroom Stand Alone Villa | Post Handover Payment Plan",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/11/5-bedroom-stand-alone-villa-post-handov-2-323286/",
+      "area": "Dubai South",
+      "category": "Villa",
+      "size": "5470",
+      "bedrooms": "5",
+      "price": 5899999,
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "9826773",
+      "title": "Prime Land Plot | Strategic Location | Jebel Ali",
+      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/30/prime-land-plot-strategic-location-jebe-2-316052/",
+      "area": "Jebel Ali",
+      "category": "Land",
+      "size": "10000",
+      "bedrooms": "",
+      "price": 6500000,
+      "first_seen": "2026-12-31"
+    },
+    {
       "id": "18432730",
       "title": "Atlantis View I 5BR Fully Upgraded Luxurious Villa",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/14/atlantis-view-i-5br-fully-upgraded-luxu-2-206507/",
@@ -7131,7 +7175,7 @@
     },
     {
       "id": "18493711",
-      "title": "Resort Style Living | Mid -Floor | Island Views",
+      "title": "Island View | Mid Floor | 37-Metre Pool",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/28/modern-living-premium-finishes-prime-jl-2-322704/",
       "area": "Jumeirah Lakes Towers (JLT)",
       "category": "Apartment",
@@ -11410,7 +11454,7 @@
     },
     {
       "id": "18438746",
-      "title": "2 Beds + Maids | Biggest Balcony | Vacant in Nov.",
+      "title": "2 Beds + Maids | Biggest Balcony | Vacant | Ready",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/15/2-beds-maids-biggest-balcony-vacant-in--2-850212/",
       "area": "Jumeirah Lakes Towers (JLT)",
       "category": "Apartment",
@@ -12463,52 +12507,8 @@
       "bedrooms": "1",
       "price": 899000,
       "first_seen": "2026-12-23"
-    },
-    {
-      "id": "9850798",
-      "title": "Captive Market Opportunity | Daily Demand | Prime Retail Space | Less Price Per SQFT",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/23/captive-market-opportunity-daily-demand-2-204687/",
-      "area": "Tilal Binghatti",
-      "category": "Shop",
-      "size": "966",
-      "bedrooms": "",
-      "price": 1990000,
-      "first_seen": "2026-12-23"
-    },
-    {
-      "id": "17771725",
-      "title": "High Floor | Premium Unit | High ROI",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/7/24/high-floor-premium-unit-high-roi-2-332561/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "855",
-      "bedrooms": "1",
-      "price": 1150000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18279876",
-      "title": "Exclusive Prices & Units | Cash Buyers Only | High-ROI Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/9/exclusive-prices-units-cash-buyers-only-2-895542/",
-      "area": "Downtown Jebel Ali",
-      "category": "Apartment",
-      "size": "650",
-      "bedrooms": "1",
-      "price": 903000,
-      "first_seen": "2026-12-22"
-    },
-    {
-      "id": "18436778",
-      "title": "DISTRESS DEAL! ICONIC TOWER | HIGH-ROI | EXCLUSIVE PRICE! ASK FOR THE P.P!",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/14/distress-deal-iconic-tower-high-roi-exc-2-318783/",
-      "area": "Downtown Jebel Ali",
-      "category": "Apartment",
-      "size": "386",
-      "bedrooms": "0",
-      "price": 572000,
-      "first_seen": "2026-12-22"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }
