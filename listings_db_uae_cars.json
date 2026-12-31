@@ -642404,5 +642404,49 @@
       }
     ],
     "date": "2026-12-30"
+  },
+  "101470958": {
+    "id": "101470958",
+    "title": "2006 GMC Sierra 3500 HD SLT GCC Specs",
+    "price": 38000,
+    "make": "GMC",
+    "model": "Sierra 3500 HD",
+    "year": "2006",
+    "kilometers": "219000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-3500-hd/2026/12/31/2006-gmc-sierra-3500-hd-slt-gcc-specs-2-120---1000115443aa46098e84ee79d08bc12d/",
+    "first_seen": "2026-12-31T16:01:00Z",
+    "prices": [
+      {
+        "price": 38000,
+        "date": "2026-12-31T16:01:00Z"
+      }
+    ],
+    "date": "2026-12-31"
+  },
+  "101468897": {
+    "id": "101468897",
+    "title": "AED 1884/month | 2023 GMC Sierra 1500  | GCC Specs | Ref#574010",
+    "price": 124000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2023",
+    "kilometers": "116383",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Umm Ramool",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/31/aed-1884month-2023-gmc-sierra-1500-gcc-spe-2-494---1e3080b1e00545afb425a56dc542ed90/",
+    "first_seen": "2026-12-31T16:01:00Z",
+    "prices": [
+      {
+        "price": 124000,
+        "date": "2026-12-31T16:01:00Z"
+      }
+    ],
+    "date": "2026-12-31"
   }
 }

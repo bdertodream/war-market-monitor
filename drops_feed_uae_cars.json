@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26903,
+  "total_tracked": 26905,
   "total_drops": 500,
-  "total_new": 26903,
-  "last_updated": "2026-12-31T05:13:01Z",
+  "total_new": 26905,
+  "last_updated": "2026-12-31T16:01:00Z",
   "drops": [
     {
       "id": "100410437",
@@ -7007,6 +7007,30 @@
   ],
   "new_listings": [
     {
+      "id": "101470958",
+      "title": "2006 GMC Sierra 3500 HD SLT GCC Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-3500-hd/2026/12/31/2006-gmc-sierra-3500-hd-slt-gcc-specs-2-120---1000115443aa46098e84ee79d08bc12d/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 3500 HD",
+      "year": "2006",
+      "mileage": "219000",
+      "price": 38000,
+      "first_seen": "2026-12-31T16:01:00Z"
+    },
+    {
+      "id": "101468897",
+      "title": "AED 1884/month | 2023 GMC Sierra 1500  | GCC Specs | Ref#574010",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2026/12/31/aed-1884month-2023-gmc-sierra-1500-gcc-spe-2-494---1e3080b1e00545afb425a56dc542ed90/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2023",
+      "mileage": "116383",
+      "price": 124000,
+      "first_seen": "2026-12-31T16:01:00Z"
+    },
+    {
       "id": "101463784",
       "title": "2026 XPeng L03 Standard Range (Chinese Specs)",
       "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2026/12/30/2026-xpeng-l03-standard-range-chinese-spec-2-783---d118903012ee45a79ad3fa28d2560337/",
@@ -12980,30 +13004,6 @@
       "year": "2027",
       "mileage": "24",
       "price": 99900,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100689216",
-      "title": "2,253 P.M |  T01 Adventurer | 0% Downpayment | Agency Warranty",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/10/22/2253-pm-t01-adventurer-0-downpayment-agenc-2-102---de1028590076456985668c5b58832d55/",
-      "category": "Used Cars",
-      "make": "212",
-      "model": "T01",
-      "year": "2026",
-      "mileage": "17000",
-      "price": 114999,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100618058",
-      "title": "2,155 P.M | Adventurer | 212 Warranty til March 2031 | 0% Downpayment",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/212/t01/2026/10/16/2155-pm-adventurer-212-warranty-til-march--2-716---ab6d39c877ca48afa2db8b06a5f92a79/",
-      "category": "Used Cars",
-      "make": "212",
-      "model": "T01",
-      "year": "2026",
-      "mileage": "7000",
-      "price": 109999,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
