@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35606,
+  "total_tracked": 35615,
   "total_drops": 500,
-  "total_new": 35606,
+  "total_new": 35615,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7042,6 +7042,105 @@
       "first_seen": "2027-01-01"
     },
     {
+      "id": "18362880",
+      "title": "Mid Floor | Golf and Park View | Handover 2028",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/27/mid-floor-golf-and-park-view-handover-2-2-192496/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "674",
+      "bedrooms": "1",
+      "price": 1095000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18461967",
+      "title": "High Floor | Type F Layout | Waterfront Living",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/20/high-floor-type-f-layout-waterfront-liv-2-106365/",
+      "area": "Dubai Islands",
+      "category": "Apartment",
+      "size": "1313",
+      "bedrooms": "2",
+      "price": 3400000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18343906",
+      "title": "Golf Community | Handover Q4-2030 | Payment Plan",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/23/golf-community-handover-q4-2030-payment-2-276909/",
+      "area": "Dubai South",
+      "category": "Apartment",
+      "size": "1103",
+      "bedrooms": "2",
+      "price": 1974888,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18398979",
+      "title": "Landscaped Garden | Spacious Outdoor Area | Vacant",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/7/landscaped-garden-spacious-outdoor-area-2-215244/",
+      "area": "Arabian Ranches 2",
+      "category": "Villa",
+      "size": "2209",
+      "bedrooms": "4",
+      "price": 4499999,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18363793",
+      "title": "4 Bedrooms | Renovated | Exclusive",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/27/4-bedrooms-renovated-exclusive-2-211362/",
+      "area": "Arabian Ranches",
+      "category": "Villa",
+      "size": "3574",
+      "bedrooms": "4",
+      "price": 12250000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "17985880",
+      "title": "Exclusive | Meadows 1 | Backing park | 5 Bed",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/9/10/exclusive-meadows-1-backing-park-5-bed-2-287907/",
+      "area": "The Meadows",
+      "category": "Villa",
+      "size": "3750",
+      "bedrooms": "5",
+      "price": 13499999,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18109235",
+      "title": "One Of A Kind | 3 Beds | Park and Lake View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/5/one-of-a-kind-3-beds-park-and-lake-view-2-142309/",
+      "area": "The Springs",
+      "category": "Villa",
+      "size": "2346",
+      "bedrooms": "3",
+      "price": 6699000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18509694",
+      "title": "Move-In-Ready 4BR | Nice 1 | M Series | Prime Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2027/1/1/move-in-ready-4br-nice-1-m-series-prime-2-607490/",
+      "area": "DAMAC Lagoons",
+      "category": "Townhouse",
+      "size": "1550",
+      "bedrooms": "4",
+      "price": 2500000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18493287",
+      "title": "Single Row I Vastu Compliant l Close to Park",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/28/single-row-i-vastu-compliant-l-close-to-2-245566/",
+      "area": "Mudon",
+      "category": "Townhouse",
+      "size": "2005",
+      "bedrooms": "3",
+      "price": 3499999,
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "18408891",
       "title": "Genuine Resale | Mortgageable | Below OP",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/8/genuine-resale-prime-location-below-op-2-670840/",
@@ -12407,105 +12506,6 @@
       "size": "547",
       "bedrooms": "",
       "price": 2058888,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "9843632",
-      "title": "Fully Fitted Office | Glass Cabins | Vacant JLT",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/11/5/fully-fitted-office-glass-cabins-vacant-2-294926/",
-      "area": "Jumeirah Lakes Towers (JLT)",
-      "category": "Office",
-      "size": "1693",
-      "bedrooms": "",
-      "price": 3045000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "9842214",
-      "title": "Office For Sale |Q2 2029 | Jebel Ali Business Hub",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/10/28/office-for-sale-q2-2029-jebel-ali-busin-2-225721/",
-      "area": "Downtown Jebel Ali",
-      "category": "Office",
-      "size": "1109",
-      "bedrooms": "",
-      "price": 2866000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "9825365",
-      "title": "Single Row | On Green Belt | Prime Location",
-      "url": "https://dubai.dubizzle.com/property-for-sale/land/2026/12/23/single-row-on-green-belt-prime-location-2-119005/",
-      "area": "Nad Al Sheba Gardens",
-      "category": "Land",
-      "size": "4521",
-      "bedrooms": "",
-      "price": 9500000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18455509",
-      "title": "LUXURY STUDIO | EXCLUSIVE OFFER UP TO 15% OFF | PRIME DOWNTOWN JEBEL ALI",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/18/luxury-studio-exclusive-offer-up-to-15--2-684048/",
-      "area": "Downtown Jebel Ali",
-      "category": "Apartment",
-      "size": "379",
-      "bedrooms": "0",
-      "price": 520000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18384398",
-      "title": "Exclusive | Fully Renovated | High Number",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/2/exclusive-fully-renovated-high-number-2-216844/",
-      "area": "Palm Jumeirah",
-      "category": "Villa",
-      "size": "5600",
-      "bedrooms": "4",
-      "price": 63000000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482563",
-      "title": "INVESTMENT DEAL l HOT PRICE l URGENT SALE",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/24/investment-deal-l-hot-price-l-urgent-sa-2-259168/",
-      "area": "Jumeirah Village Circle (JVC)",
-      "category": "Apartment",
-      "size": "416",
-      "bedrooms": "0",
-      "price": 575000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482567",
-      "title": "BEST VIEW l BRAND NEW l HIGH QUALITY",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/24/best-view-l-brand-new-l-high-quality-2-819789/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "831",
-      "bedrooms": "1",
-      "price": 1350000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482552",
-      "title": "BRAND NEW l HIGH QUALITY l BEST VIEW",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/24/brand-new-l-high-quality-l-best-view-2-107263/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "822",
-      "bedrooms": "1",
-      "price": 1355000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482509",
-      "title": "URGENT SALE l BRAND NEW l CLOSE KETCHEN",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/24/urgent-sale-l-brand-new-l-close-ketchen-2-618134/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "501",
-      "bedrooms": "0",
-      "price": 750000,
       "first_seen": "2026-12-24"
     }
   ],
