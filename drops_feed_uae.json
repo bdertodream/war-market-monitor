@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35603,
+  "total_tracked": 35606,
   "total_drops": 500,
-  "total_new": 35603,
+  "total_new": 35606,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,39 @@
   ],
   "new_listings": [
     {
+      "id": "18458485",
+      "title": "2 Bedroom | Beachfront Living | Investor Deal",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/19/2-bedroom-beachfront-living-investor-de-2-319464/",
+      "area": "Palm Jumeirah",
+      "category": "Apartment",
+      "size": "1214",
+      "bedrooms": "2",
+      "price": 4990000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "18491676",
+      "title": "Rare Distress Deal | Lagoon View | Ready Soon",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/28/rare-distress-deal-lagoon-view-ready-so-2-263069/",
+      "area": "DAMAC Lagoons",
+      "category": "Apartment",
+      "size": "664",
+      "bedrooms": "1",
+      "price": 1200000,
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "9850710",
+      "title": "A+ Grade Building | Commercial Office | 50/50 Payment Plan",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/23/a-grade-building-commercial-office-5050-2-580506/",
+      "area": "DAMAC Lagoons",
+      "category": "Office",
+      "size": "2109",
+      "bedrooms": "",
+      "price": 7032000,
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "18408891",
       "title": "Genuine Resale | Mortgageable | Below OP",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/townhouse/2026/12/8/genuine-resale-prime-location-below-op-2-670840/",
@@ -12474,41 +12507,8 @@
       "bedrooms": "0",
       "price": 750000,
       "first_seen": "2026-12-24"
-    },
-    {
-      "id": "9850577",
-      "title": "Investment Opportunity | Premium Fully Fitted",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/22/investment-opportunity-premium-fully-fi-2-230692/",
-      "area": "Barsha Heights (Tecom)",
-      "category": "Office",
-      "size": "1073",
-      "bedrooms": "",
-      "price": 1900000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18160099",
-      "title": "FULL BURJ VIEWS | LARGE LAYOUT | VACANT",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/10/15/full-burj-views-large-layout-vacant-2-289215/",
-      "area": "Dubai Creek Harbour",
-      "category": "Apartment",
-      "size": "3020",
-      "bedrooms": "4",
-      "price": 8700000,
-      "first_seen": "2026-12-23"
-    },
-    {
-      "id": "16414076",
-      "title": "Upgraded | VACANT SOON 1 BEDROOM NICE VIEW | MOSELA VIEWS",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2025/9/25/nice-huge-upgraded-vacant-1-bedroom-mos-2-317162/",
-      "area": "The Views",
-      "category": "Apartment",
-      "size": "748",
-      "bedrooms": "1",
-      "price": 1525000,
-      "first_seen": "2026-12-23"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01"
 }
