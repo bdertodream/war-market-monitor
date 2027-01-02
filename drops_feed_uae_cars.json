@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26912,
-  "total_drops": 501,
-  "total_new": 26912,
-  "last_updated": "2027-01-02T01:05:56Z",
+  "total_tracked": 26915,
+  "total_drops": 500,
+  "total_new": 26915,
+  "last_updated": "2027-01-02T11:07:20Z",
   "drops": [
     {
       "id": "16847578",
@@ -7007,6 +7007,42 @@
   ],
   "new_listings": [
     {
+      "id": "101486434",
+      "title": "2023 Cadillac Escalade-V, Agency Warranty+Service Contract+Full Service History, GCC Specs.",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2027/01/02/2023-cadillac-escalade-v-agency-warrantyse-2-955---aaaa1002e9f446088624dd0545ccaa48/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade-V",
+      "year": "2023",
+      "mileage": "77670",
+      "price": 374999,
+      "first_seen": "2027-01-02T11:07:20Z"
+    },
+    {
+      "id": "101488783",
+      "title": "XPeng L03 2026 Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2027/01/02/xpeng-l03-2026-chinese-specs-2-427---8433106c9b2f42cfadcebb14c4c926a9/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "L03",
+      "year": "2026",
+      "mileage": "0",
+      "price": 105000,
+      "first_seen": "2027-01-02T11:07:20Z"
+    },
+    {
+      "id": "101489308",
+      "title": "4,700 P.M  | GMC Sierra Denali! | 0% Downpayment",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2027/01/02/4700-pm-gmc-sierra-denali-0-downpayment-2-386---d2183aa79dd449229ef5472ff5eb3060/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2024",
+      "mileage": "44000",
+      "price": 239999,
+      "first_seen": "2027-01-02T11:07:20Z"
+    },
+    {
       "id": "101484064",
       "title": "2026 XPeng L03 PowerX Long Range Chinese Specs",
       "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2027/01/01/2026-xpeng-l03-powerx-long-range-chinese-s-2-325---ab88ba892c0847efb0ff0bb8802b8d5e/",
@@ -7015,7 +7051,7 @@
       "model": "L03",
       "year": "2026",
       "mileage": "0",
-      "price": 105000,
+      "price": 109999,
       "first_seen": "2027-01-02T01:05:56Z"
     },
     {
@@ -7687,7 +7723,7 @@
       "model": "Escalade ESV",
       "year": "2026",
       "mileage": "0",
-      "price": 539000,
+      "price": 529000,
       "first_seen": "2026-12-23T18:44:01Z"
     },
     {
@@ -7783,7 +7819,7 @@
       "model": "Escalade-V",
       "year": "2026",
       "mileage": "0",
-      "price": 719000,
+      "price": 705000,
       "first_seen": "2026-12-23T18:44:01Z"
     },
     {
@@ -7867,7 +7903,7 @@
       "model": "Escalade-V",
       "year": "2026",
       "mileage": "0",
-      "price": 739000,
+      "price": 725000,
       "first_seen": "2026-12-23T18:44:01Z"
     },
     {
@@ -9949,13 +9985,13 @@
     {
       "id": "101112192",
       "title": "XPeng G9 Long Range Ultra 2027 Chinese Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/11/28/xpeng-g9-long-range-ultra-2027-chinese-spe-2-701---c9235afac06441ed8026e9bcad09f960/",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/11/28/xpeng-g9-long-range-ultra-2027-chinese-spe-2-933---c9235afac06441ed8026e9bcad09f960/",
       "category": "Used Cars",
       "make": "XPeng",
       "model": "G9L",
       "year": "2027",
       "mileage": "0",
-      "price": 185000,
+      "price": 178000,
       "first_seen": "2026-11-28T12:44:35Z"
     },
     {
@@ -12968,42 +13004,6 @@
       "year": "2010",
       "mileage": "215000",
       "price": 11000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "16959341",
-      "title": "AED 652/month | 2021 BAIC BJ40 S | GCC Specs | Ref#513739",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/baic/bj40/2026/08/30/aed-652month-2021-baic-bj40-s-gcc-specs-re-2-870---7cf05721e83d4ddb86ed2edacb2bb926/",
-      "category": "Used Cars",
-      "make": "BAIC",
-      "model": "BJ40",
-      "year": "2021",
-      "mileage": "137547",
-      "price": 42900,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100747003",
-      "title": "BAIC BJ40 Luxury 2022 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/baic/bj40/2026/10/27/baic-bj40-luxury-2022-gcc-specs-2-336---0910d1431b62433c87306af4cecd47a1/",
-      "category": "Used Cars",
-      "make": "BAIC",
-      "model": "BJ40",
-      "year": "2022",
-      "mileage": "103000",
-      "price": 57000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100630422",
-      "title": "0% DP Available \u2022 BAIC Service Package + Warranty until 2030 \u2022 FDSH \u2022 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/baic/bj40/2026/10/17/0-dp-available-baic-service-package-warran-2-811---f12d29bc48e641a7b34db560c467116e/",
-      "category": "Used Cars",
-      "make": "BAIC",
-      "model": "BJ40",
-      "year": "2024",
-      "mileage": "28000",
-      "price": 85000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]

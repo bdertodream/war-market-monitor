@@ -636836,7 +636836,7 @@
   "101112192": {
     "id": "101112192",
     "title": "XPeng G9 Long Range Ultra 2027 Chinese Specs",
-    "price": 185000,
+    "price": 178000,
     "make": "XPeng",
     "model": "G9L",
     "year": "2027",
@@ -636845,12 +636845,16 @@
     "fuel_type": "Electric",
     "area": "Ras Al Khor Industrial",
     "category": "Used Cars",
-    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/11/28/xpeng-g9-long-range-ultra-2027-chinese-spe-2-701---c9235afac06441ed8026e9bcad09f960/",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2026/11/28/xpeng-g9-long-range-ultra-2027-chinese-spe-2-933---c9235afac06441ed8026e9bcad09f960/",
     "first_seen": "2026-11-28T12:44:35Z",
     "prices": [
       {
         "price": 185000,
         "date": "2026-11-28T12:44:35Z"
+      },
+      {
+        "price": 178000,
+        "date": "2027-01-02T11:07:20Z"
       }
     ],
     "date": "2026-11-28"
@@ -641220,7 +641224,7 @@
   "100755383": {
     "id": "100755383",
     "title": "Cadillac Escalade ESV Sport Platinum Executive American Specs 2026 Brand New",
-    "price": 539000,
+    "price": 529000,
     "make": "Cadillac",
     "model": "Escalade ESV",
     "year": "2026",
@@ -641235,6 +641239,10 @@
       {
         "price": 539000,
         "date": "2026-12-23T18:44:01Z"
+      },
+      {
+        "price": 529000,
+        "date": "2027-01-02T11:07:20Z"
       }
     ],
     "date": "2026-12-22"
@@ -641396,7 +641404,7 @@
   "101115422": {
     "id": "101115422",
     "title": "Cadillac Escalade V American Specs 2026 Brand New 6.2L V8 Supercharged",
-    "price": 719000,
+    "price": 705000,
     "make": "Cadillac",
     "model": "Escalade-V",
     "year": "2026",
@@ -641411,6 +641419,10 @@
       {
         "price": 719000,
         "date": "2026-12-23T18:44:01Z"
+      },
+      {
+        "price": 705000,
+        "date": "2027-01-02T11:07:20Z"
       }
     ],
     "date": "2026-12-22"
@@ -641550,7 +641562,7 @@
   "100755281": {
     "id": "100755281",
     "title": "Cadillac Escalade V Executive American Specs 2026 Brand New 6.2L V8 Supercharged",
-    "price": 739000,
+    "price": 725000,
     "make": "Cadillac",
     "model": "Escalade-V",
     "year": "2026",
@@ -641565,6 +641577,10 @@
       {
         "price": 739000,
         "date": "2026-12-23T18:44:01Z"
+      },
+      {
+        "price": 725000,
+        "date": "2027-01-02T11:07:20Z"
       }
     ],
     "date": "2026-11-27"
@@ -642456,7 +642472,7 @@
   "101484064": {
     "id": "101484064",
     "title": "2026 XPeng L03 PowerX Long Range Chinese Specs",
-    "price": 105000,
+    "price": 109999,
     "make": "XPeng",
     "model": "L03",
     "year": "2026",
@@ -642471,6 +642487,10 @@
       {
         "price": 105000,
         "date": "2027-01-02T01:05:56Z"
+      },
+      {
+        "price": 109999,
+        "date": "2027-01-02T11:07:20Z"
       }
     ],
     "date": "2027-01-01"
@@ -642606,5 +642626,71 @@
       }
     ],
     "date": "2027-01-01"
+  },
+  "101486434": {
+    "id": "101486434",
+    "title": "2023 Cadillac Escalade-V, Agency Warranty+Service Contract+Full Service History, GCC Specs.",
+    "price": 374999,
+    "make": "Cadillac",
+    "model": "Escalade-V",
+    "year": "2023",
+    "kilometers": "77670",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz Industrial Area 3",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2027/01/02/2023-cadillac-escalade-v-agency-warrantyse-2-955---aaaa1002e9f446088624dd0545ccaa48/",
+    "first_seen": "2027-01-02T11:07:20Z",
+    "prices": [
+      {
+        "price": 374999,
+        "date": "2027-01-02T11:07:20Z"
+      }
+    ],
+    "date": "2027-01-02"
+  },
+  "101488783": {
+    "id": "101488783",
+    "title": "XPeng L03 2026 Chinese Specs",
+    "price": 105000,
+    "make": "XPeng",
+    "model": "L03",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Sedan",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2027/01/02/xpeng-l03-2026-chinese-specs-2-427---8433106c9b2f42cfadcebb14c4c926a9/",
+    "first_seen": "2027-01-02T11:07:20Z",
+    "prices": [
+      {
+        "price": 105000,
+        "date": "2027-01-02T11:07:20Z"
+      }
+    ],
+    "date": "2027-01-02"
+  },
+  "101489308": {
+    "id": "101489308",
+    "title": "4,700 P.M  | GMC Sierra Denali! | 0% Downpayment",
+    "price": 239999,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "44000",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2027/01/02/4700-pm-gmc-sierra-denali-0-downpayment-2-386---d2183aa79dd449229ef5472ff5eb3060/",
+    "first_seen": "2027-01-02T11:07:20Z",
+    "prices": [
+      {
+        "price": 239999,
+        "date": "2027-01-02T11:07:20Z"
+      }
+    ],
+    "date": "2027-01-02"
   }
 }
