@@ -641924,7 +641924,7 @@
   "101419329": {
     "id": "101419329",
     "title": "2010 Infiniti FX35 Standard - American Specs",
-    "price": 20000,
+    "price": 16000,
     "make": "Infiniti",
     "model": "FX35",
     "year": "2010",
@@ -641939,6 +641939,10 @@
       {
         "price": 20000,
         "date": "2026-12-28T18:38:18Z"
+      },
+      {
+        "price": 16000,
+        "date": "2027-01-02T01:05:56Z"
       }
     ],
     "date": "2026-12-26"
@@ -642448,5 +642452,159 @@
       }
     ],
     "date": "2026-12-31"
+  },
+  "101484064": {
+    "id": "101484064",
+    "title": "2026 XPeng L03 PowerX Long Range Chinese Specs",
+    "price": 105000,
+    "make": "XPeng",
+    "model": "L03",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "Sedan",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2027/01/01/2026-xpeng-l03-powerx-long-range-chinese-s-2-325---ab88ba892c0847efb0ff0bb8802b8d5e/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 105000,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "101483968": {
+    "id": "101483968",
+    "title": "2027 XPeng G9L Long Range Ultra Chinese Specs",
+    "price": 209999,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2027-xpeng-g9l-long-range-ultra-chinese-sp-2-666---c915fa85e447415389befcebceb1ac29/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 209999,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "101483938": {
+    "id": "101483938",
+    "title": "XPeng G9L 2026 Long Range Ultra Chinese Specs",
+    "price": 209999,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/xpeng-g9l-2026-long-range-ultra-chinese-sp-2-833---bcdd13bea74a4b55a16dc44450f58181/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 209999,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "101483870": {
+    "id": "101483870",
+    "title": "2027 XPeng G9L Long Range Ultra | Chinese Specs | Electric Luxury SUV",
+    "price": 185000,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2027",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2027-xpeng-g9l-long-range-ultra-chinese-sp-2-508---4d2eebf2f0624a8cb236af5b5de717ef/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 185000,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "101483722": {
+    "id": "101483722",
+    "title": "2026 XPeng G9L Long Range Ultra Chinese Specs",
+    "price": 177999,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2026-xpeng-g9l-long-range-ultra-chinese-sp-2-648---6752c3e743ff41f9a488f0c8ed14773c/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 177999,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "101483594": {
+    "id": "101483594",
+    "title": "XPeng G9L 2026 Long Range Ultra Chinese Specs",
+    "price": 177999,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/xpeng-g9l-2026-long-range-ultra-chinese-sp-2-984---11e008aab5c0415bbbdfa77bdd00eb5d/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 177999,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "101483517": {
+    "id": "101483517",
+    "title": "2026 XPeng G9 Long Range Ultra Chinese Specs",
+    "price": 179999,
+    "make": "XPeng",
+    "model": "G9L",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Plug-in Hybrid",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2026-xpeng-g9-long-range-ultra-chinese-spe-2-206---21d96638fed24de4b80ad33d86414dfb/",
+    "first_seen": "2027-01-02T01:05:56Z",
+    "prices": [
+      {
+        "price": 179999,
+        "date": "2027-01-02T01:05:56Z"
+      }
+    ],
+    "date": "2027-01-01"
   }
 }

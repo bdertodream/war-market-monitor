@@ -1,23 +1,9 @@
 {
-  "total_tracked": 26905,
-  "total_drops": 500,
-  "total_new": 26905,
-  "last_updated": "2027-01-01T16:24:26Z",
+  "total_tracked": 26912,
+  "total_drops": 501,
+  "total_new": 26912,
+  "last_updated": "2027-01-02T01:05:56Z",
   "drops": [
-    {
-      "id": "100410437",
-      "title": "Audi TT 2.0 TFSI S-Line Quattro GCC Specs - Carplay",
-      "old_price": 19500,
-      "new_price": 16500,
-      "drop_pct": 15.4,
-      "url": "https://dubai.dubizzle.com/motors/used-cars/audi/tt/2026/09/28/audi-tt-20-tfsi-s-line-quattro-gcc-specs-c-2-491---5b32f197cc0340b7a2bb1cda8f5bec0c/",
-      "category": "Used Cars",
-      "make": "Audi",
-      "model": "TT",
-      "year": "2010",
-      "mileage": "200000",
-      "date": "2026-10-04T19:14:35Z"
-    },
     {
       "id": "16847578",
       "title": "2018 MCLAREN 720S | P1 SEATS | FULL CARBON EXTERIOR | CARBON CERAMIC BRAKING SYSTEM | JAPANESE SPECS",
@@ -7003,9 +6989,107 @@
       "year": "1984",
       "mileage": "70000",
       "date": "2026-12-30T05:09:00Z"
+    },
+    {
+      "id": "101419329",
+      "title": "2010 Infiniti FX35 Standard - American Specs",
+      "old_price": 20000,
+      "new_price": 16000,
+      "drop_pct": 20.0,
+      "url": "https://dubai.dubizzle.com/motors/used-cars/infiniti/fx35/2026/12/26/2010-infiniti-fx35-standard-american-specs-2-132---a279ef5f62e04ace8c36e6d4c2f657a0/",
+      "category": "Used Cars",
+      "make": "Infiniti",
+      "model": "FX35",
+      "year": "2010",
+      "mileage": "250000",
+      "date": "2027-01-02T01:05:56Z"
     }
   ],
   "new_listings": [
+    {
+      "id": "101484064",
+      "title": "2026 XPeng L03 PowerX Long Range Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/l03/2027/01/01/2026-xpeng-l03-powerx-long-range-chinese-s-2-325---ab88ba892c0847efb0ff0bb8802b8d5e/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "L03",
+      "year": "2026",
+      "mileage": "0",
+      "price": 105000,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
+    {
+      "id": "101483968",
+      "title": "2027 XPeng G9L Long Range Ultra Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2027-xpeng-g9l-long-range-ultra-chinese-sp-2-666---c915fa85e447415389befcebceb1ac29/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2027",
+      "mileage": "0",
+      "price": 209999,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
+    {
+      "id": "101483938",
+      "title": "XPeng G9L 2026 Long Range Ultra Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/xpeng-g9l-2026-long-range-ultra-chinese-sp-2-833---bcdd13bea74a4b55a16dc44450f58181/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2026",
+      "mileage": "0",
+      "price": 209999,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
+    {
+      "id": "101483870",
+      "title": "2027 XPeng G9L Long Range Ultra | Chinese Specs | Electric Luxury SUV",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2027-xpeng-g9l-long-range-ultra-chinese-sp-2-508---4d2eebf2f0624a8cb236af5b5de717ef/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2027",
+      "mileage": "0",
+      "price": 185000,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
+    {
+      "id": "101483722",
+      "title": "2026 XPeng G9L Long Range Ultra Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2026-xpeng-g9l-long-range-ultra-chinese-sp-2-648---6752c3e743ff41f9a488f0c8ed14773c/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2026",
+      "mileage": "0",
+      "price": 177999,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
+    {
+      "id": "101483594",
+      "title": "XPeng G9L 2026 Long Range Ultra Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/xpeng-g9l-2026-long-range-ultra-chinese-sp-2-984---11e008aab5c0415bbbdfa77bdd00eb5d/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2026",
+      "mileage": "0",
+      "price": 177999,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
+    {
+      "id": "101483517",
+      "title": "2026 XPeng G9 Long Range Ultra Chinese Specs",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/xpeng/g9l/2027/01/01/2026-xpeng-g9-long-range-ultra-chinese-spe-2-206---21d96638fed24de4b80ad33d86414dfb/",
+      "category": "Used Cars",
+      "make": "XPeng",
+      "model": "G9L",
+      "year": "2026",
+      "mileage": "0",
+      "price": 179999,
+      "first_seen": "2027-01-02T01:05:56Z"
+    },
     {
       "id": "101470958",
       "title": "2006 GMC Sierra 3500 HD SLT GCC Specs",
@@ -7207,7 +7291,7 @@
       "model": "FX35",
       "year": "2010",
       "mileage": "250000",
-      "price": 20000,
+      "price": 16000,
       "first_seen": "2026-12-28T18:38:18Z"
     },
     {
@@ -12920,90 +13004,6 @@
       "year": "2024",
       "mileage": "28000",
       "price": 85000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "16943794",
-      "title": "2026-GCC-WARRANTY TILL MAR 2031- 60K SERVICE CONTRACT-0% DP-FINANCE 5 YEARS",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lynk-co/03-plus/2026/08/15/2026-gcc-warranty-till-mar-2031-60k-servic-2-703---bb033db9821c4d05a8b93eea2e2adaf0/",
-      "category": "Used Cars",
-      "make": "Lynk & Co",
-      "model": "03+",
-      "year": "2026",
-      "mileage": "8057",
-      "price": 104900,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100667486",
-      "title": "Drive-E 2.0TD T5 Evo Turbo-GCC-UNDER WARRANTY-0% DP- FINANCE 5 YEARS#6128",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lynk-co/03-plus/2026/10/20/drive-e-20td-t5-evo-turbo-gcc-under-warran-2-187---91f37d6177b849dc889b6cabe2c403cc/",
-      "category": "Used Cars",
-      "make": "Lynk & Co",
-      "model": "03+",
-      "year": "2026",
-      "mileage": "583",
-      "price": 116900,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100777118",
-      "title": "Chery Himla 2026 Luxury GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/chery/himla/2026/10/30/chery-himla-2026-luxury-gcc-specs-2-191---6e836eebd24744048a2743637298b56f/",
-      "category": "Used Cars",
-      "make": "Chery",
-      "model": "Himla",
-      "year": "2026",
-      "mileage": "0",
-      "price": 89000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100356636",
-      "title": "2024 Citroen C4 X YOU, Dealer Warranty, GCC Specifications",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/citroen/c4-x/2026/09/24/2024-citroen-c4-x-you-dealer-warranty-gcc--2-703---faa3648a04164d43993196f68ca7d8cb/",
-      "category": "Used Cars",
-      "make": "Citroen",
-      "model": "C4 X",
-      "year": "2024",
-      "mileage": "53000",
-      "price": 55000,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100781325",
-      "title": "ICAUR V27 FLAGSHIP 1.5T REEV AWD-2026-GCC-UNDER WARRANTY-0% DP- FINANCE 5 YEARS",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/10/30/icaur-v27-flagship-15t-reev-awd-2026-gcc-u-2-088---1b3748e7c03f4f0aad3e93860db656c7/",
-      "category": "Used Cars",
-      "make": "iCaur",
-      "model": "V27",
-      "year": "2026",
-      "mileage": "8153",
-      "price": 141900,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100449790",
-      "title": "( For Export ) 2027 iCAUR V27 Flagship 1.5T REEV AWD GCC BRAND NEW",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/icaur/v27/2026/10/02/for-export-2027-icaur-v27-flagship-15t-ree-2-410---5a4fb5e2021a48bf8e2aba41bd21104a/",
-      "category": "Used Cars",
-      "make": "iCaur",
-      "model": "V27",
-      "year": "2027",
-      "mileage": "0",
-      "price": 136999,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100765028",
-      "title": "LEPAS WARRANTY TILL 2033 / 200,000KMS | GCC | 1.6L | AED 1,667 PM",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/lepas/l8/2026/10/29/lepas-warranty-till-2033-200000kms-gcc-16l-2-686---3ced27c2b2114df3b87b28a18ec33696/",
-      "category": "Used Cars",
-      "make": "LEPAS",
-      "model": "L8",
-      "year": "2027",
-      "mileage": "24",
-      "price": 99900,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]

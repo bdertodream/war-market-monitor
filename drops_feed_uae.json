@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35615,
+  "total_tracked": 35617,
   "total_drops": 500,
-  "total_new": 35615,
+  "total_new": 35617,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7009,6 +7009,28 @@
   ],
   "new_listings": [
     {
+      "id": "9850009",
+      "title": "Premium Restaurant for Sale | 10% Guaranteed ROI",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/18/premium-restaurant-for-sale-10-guarante-2-214930/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Shop",
+      "size": "3199",
+      "bedrooms": "",
+      "price": 14398546,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "9850004",
+      "title": "Mediterranean Restaurant for Sale | Dubai Hospitality Investment",
+      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/18/mediterranean-restaurant-for-sale-dubai-2-101502/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Shop",
+      "size": "6679",
+      "bedrooms": "",
+      "price": 28387579,
+      "first_seen": "2027-01-02"
+    },
+    {
       "id": "18458485",
       "title": "2 Bedroom | Beachfront Living | Investor Deal",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/19/2-bedroom-beachfront-living-investor-de-2-319464/",
@@ -12485,30 +12507,8 @@
       "bedrooms": "",
       "price": 2479999,
       "first_seen": "2026-12-24"
-    },
-    {
-      "id": "9847686",
-      "title": "Most Premium Office | Mid Floor | 20% DP | Early Handover | No Commission",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/12/1/most-premium-office-mid-floor-20-dp-ear-2-222698/",
-      "area": "Dubai Land Residence Complex (DLRC)",
-      "category": "Office",
-      "size": "1387",
-      "bedrooms": "",
-      "price": 994000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "9850622",
-      "title": "Pay 1% per Month | Prime Location | Post Handover",
-      "url": "https://dubai.dubizzle.com/property-for-sale/commercial/shop/2026/12/22/pay-1-per-month-prime-location-post-han-2-198332/",
-      "area": "Dubai Silicon Oasis (DSO)",
-      "category": "Shop",
-      "size": "547",
-      "bedrooms": "",
-      "price": 2058888,
-      "first_seen": "2026-12-24"
     }
   ],
   "tracked": 1966,
-  "last_updated": "2027-01-01"
+  "last_updated": "2027-01-02"
 }
