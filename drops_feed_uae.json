@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-03-08T13:04:11.705211",
-  "total_tracked": 35631,
+  "total_tracked": 35638,
   "total_drops": 500,
-  "total_new": 35631,
+  "total_new": 35638,
   "avg_drop_pct": 0,
   "biggest_drop_usd": 0,
   "drops": [
@@ -7185,6 +7185,83 @@
       "first_seen": "2027-01-02"
     },
     {
+      "id": "18303113",
+      "title": "5 Bedrooms | Type 5 | Massive Plot",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/13/5-bedrooms-type-5-massive-plot-2-125841/",
+      "area": "Arabian Ranches",
+      "category": "Villa",
+      "size": "19392",
+      "bedrooms": "5",
+      "price": 18500000,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "18035092",
+      "title": "4 Bedrooms | Type 16 | Great Location",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/9/21/4-bedrooms-type-16-great-location-2-219368/",
+      "area": "Arabian Ranches",
+      "category": "Villa",
+      "size": "3541",
+      "bedrooms": "4",
+      "price": 10650000,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "18347182",
+      "title": "Exclusive - Large Plot Firestone with Golf View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/exclusive-large-plot-firestone-with-gol-2-134357/",
+      "area": "Jumeirah Golf Estates",
+      "category": "Villa",
+      "size": "4007",
+      "bedrooms": "4",
+      "price": 12450000,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "18347179",
+      "title": "Exclusive - Fully Upgraded Firestone with Golf View",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/exclusive-fully-upgraded-firestone-with-2-102613/",
+      "area": "Jumeirah Golf Estates",
+      "category": "Villa",
+      "size": "4007",
+      "bedrooms": "4",
+      "price": 15995000,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "18347180",
+      "title": "Fully Renovated and Remodelled Villa on Golf Course",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/fully-renovated-and-remodelled-villa-on-2-461507/",
+      "area": "Jumeirah Golf Estates",
+      "category": "Villa",
+      "size": "3767",
+      "bedrooms": "4",
+      "price": 15000000,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "18466855",
+      "title": "Spacious 1 Bedroom| Excellent Investment Opportunity",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/21/spacious-1-bedroom-excellent-investment-2-400025/",
+      "area": "Jumeirah Village Circle (JVC)",
+      "category": "Apartment",
+      "size": "690",
+      "bedrooms": "1",
+      "price": 650000,
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "18385299",
+      "title": "Invest Smart | Premium Furnished | Limited-Time Discount | 35/65 Plan",
+      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/2/invest-smart-premium-furnished-limited--2-319540/",
+      "area": "Dubai Islands",
+      "category": "Apartment",
+      "size": "1592",
+      "bedrooms": "3",
+      "price": 4129000,
+      "first_seen": "2027-01-02"
+    },
+    {
       "id": "18458485",
       "title": "2 Bedroom | Beachfront Living | Investor Deal",
       "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/19/2-bedroom-beachfront-living-investor-de-2-319464/",
@@ -12429,83 +12506,6 @@
       "size": "445",
       "bedrooms": "0",
       "price": 900000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18467048",
-      "title": "Investor | Modern Studio | Resort-Style",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/21/investor-modern-studio-resort-style-2-143792/",
-      "area": "Dubai Science Park",
-      "category": "Apartment",
-      "size": "459",
-      "bedrooms": "0",
-      "price": 883705,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482080",
-      "title": "Unique Offer | Ready to Move | Corner Unit | Rare Duplex",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/24/unique-offer-ready-to-move-corner-unit--2-323313/",
-      "area": "Arabian Ranches 3",
-      "category": "Villa",
-      "size": "3392",
-      "bedrooms": "4",
-      "price": 5000000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482090",
-      "title": "Near Airport | No Commission | Monthly Payment Plan",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/24/near-airport-no-commission-monthly-paym-2-347299/",
-      "area": "Dubai South",
-      "category": "Apartment",
-      "size": "465",
-      "bedrooms": "0",
-      "price": 627000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18482073",
-      "title": "2% Monthly | Near Airport | No Commission",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/24/2-monthly-near-airport-no-commission-2-289649/",
-      "area": "Dubai South",
-      "category": "Apartment",
-      "size": "454",
-      "bedrooms": "0",
-      "price": 626000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18472432",
-      "title": "6 BR Mansion | Close To Lagoon | Park Access | 10% DP | Free Golden Visa | 0% Commission",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/22/6-br-mansion-close-to-lagoon-park-acces-2-162106/",
-      "area": "The Oasis by Emaar",
-      "category": "Villa",
-      "size": "12779",
-      "bedrooms": "6",
-      "price": 24100000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "17924802",
-      "title": "7BR Island Living | Beachfront Luxurious villa | Sea Views | High Number",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/8/27/7br-island-living-beachfront-luxurious--2-280674/",
-      "area": "Palm Jebel Ali",
-      "category": "Villa",
-      "size": "14754",
-      "bedrooms": "7",
-      "price": 35500000,
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "18472373",
-      "title": "Ultra Luxury 5 BR | Branded By Address | Corner | 10% DP | Free Golden Visa",
-      "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/12/22/ultra-luxury-5-br-branded-by-palace-cor-2-316072/",
-      "area": "The Oasis by Emaar",
-      "category": "Villa",
-      "size": "7922",
-      "bedrooms": "5",
-      "price": 18100000,
       "first_seen": "2026-12-24"
     }
   ],

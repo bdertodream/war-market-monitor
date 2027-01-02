@@ -400384,7 +400384,7 @@
     "category": "Villa",
     "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/10/13/3-bedrooms-fully-upgraded-vacant-2-251146/",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-24"
+    "last_seen": "2027-01-02"
   },
   "17105461": {
     "title": "Skyline Luxury | Spacious 3-Bedroom | Al Safa 1",
@@ -412500,7 +412500,7 @@
     "category": "Villa",
     "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/4/exclusive-largest-plot-firestone-in-the-2-287430/",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-21"
+    "last_seen": "2027-01-02"
   },
   "18261867": {
     "title": "5 Bedroom | Brand New | End Unit",
@@ -425370,7 +425370,7 @@
     "category": "Villa",
     "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/25/single-row-standalone-villa-spacious-2-307996/",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-26"
+    "last_seen": "2027-01-02"
   },
   "18347478": {
     "title": "Springs 1 | Vacant | Across the Park",
@@ -436593,7 +436593,7 @@
   },
   "9848510": {
     "title": "+900 kW Factory Mj Warehouse Compound (No Agents)",
-    "price": 15000000,
+    "price": 15999999,
     "size": "17000",
     "bedrooms": "",
     "bathrooms": "",
@@ -463199,6 +463199,97 @@
     "city": "Dubai",
     "category": "Villa",
     "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2027/1/2/exclusive-private-pool-vot-renovated-2-865385/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18303113": {
+    "title": "5 Bedrooms | Type 5 | Massive Plot",
+    "price": 18500000,
+    "size": "19392",
+    "bedrooms": "5",
+    "bathrooms": "5",
+    "area": "Arabian Ranches",
+    "city": "Dubai",
+    "category": "Villa",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/13/5-bedrooms-type-5-massive-plot-2-125841/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18035092": {
+    "title": "4 Bedrooms | Type 16 | Great Location",
+    "price": 10650000,
+    "size": "3541",
+    "bedrooms": "4",
+    "bathrooms": "3",
+    "area": "Arabian Ranches",
+    "city": "Dubai",
+    "category": "Villa",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/9/21/4-bedrooms-type-16-great-location-2-219368/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18347182": {
+    "title": "Exclusive - Large Plot Firestone with Golf View",
+    "price": 12450000,
+    "size": "4007",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "area": "Jumeirah Golf Estates",
+    "city": "Dubai",
+    "category": "Villa",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/exclusive-large-plot-firestone-with-gol-2-134357/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18347179": {
+    "title": "Exclusive - Fully Upgraded Firestone with Golf View",
+    "price": 15995000,
+    "size": "4007",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "area": "Jumeirah Golf Estates",
+    "city": "Dubai",
+    "category": "Villa",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/exclusive-fully-upgraded-firestone-with-2-102613/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18347180": {
+    "title": "Fully Renovated and Remodelled Villa on Golf Course",
+    "price": 15000000,
+    "size": "3767",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "area": "Jumeirah Golf Estates",
+    "city": "Dubai",
+    "category": "Villa",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/villahouse/2026/11/23/fully-renovated-and-remodelled-villa-on-2-461507/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18466855": {
+    "title": "Spacious 1 Bedroom| Excellent Investment Opportunity",
+    "price": 650000,
+    "size": "690",
+    "bedrooms": "1",
+    "bathrooms": "2",
+    "area": "Jumeirah Village Circle (JVC)",
+    "city": "Dubai",
+    "category": "Apartment",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/21/spacious-1-bedroom-excellent-investment-2-400025/",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "18385299": {
+    "title": "Invest Smart | Premium Furnished | Limited-Time Discount | 35/65 Plan",
+    "price": 4129000,
+    "size": "1592",
+    "bedrooms": "3",
+    "bathrooms": "4",
+    "area": "Dubai Islands",
+    "city": "Dubai",
+    "category": "Apartment",
+    "url": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/12/2/invest-smart-premium-furnished-limited--2-319540/",
     "first_seen": "2027-01-02",
     "last_seen": "2027-01-02"
   }

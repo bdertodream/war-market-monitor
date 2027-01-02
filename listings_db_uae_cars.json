@@ -642384,7 +642384,7 @@
   "101432829": {
     "id": "101432829",
     "title": "2018 GMC Sierra Single Cab Z71 \u2013 Full option | Excellent Condition",
-    "price": 68000,
+    "price": 65000,
     "make": "GMC",
     "model": "Sierra 1500",
     "year": "2018",
@@ -642399,6 +642399,10 @@
       {
         "price": 68000,
         "date": "2026-12-30T15:49:04Z"
+      },
+      {
+        "price": 65000,
+        "date": "2027-01-02T17:56:31Z"
       }
     ],
     "date": "2026-12-30"
@@ -642689,6 +642693,50 @@
       {
         "price": 239999,
         "date": "2027-01-02T11:07:20Z"
+      }
+    ],
+    "date": "2027-01-02"
+  },
+  "101491937": {
+    "id": "101491937",
+    "title": "( For Export ) 2026/2026 Cadillac Escalade V 6.2L Supercharged V8 BRAND NEW",
+    "price": 733999,
+    "make": "Cadillac",
+    "model": "Escalade-V",
+    "year": "2026",
+    "kilometers": "0",
+    "body_type": "SUV",
+    "fuel_type": "Petrol",
+    "area": "Ras Al Khor Industrial",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2027/01/02/for-export-20262026-cadillac-escalade-v-62-2-816---7e58485524de4116badb9042e3c4e2d3/",
+    "first_seen": "2027-01-02T17:56:31Z",
+    "prices": [
+      {
+        "price": 733999,
+        "date": "2027-01-02T17:56:31Z"
+      }
+    ],
+    "date": "2027-01-02"
+  },
+  "101490424": {
+    "id": "101490424",
+    "title": "AED 3495/month | 2024 GMC Sierra 1500  | GCC Specs | Ref#579170",
+    "price": 230000,
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": "2024",
+    "kilometers": "30858",
+    "body_type": "Pick Up Truck",
+    "fuel_type": "Petrol",
+    "area": "Al Quoz",
+    "category": "Used Cars",
+    "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2027/01/02/aed-3495month-2024-gmc-sierra-1500-gcc-spe-2-977---8ee7ca0886ea45cd98bb751f10f00bcd/",
+    "first_seen": "2027-01-02T17:56:31Z",
+    "prices": [
+      {
+        "price": 230000,
+        "date": "2027-01-02T17:56:31Z"
       }
     ],
     "date": "2027-01-02"

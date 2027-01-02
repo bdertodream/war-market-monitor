@@ -1,8 +1,8 @@
 {
-  "total_tracked": 26915,
+  "total_tracked": 26917,
   "total_drops": 500,
-  "total_new": 26915,
-  "last_updated": "2027-01-02T11:07:20Z",
+  "total_new": 26917,
+  "last_updated": "2027-01-02T17:56:31Z",
   "drops": [
     {
       "id": "16847578",
@@ -7007,6 +7007,30 @@
   ],
   "new_listings": [
     {
+      "id": "101491937",
+      "title": "( For Export ) 2026/2026 Cadillac Escalade V 6.2L Supercharged V8 BRAND NEW",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2027/01/02/for-export-20262026-cadillac-escalade-v-62-2-816---7e58485524de4116badb9042e3c4e2d3/",
+      "category": "Used Cars",
+      "make": "Cadillac",
+      "model": "Escalade-V",
+      "year": "2026",
+      "mileage": "0",
+      "price": 733999,
+      "first_seen": "2027-01-02T17:56:31Z"
+    },
+    {
+      "id": "101490424",
+      "title": "AED 3495/month | 2024 GMC Sierra 1500  | GCC Specs | Ref#579170",
+      "url": "https://dubai.dubizzle.com/motors/used-cars/gmc/sierra-1500/2027/01/02/aed-3495month-2024-gmc-sierra-1500-gcc-spe-2-977---8ee7ca0886ea45cd98bb751f10f00bcd/",
+      "category": "Used Cars",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": "2024",
+      "mileage": "30858",
+      "price": 230000,
+      "first_seen": "2027-01-02T17:56:31Z"
+    },
+    {
       "id": "101486434",
       "title": "2023 Cadillac Escalade-V, Agency Warranty+Service Contract+Full Service History, GCC Specs.",
       "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/escalade-v/2027/01/02/2023-cadillac-escalade-v-agency-warrantyse-2-955---aaaa1002e9f446088624dd0545ccaa48/",
@@ -7195,7 +7219,7 @@
       "model": "Sierra 1500",
       "year": "2018",
       "mileage": "199000",
-      "price": 68000,
+      "price": 65000,
       "first_seen": "2026-12-30T15:49:04Z"
     },
     {
@@ -12980,30 +13004,6 @@
       "year": "2014",
       "mileage": "196000",
       "price": 19500,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100566548",
-      "title": "2016 Cadillac CTS Luxury GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts/2026/10/12/2016-cadillac-cts-luxury-gcc-specs-2-125---51f4e824dcce4fa4832e2b75b666d2d4/",
-      "category": "Used Cars",
-      "make": "Cadillac",
-      "model": "CTS",
-      "year": "2016",
-      "mileage": "96000",
-      "price": 27500,
-      "first_seen": "2026-10-30T14:52:27Z"
-    },
-    {
-      "id": "100488158",
-      "title": "Cadillac CTS Luxury 2010 GCC Specs",
-      "url": "https://dubai.dubizzle.com/motors/used-cars/cadillac/cts/2026/10/05/cadillac-cts-luxury-2010-gcc-specs-2-776---e97e0d59b9fb464384f5dff81f35c631/",
-      "category": "Used Cars",
-      "make": "Cadillac",
-      "model": "CTS",
-      "year": "2010",
-      "mileage": "215000",
-      "price": 11000,
       "first_seen": "2026-10-30T14:52:27Z"
     }
   ]
